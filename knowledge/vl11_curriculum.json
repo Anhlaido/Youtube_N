@@ -1,0 +1,36 @@
+{
+  "lop": 11,
+  "cac_chu_de": [
+    {
+      "ten_chu_de": "Dao động",
+      "yeu_cau_can_dat": [
+        "Mô tả dao động điều hòa bằng đồ thị và phương trình.",
+        "Vận dụng các khái niệm biên độ, chu kì, tần số, độ lệch pha.",
+        "Nêu ví dụ về dao động tắt dần, cưỡng bức và hiện tượng cộng hưởng."
+      ]
+    },
+    {
+      "ten_chu_de": "Sóng",
+      "yeu_cau_can_dat": [
+        "Mô tả sóng qua các đại lượng bước sóng, tốc độ, cường độ sóng.",
+        "Giải thích hiện tượng giao thoa sóng, sóng dừng.",
+        "Liệt kê bậc độ lớn bước sóng trong thang sóng điện từ."
+      ]
+    },
+    {
+      "ten_chu_de": "Trường điện (Điện trường)",
+      "yeu_cau_can_dat": [
+        "Vận dụng định luật Coulomb và khái niệm cường độ điện trường.",
+        "Định nghĩa điện thế, thế năng điện và điện dung của tụ điện."
+      ]
+    },
+    {
+      "ten_chu_de": "Dòng điện, mạch điện",
+      "yeu_cau_can_dat": [
+        "Định nghĩa cường độ dòng điện, điện trở, suất điện động.",
+        "Vận dụng định luật Ohm cho vật dẫn kim loại.",
+        "Tính năng lượng và công suất điện tiêu thụ."
+      ]
+    }
+  ]
+}

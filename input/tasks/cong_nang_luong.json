@@ -1,0 +1,29 @@
+{
+  "task_id": "cong_nang_luong",
+  "grade": 10,
+  "chapter": "Công, năng lượng, công suất",
+  "noi_dung": "Công, năng lượng, công suất",
+  "type": "comprehensive",
+  "target_duration": "25-30 phút",
+  "target_words": "3750-4500",
+  "style": "viral, chuyển hóa năng lượng trực quan, cinematic",
+  "priority": "high",
+  "status": "pending",
+  "prerequisites": ["dong_luc_hoc"],
+  "yeu_cau_can_dat": [
+    "Tính được công và công suất trong một số trường hợp đơn giản.",
+    "Định nghĩa động năng, thế năng. Phát biểu định luật bảo toàn cơ năng.",
+    "Tính được hiệu suất trong một số trường hợp thực tế."
+  ],
+  "segments": [
+    {"title": "Công cơ học — khi nào lực thật sự 'làm việc'?", "duration": "5-6 min", "yccđ": 1},
+    {"title": "Công suất — bạn mạnh bằng bao nhiêu Watt?", "duration": "4-5 min", "yccđ": 1},
+    {"title": "Động năng — năng lượng của sự chuyển động", "duration": "4-5 min", "yccđ": 2},
+    {"title": "Thế năng — năng lượng của vị trí", "duration": "4-5 min", "yccđ": 2},
+    {"title": "Bảo toàn cơ năng — tàu lượn siêu tốc", "duration": "4-5 min", "yccđ": 2},
+    {"title": "Hiệu suất — thế giới thật không hoàn hảo", "duration": "3-4 min", "yccđ": 3},
+    {"title": "Tổng kết + Preview: Động lượng", "duration": "2-3 min"}
+  ],
+  "real_world_hooks": ["Usain Bolt peak 2600W", "tàu lượn Kingda Ka 206 km/h", "xe máy hiệu suất chỉ 25% — 75% biến thành nhiệt"],
+  "notes": ""
+}

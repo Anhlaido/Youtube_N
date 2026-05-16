@@ -1,0 +1,69 @@
+{
+  "project_name": "Physics_YT_CTPT2018",
+  "version": "3.2",
+  "description": "AI Content Factory — Hệ thống tự động sản xuất kịch bản video Vật lí THPT",
+  "paths": {
+    "knowledge_dir": "./knowledge",
+    "output_dir": "./output",
+    "input_dir": "./input/tasks",
+    "log_dir": "./logs",
+    "analytics_dir": "./analytics",
+    "learning_dir": "./learning",
+    "archive_dir": "./archive"
+  },
+  "agents": {
+    "creator": "config/agent_core.md",
+    "tester": "config/agent_test.md",
+    "learner": "config/learning_agent.md"
+  },
+  "context": {
+    "core": "config/agent_core.md",
+    "context_map": "config/context_map.json",
+    "example_script": "config/example_script.md",
+    "channel_roadmap": "config/channel_roadmap.md",
+    "keyword_research_skill": "config/skill_keyword_research.md",
+    "interview": "config/interview.md",
+    "ocr_prompt": "config/ocr_prompt.md",
+    "_deprecated": {
+      "agent.md": "Đã gộp vào agent_core.md",
+      "memories.md": "Đã gộp vào agent_core.md",
+      "prompt.md": "Đã gộp vào agent_core.md"
+    }
+  },
+  "knowledge": {
+    "formulas": "knowledge/formulas.md",
+    "misconceptions": "knowledge/misconceptions.md",
+    "curriculum_vl10": "knowledge/vl10_curriculum.json",
+    "curriculum_vl11": "knowledge/vl11_curriculum.json",
+    "curriculum_vl12": "knowledge/vl12_curriculum.json",
+    "curriculum_full": "knowledge/khung_chuong_trinh.json",
+    "nang_luc": "knowledge/nang_luc.json",
+    "cap_do_tu_duy": "knowledge/cap_do_tu_duy.json"
+  },
+  "pipeline": "config/workflow.md",
+  "execution": {
+    "max_iterations_per_script": 3,
+    "require_test_approval": true,
+    "require_outline_approval": true,
+    "auto_log": true
+  },
+  "logging": {
+    "save_failed_scripts": true,
+    "log_format": "run_YYYY_MM_DD.md",
+    "summary_file": "logs/summary.md"
+  },
+  "output_schema": {
+    "format": "markdown_only",
+    "required_files": [
+      "<task_id>.md",
+      "visual_script.md",
+      "metadata.md",
+      "thumbnail_prompt.md",
+      "review_report.md"
+    ],
+    "optional_files": [
+      "creative_brief.md"
+    ]
+  },
+  "task_index": "./input/task_index.json"
+}

@@ -1,0 +1,36 @@
+{
+    "nang_luc_vat_li": {
+        "thanh_phan_1": {
+            "ten": "Nhận thức vật lí",
+            "bieu_hien": [
+                "Nhận biết và nêu được các đối tượng, khái niệm, hiện tượng, quy luật, quá trình vật lí.",
+                "Trình bày được các hiện tượng, quá trình vật lí; đặc điểm, vai trò bằng các hình thức biểu đạt (nói, viết, đo, tính, vẽ, lập sơ đồ).",
+                "Tìm được từ khoá, sử dụng thuật ngữ khoa học, kết nối thông tin theo logic.",
+                "So sánh, lựa chọn, phân loại, phân tích các hiện tượng vật lí theo các tiêu chí khác nhau.",
+                "Giải thích được mối quan hệ giữa các sự vật, hiện tượng, quá trình.",
+                "Nhận ra điểm sai và chỉnh sửa nhận thức hoặc lời giải thích.",
+                "Nhận ra một số ngành nghề phù hợp với thiên hướng bản thân."
+            ]
+        },
+        "thanh_phan_2": {
+            "ten": "Tìm hiểu thế giới tự nhiên dưới góc độ vật lí",
+            "bieu_hien": [
+                "Đề xuất vấn đề liên quan đến vật lí: Đặt câu hỏi, phân tích bối cảnh.",
+                "Đưa ra phán đoán và xây dựng giả thuyết.",
+                "Lập kế hoạch thực hiện: Xây dựng khung logic, lựa chọn phương pháp (quan sát, thực nghiệm, điều tra).",
+                "Thực hiện kế hoạch: Thu thập, lưu giữ dữ liệu; phân tích, xử lí bằng tham số thống kê đơn giản; so sánh kết quả với giả thuyết.",
+                "Viết, trình bày báo cáo và thảo luận: Sử dụng ngôn ngữ, hình vẽ, sơ đồ; phản biện và bảo vệ kết quả.",
+                "Ra quyết định và đề xuất ý kiến, giải pháp."
+            ]
+        },
+        "thanh_phan_3": {
+            "ten": "Vận dụng kiến thức, kĩ năng đã học",
+            "bieu_hien": [
+                "Giải thích, chứng minh một vấn đề thực tiễn.",
+                "Đánh giá, phản biện ảnh hưởng của một vấn đề thực tiễn.",
+                "Thiết kế mô hình, lập kế hoạch, đề xuất biện pháp mới.",
+                "Nêu và thực hiện giải pháp bảo vệ thiên nhiên, thích ứng biến đổi khí hậu, phát triển bền vững."
+            ]
+        }
+    }
+}

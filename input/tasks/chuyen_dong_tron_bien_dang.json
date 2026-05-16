@@ -1,0 +1,28 @@
+{
+  "task_id": "chuyen_dong_tron_bien_dang",
+  "grade": 10,
+  "chapter": "Chuyển động tròn và Biến dạng vật rắn",
+  "noi_dung": "Chuyển động tròn và Biến dạng vật rắn",
+  "type": "comprehensive",
+  "target_duration": "25-30 phút",
+  "target_words": "3750-4500",
+  "style": "viral, animation xoay, thí nghiệm lò xo, debunk",
+  "priority": "high",
+  "status": "pending",
+  "prerequisites": ["dong_luong"],
+  "yeu_cau_can_dat": [
+    "Định nghĩa radian, tốc độ góc, gia tốc hướng tâm, lực hướng tâm.",
+    "Phát biểu định luật Hooke và mô tả các đặc tính của lò xo."
+  ],
+  "segments": [
+    {"title": "Radian — đơn vị góc ít ai hiểu đúng", "duration": "3-4 min", "yccđ": 1},
+    {"title": "Tốc độ góc, chu kỳ, tần số", "duration": "4-5 min", "yccđ": 1},
+    {"title": "Gia tốc hướng tâm — luôn hướng vào tâm", "duration": "4-5 min", "yccđ": 1},
+    {"title": "Debunk: Lực hướng tâm KHÔNG phải lực riêng!", "duration": "4-5 min", "yccđ": 1},
+    {"title": "Biến dạng đàn hồi vs biến dạng dẻo", "duration": "3-4 min", "yccđ": 2},
+    {"title": "Định luật Hooke — F = kΔl", "duration": "4-5 min", "yccđ": 2},
+    {"title": "Tổng ôn VL10 + Outro mùa 1", "duration": "3-4 min"}
+  ],
+  "real_world_hooks": ["nước không đổ khi xoay xô", "phi công chiến đấu chịu 9G", "lò xo trong giày Nike ZoomX", "cầu treo lắc lư mà không gãy"],
+  "notes": "Video cuối VL10 — cliffhanger mạnh dẫn sang VL11"
+}

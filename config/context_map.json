@@ -1,0 +1,92 @@
+{
+  "_comment": "Định nghĩa file nào cần nạp cho từng loại nhiệm vụ. Giúp tiết kiệm token tối đa bằng cách chỉ nạp context cần thiết.",
+
+  "task_writing": {
+    "_description": "Viết kịch bản video — dùng khi: 'Chạy task <tên>'",
+    "_token_estimate": "~2.500 từ",
+    "required": [
+      "config/agent_core.md",
+      "input/tasks/<task_id>.json",
+      "knowledge/formulas.md",
+      "knowledge/misconceptions.md"
+    ],
+    "optional_if_exists": [
+      "output/<task_id>/creative_brief.md"
+    ],
+    "load_on_demand": [
+      "knowledge/vl10_curriculum.json → chỉ khi task thuộc Lớp 10",
+      "knowledge/vl11_curriculum.json → chỉ khi task thuộc Lớp 11",
+      "knowledge/vl12_curriculum.json → chỉ khi task thuộc Lớp 12",
+      "config/example_script.md → chỉ khi cần tham khảo voice/hook"
+    ],
+    "do_not_load": [
+      "config/channel_roadmap.md",
+      "config/learning_agent.md",
+      "config/ocr_prompt.md",
+      "config/workflow.md",
+      "config/script_template.md",
+      "config/interview.md"
+    ]
+  },
+
+  "task_planning": {
+    "_description": "Lên kế hoạch nội dung, xem roadmap — dùng khi: 'Lên kế hoạch', 'Video tiếp theo nên làm gì?'",
+    "_token_estimate": "~3.000 từ",
+    "required": [
+      "config/agent_core.md",
+      "config/channel_roadmap.md",
+      "input/task_index.json"
+    ],
+    "load_on_demand": [
+      "knowledge/vl10_curriculum.json",
+      "knowledge/vl11_curriculum.json",
+      "knowledge/vl12_curriculum.json"
+    ],
+    "do_not_load": [
+      "config/learning_agent.md",
+      "config/ocr_prompt.md"
+    ]
+  },
+
+  "review_and_learn": {
+    "_description": "Learner Agent phân tích và tạo Proposal — dùng khi: 'Phân tích kịch bản vừa làm', 'Đề xuất cải tiến'",
+    "_token_estimate": "~2.000 từ",
+    "required": [
+      "config/learning_agent.md",
+      "output/<task_id>/review_report.md",
+      "output/<task_id>/<task_id>.md"
+    ],
+    "do_not_load": [
+      "config/channel_roadmap.md",
+      "config/ocr_prompt.md",
+      "knowledge/khung_chuong_trinh.json"
+    ]
+  },
+
+  "interview_session": {
+    "_description": "Phỏng vấn trước khi viết — dùng khi: 'Phỏng vấn cho task <tên>'",
+    "_token_estimate": "~800 từ",
+    "required": [
+      "config/interview.md",
+      "input/tasks/<task_id>.json"
+    ]
+  },
+
+  "ocr_session": {
+    "_description": "Bóc tách SGK/SBT — dùng khi: 'OCR sách giáo khoa'",
+    "_token_estimate": "~700 từ",
+    "required": [
+      "config/ocr_prompt.md"
+    ]
+  },
+
+  "check_system": {
+    "_description": "Kiểm tra, cập nhật hệ thống — dùng khi: 'Kiểm tra hệ thống', 'Đồng bộ config'",
+    "_token_estimate": "~1.500 từ",
+    "required": [
+      "config/agent_core.md",
+      "input/task_index.json",
+      "README.md"
+    ]
+  }
+}

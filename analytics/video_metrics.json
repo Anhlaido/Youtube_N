@@ -1,0 +1,37 @@
+{
+  "_schema_version": "1.0",
+  "_comment": "YouTube Analytics — cập nhật thủ công sau mỗi video được đăng. Dùng cho Learner Agent phân tích retention.",
+  "last_updated": null,
+  "videos": {
+    "_example_template": {
+      "task_id": "mo_ta_chuyen_dong",
+      "youtube_id": "dQw4w9WgXcQ",
+      "published_date": "2026-MM-DD",
+      "title": "Tiêu đề video trên YouTube",
+      "metrics": {
+        "views": 0,
+        "watch_time_hours": 0,
+        "avg_view_duration_pct": 0,
+        "avg_view_duration_sec": 0,
+        "ctr_pct": 0,
+        "likes": 0,
+        "comments": 0,
+        "subscribers_gained": 0
+      },
+      "retention_curve": {
+        "_comment": "Tỉ lệ % khán giả còn ở lại tại mỗi mốc thời gian (dùng để phát hiện điểm rơi)",
+        "0:00": 100,
+        "1:00": null,
+        "5:00": null,
+        "10:00": null,
+        "15:00": null,
+        "20:00": null,
+        "25:00": null,
+        "end": null
+      },
+      "top_comments": [],
+      "script_score": 95,
+      "learner_notes": ""
+    }
+  }
+}

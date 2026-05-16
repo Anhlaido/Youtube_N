@@ -1,0 +1,36 @@
+{
+  "lop": 12,
+  "cac_chu_de": [
+    {
+      "ten_chu_de": "Vật lí nhiệt",
+      "yeu_cau_can_dat": [
+        "Sử dụng mô hình động học phân tử giải thích sự chuyển thể.",
+        "Vận dụng định luật 1 nhiệt động lực học.",
+        "Định nghĩa và đo nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hóa hơi riêng."
+      ]
+    },
+    {
+      "ten_chu_de": "Khí lí tưởng",
+      "yeu_cau_can_dat": [
+        "Vận dụng định luật Boyle, định luật Charles.",
+        "Vận dụng phương trình trạng thái của khí lí tưởng."
+      ]
+    },
+    {
+      "ten_chu_de": "Trường từ (Từ trường)",
+      "yeu_cau_can_dat": [
+        "Định nghĩa cảm ứng từ B, đơn vị Tesla.",
+        "Vận dụng định luật Faraday và định luật Lenz về cảm ứng điện từ.",
+        "Mô tả các đặc trưng của dòng điện xoay chiều."
+      ]
+    },
+    {
+      "ten_chu_de": "Vật lí hạt nhân và phóng xạ",
+      "yeu_cau_can_dat": [
+        "Mô tả cấu trúc hạt nhân, độ hụt khối và năng lượng liên kết.",
+        "Vận dụng định luật phóng xạ và chu kì bán rã.",
+        "Nêu các nguyên tắc an toàn phóng xạ."
+      ]
+    }
+  ]
+}

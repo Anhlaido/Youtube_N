@@ -1,0 +1,70 @@
+{
+    "cap_do_tu_duy": {
+        "nhom_biet_hieu": [
+            {
+                "dong_tu": "Định nghĩa được",
+                "mo_ta": "Nhắc lại được các phát biểu chính thức hoặc tương đương, bao gồm biểu thức và các đại lượng."
+            },
+            {
+                "dong_tu": "Liệt kê được",
+                "mo_ta": "Đưa ra các điểm liên quan mà không cần sáng tạo, không yêu cầu liệt kê tất cả."
+            },
+            {
+                "dong_tu": "Nêu được",
+                "mo_ta": "Nhắc lại định nghĩa, khái niệm, biểu thức cùng một số nhận xét về ý nghĩa, phạm vi."
+            },
+            {
+                "dong_tu": "Phát biểu được",
+                "mo_ta": "Đưa ra một nhận xét cụ thể về chủ đề, đối tượng được hỏi."
+            },
+            {
+                "dong_tu": "Mô tả được",
+                "mo_ta": "Đưa ra phát biểu bằng lời (có thể kèm công thức, đồ thị) về các điểm chính của đối tượng."
+            }
+        ],
+        "nhom_van_dung_thap": [
+            {
+                "dong_tu": "So sánh được",
+                "mo_ta": "Nêu được các đặc điểm giống và khác nhau giữa các đối tượng."
+            },
+            {
+                "dong_tu": "Giải thích được",
+                "mo_ta": "Đưa ra các lí do, căn cứ làm sáng tỏ vấn đề đặt ra."
+            },
+            {
+                "dong_tu": "Tính được",
+                "mo_ta": "Đưa ra câu trả lời bằng số (thường bao gồm cả cách làm)."
+            },
+            {
+                "dong_tu": "Đo được",
+                "mo_ta": "Sử dụng dụng cụ thông thường để đưa ra giá trị của đại lượng."
+            },
+            {
+                "dong_tu": "Vẽ được",
+                "mo_ta": "Đưa ra đồ thị hoặc hình vẽ với thông tin đầy đủ trên giấy hoặc máy tính."
+            }
+        ],
+        "nhom_van_dung_cao": [
+            {
+                "dong_tu": "Phân tích được",
+                "mo_ta": "Phân chia một đối tượng thành các thành phần hoặc các khía cạnh."
+            },
+            {
+                "dong_tu": "Rút ra được",
+                "mo_ta": "Từ các thông tin đã có, đưa ra đặc điểm hoặc quy luật vận động của đối tượng."
+            },
+            {
+                "dong_tu": "Vận dụng được",
+                "mo_ta": "Sử dụng khái niệm, công thức vật lí để giải quyết vấn đề hoặc tình huống liên quan."
+            },
+            {
+                "dong_tu": "Thiết kế được",
+                "mo_ta": "Trình bày được tài liệu/phương án có bản vẽ, phép tính, sản phẩm cụ thể."
+            },
+            {
+                "dong_tu": "Thực hiện thí nghiệm",
+                "mo_ta": "Làm được các bước thí nghiệm theo phương án đã định hoặc đề xuất."
+            }
+        ]
+    }
+}

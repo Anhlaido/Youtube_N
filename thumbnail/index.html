@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thumbnail Generator — Chu Minh Vật Lí</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700;800;900&family=Space+Grotesk:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      background: #0a0a1a;
+      color: #fff;
+      min-height: 100vh;
+      padding: 24px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 1.5rem;
+      margin-bottom: 24px;
+      color: #a78bfa;
+      letter-spacing: 0.05em;
+    }
+
+    /* === CONTROLS === */
+    .controls {
+      max-width: 900px;
+      margin: 0 auto 32px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+      background: #161630;
+      padding: 16px 20px;
+      border-radius: 12px;
+      border: 1px solid #2d2d60;
+    }
+
+    .controls select, .controls button {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      font-size: 0.95rem;
+      padding: 10px 18px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .controls select {
+      background: #1e1e4a;
+      color: #fff;
+      flex: 1;
+      min-width: 220px;
+      border: 1px solid #3b3b80;
+    }
+
+    .controls button {
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      color: #fff;
+      font-weight: 700;
+      transition: opacity 0.2s;
+    }
+    .controls button:hover { opacity: 0.85; }
+
+    #btn-print {
+      background: linear-gradient(135deg, #f59e0b, #ef4444);
+    }
+
+    /* === THUMBNAIL CANVAS === */
+    #thumb-wrapper {
+      width: 1280px;
+      max-width: 100%;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    /* Scale down for preview */
+    @media (max-width: 1320px) {
+      #thumb-wrapper { transform-origin: top left; }
+    }
+
+    #thumbnail {
+      width: 1280px;
+      height: 720px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 16px;
+      box-shadow: 0 0 80px rgba(99,102,241,0.4), 0 0 0 2px #3b3b80;
+
+      /* === BASE BACKGROUND — KHÔNG ĐỔI === */
+      background: linear-gradient(135deg, #0f0c29 0%, #1a1a4e 50%, #0d0d2b 100%);
+    }
+
+    /* Circuit board pattern — cố định */
+    #thumbnail::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(99,102,241,0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(99,102,241,0.06) 1px, transparent 1px);
+      background-size: 60px 60px;
+      z-index: 0;
+    }
+
+    /* Glow orbs — cố định */
+    .glow-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      z-index: 0;
+      pointer-events: none;
+    }
+    .orb-1 {
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(99,102,241,0.3) 0%, transparent 70%);
+      top: -100px; left: -100px;
+    }
+    .orb-2 {
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(245,158,11,0.2) 0%, transparent 70%);
+      bottom: -80px; right: 100px;
+    }
+
+    /* === LEFT PANEL — Icon visual === */
+    .left-panel {
+      position: absolute;
+      left: 0; top: 0;
+      width: 560px; height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+    }
+
+    .icon-circle {
+      width: 420px; height: 420px;
+      border-radius: 50%;
+      border: 3px solid rgba(99,102,241,0.3);
+      background: radial-gradient(circle at center, rgba(99,102,241,0.12) 0%, transparent 70%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    /* Rotating ring */
+    .icon-circle::before {
+      content: '';
+      position: absolute;
+      inset: -2px;
+      border-radius: 50%;
+      background: conic-gradient(
+        from 0deg,
+        transparent 0%,
+        var(--accent, #6366f1) 30%,
+        transparent 60%
+      );
+      animation: spin 6s linear infinite;
+      opacity: 0.6;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .icon-emoji {
+      font-size: 180px;
+      line-height: 1;
+      filter: drop-shadow(0 0 40px var(--accent, #6366f1));
+      z-index: 1;
+      position: relative;
+    }
+
+    /* Formula watermark inside circle */
+    .bg-formula {
+      position: absolute;
+      bottom: 60px;
+      font-size: 28px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      color: rgba(255,255,255,0.15);
+      letter-spacing: 0.05em;
+    }
+
+    /* === DIVIDER LINE === */
+    .divider {
+      position: absolute;
+      left: 530px;
+      top: 60px;
+      bottom: 60px;
+      width: 2px;
+      background: linear-gradient(to bottom, transparent, rgba(99,102,241,0.5), rgba(245,158,11,0.5), transparent);
+      z-index: 2;
+    }
+
+    /* === RIGHT PANEL — Text content === */
+    .right-panel {
+      position: absolute;
+      left: 570px; top: 0;
+      width: 690px; height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 50px 60px 50px 20px;
+      z-index: 2;
+    }
+
+    /* Channel name — cố định */
+    .channel-name {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      color: rgba(255,255,255,0.5);
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    /* Main title */
+    .title-line1 {
+      font-size: 68px;
+      font-weight: 900;
+      line-height: 1;
+      color: #fff;
+      text-shadow: 0 0 30px rgba(255,255,255,0.3);
+      margin-bottom: 4px;
+    }
+
+    .title-line2 {
+      font-size: 68px;
+      font-weight: 900;
+      line-height: 1;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+
+    /* Highlight word trong title */
+    .highlight {
+      color: var(--accent, #f59e0b);
+      text-shadow: 0 0 30px var(--accent, #f59e0b);
+    }
+
+    /* Hook text */
+    .hook-text {
+      font-size: 20px;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 28px;
+      font-weight: 400;
+      font-style: italic;
+    }
+
+    /* Concept badge */
+    .concept-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 12px;
+      padding: 10px 20px;
+      font-size: 22px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      color: var(--accent, #f59e0b);
+      margin-bottom: 28px;
+    }
+    .concept-badge::before { content: '≡'; opacity: 0.5; }
+
+    /* Bottom badges row */
+    .badges {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .episode-badge {
+      background: var(--accent, #f59e0b);
+      color: #0a0a1a;
+      font-size: 18px;
+      font-weight: 800;
+      padding: 8px 20px;
+      border-radius: 50px;
+      letter-spacing: 0.05em;
+    }
+
+    .duration-badge {
+      font-size: 18px;
+      font-weight: 700;
+      color: rgba(255,255,255,0.5);
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 7px 18px;
+      border-radius: 50px;
+    }
+
+    /* === RESPONSIVE PREVIEW SCALE === */
+    .preview-wrapper {
+      max-width: 960px;
+      margin: 0 auto;
+      overflow: hidden;
+      border-radius: 12px;
+    }
+
+    #scale-container {
+      transform-origin: top left;
+    }
+
+    /* === PRINT BUTTON OVERLAY (for screencap) === */
+    .print-note {
+      max-width: 960px;
+      margin: 16px auto 0;
+      text-align: center;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.4);
+    }
+  </style>
+</head>
+<body>
+
+<h1>🎨 Thumbnail Generator — Chu Minh Vật Lí</h1>
+
+<!-- Controls -->
+<div class="controls">
+  <select id="video-select">
+    <option value="">— Chọn video để xem thumbnail —</option>
+  </select>
+  <button onclick="prevVideo()">← Trước</button>
+  <button onclick="nextVideo()">Tiếp →</button>
+  <button id="btn-print" onclick="printThumb()">📸 Xuất PNG</button>
+</div>
+
+<!-- Thumbnail Preview -->
+<div class="preview-wrapper">
+  <div id="scale-container">
+    <div id="thumbnail">
+      <!-- Fixed brand elements -->
+      <div class="glow-orb orb-1"></div>
+      <div class="glow-orb orb-2"></div>
+
+      <!-- LEFT: Icon -->
+      <div class="left-panel">
+        <div class="icon-circle" id="icon-circle">
+          <div class="icon-emoji" id="icon-emoji">⚛️</div>
+          <div class="bg-formula" id="bg-formula">F = ma</div>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div class="divider"></div>
+
+      <!-- RIGHT: Text -->
+      <div class="right-panel">
+        <div class="channel-name">CHU MINH VẬT LÍ</div>
+        <div class="title-line1" id="title-line1">Tiêu đề</div>
+        <div class="title-line2" id="title-line2">Dòng 2</div>
+        <div class="hook-text" id="hook-text">Hook text</div>
+        <div class="concept-badge" id="concept-badge">F = ma</div>
+        <div class="badges">
+          <div class="episode-badge" id="episode-badge">VL10 #01</div>
+          <div class="duration-badge" id="duration-badge">25 PHÚT</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<p class="print-note">
+  💡 Để xuất thumbnail chất lượng cao: nhấn <strong>F12 → Console</strong> → chạy <code>printThumb()</code>, hoặc chụp màn hình vùng thumbnail.
+  Kích thước chuẩn: 1280 × 720px
+</p>
+
+<script>
+  // ============================================================
+  // DATA — Cập nhật ở đây sau mỗi video mới (đồng bộ với videos.json)
+  // ============================================================
+  const VIDEOS_DATA = {
+    brand: { channel_name: "CHU MINH VẬT LÍ", series: "VL10" },
+    videos: {
+      "mo_ta_chuyen_dong": {
+        episode: 2, title_line1: "Chạy 400m", title_line2: "mà KHÔNG di chuyển?",
+        highlight_word: "KHÔNG", concept_badge: "Δx = 0", hook_text: "Sự thật về Vận tốc",
+        icon_emoji: "🏃", bg_formula: "Δx = 0", duration: "25 PHÚT", color_accent: "#f59e0b"
+      },
+      "chuyen_dong_bien_doi": {
+        episode: 3, title_line1: "Gia tốc:", title_line2: "Kẻ thay đổi Vận tốc",
+        highlight_word: "Gia tốc", concept_badge: "a = Δv/Δt", hook_text: "Đồ thị v-t tiết lộ gì?",
+        icon_emoji: "🚀", bg_formula: "v = v₀ + at", duration: "25 PHÚT", color_accent: "#10b981"
+      },
+      "dong_luc_hoc": {
+        episode: 4, title_line1: "Newton &", title_line2: "3 Định Luật Thay Đổi TG",
+        highlight_word: "Newton", concept_badge: "F = ma", hook_text: "Phi hành gia ISS bị đấm có đau?",
+        icon_emoji: "⚡", bg_formula: "F = ma", duration: "30 PHÚT", color_accent: "#ef4444"
+      },
+      "cong_nang_luong": {
+        episode: 5, title_line1: "Tàu lượn 200km/h:", title_line2: "Bảo toàn Cơ năng",
+        highlight_word: "200km/h", concept_badge: "W = Wđ + Wt", hook_text: "Usain Bolt = 2600 Watt",
+        icon_emoji: "⚡", bg_formula: "E = ½mv²", duration: "28 PHÚT", color_accent: "#f97316"
+      },
+      "dong_luong": {
+        episode: 6, title_line1: "Tại sao Túi khí", title_line2: "Cứu Mạng bạn?",
+        highlight_word: "Cứu Mạng", concept_badge: "p = mv", hook_text: "Vật lí học giải thích va chạm",
+        icon_emoji: "💥", bg_formula: "Δp = FΔt", duration: "27 PHÚT", color_accent: "#6366f1"
+      },
+      "chuyen_dong_tron_bien_dang": {
+        episode: 7, title_line1: "Nước không đổ", title_line2: "khi xoay xô — TẠI SAO?",
+        highlight_word: "TẠI SAO", concept_badge: "Lực hướng tâm", hook_text: "Phi công 9G không ngất",
+        icon_emoji: "🌀", bg_formula: "F = mv²/r", duration: "28 PHÚT", color_accent: "#8b5cf6"
+      }
+    }
+  };
+
+  let videosData = VIDEOS_DATA.videos;
+  let videoKeys = Object.keys(videosData);
+  let currentIndex = 0;
+
+  window.addEventListener('DOMContentLoaded', () => {
+    const select = document.getElementById('video-select');
+    videoKeys.forEach((key) => {
+      const v = videosData[key];
+      const opt = document.createElement('option');
+      opt.value = key;
+      opt.textContent = `VL10 #${String(v.episode).padStart(2,'0')} — ${v.title_line1} ${v.title_line2}`;
+      select.appendChild(opt);
+    });
+
+    select.addEventListener('change', e => {
+      currentIndex = videoKeys.indexOf(e.target.value);
+      if (currentIndex >= 0) renderThumbnail(e.target.value);
+    });
+
+    if (videoKeys.length > 0) {
+      select.value = videoKeys[0];
+      renderThumbnail(videoKeys[0]);
+    }
+
+    scalePreview();
+  });
+
+  function renderThumbnail(key) {
+    const v = videosData[key];
+    if (!v) return;
+    const accent = v.color_accent || '#f59e0b';
+
+    document.getElementById('thumbnail').style.setProperty('--accent', accent);
+    document.getElementById('icon-circle').style.setProperty('--accent', accent);
+
+    const hl = v.highlight_word || '';
+    document.getElementById('title-line1').innerHTML = highlightWord(v.title_line1, hl, accent);
+    document.getElementById('title-line2').innerHTML = highlightWord(v.title_line2, hl, accent);
+    document.getElementById('hook-text').textContent = v.hook_text || '';
+    document.getElementById('concept-badge').innerHTML = `≡ ${v.concept_badge}`;
+    document.getElementById('concept-badge').style.color = accent;
+    document.getElementById('icon-emoji').textContent = v.icon_emoji || '⚛️';
+    document.getElementById('icon-emoji').style.filter = `drop-shadow(0 0 40px ${accent})`;
+    document.getElementById('bg-formula').textContent = v.bg_formula || '';
+    document.getElementById('episode-badge').textContent = `VL10 #${String(v.episode).padStart(2,'0')}`;
+    document.getElementById('episode-badge').style.background = accent;
+    document.getElementById('episode-badge').style.color = '#0a0a1a';
+    document.getElementById('duration-badge').textContent = v.duration || '25 PHÚT';
+    document.querySelector('.orb-2').style.background =
+      `radial-gradient(circle, ${accent}33 0%, transparent 70%)`;
+  }
+
+  function highlightWord(text, word, accent) {
+    if (!word || !text.includes(word)) return text;
+    return text.replace(word, `<span style="color:${accent};text-shadow:0 0 30px ${accent}">${word}</span>`);
+  }
+
+  function prevVideo() {
+    if (!videoKeys.length) return;
+    currentIndex = (currentIndex - 1 + videoKeys.length) % videoKeys.length;
+    document.getElementById('video-select').value = videoKeys[currentIndex];
+    renderThumbnail(videoKeys[currentIndex]);
+  }
+
+  function nextVideo() {
+    if (!videoKeys.length) return;
+    currentIndex = (currentIndex + 1) % videoKeys.length;
+    document.getElementById('video-select').value = videoKeys[currentIndex];
+    renderThumbnail(videoKeys[currentIndex]);
+  }
+
+  function scalePreview() {
+    const container = document.getElementById('scale-container');
+    const wrapper = document.querySelector('.preview-wrapper');
+    const scale = Math.min(wrapper.clientWidth / 1280, 1);
+    container.style.transform = `scale(${scale})`;
+    wrapper.style.height = (720 * scale) + 'px';
+  }
+
+  window.addEventListener('resize', scalePreview);
+
+  function printThumb() {
+    alert('Cách xuất PNG chất lượng cao:\n\n1. Nhấn F12 → mở DevTools\n2. Tab "Elements" → tìm thẻ <div id="thumbnail">\n3. Chuột phải → "Capture node screenshot"\n→ File PNG 1280×720 tự động tải về ✅');
+  }
+</script>
+</body>
+</html>

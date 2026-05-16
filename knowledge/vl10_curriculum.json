@@ -1,0 +1,80 @@
+{
+  "lop": 10,
+  "cac_chu_de": [
+    {
+      "ten_chu_de": "Mở đầu",
+      "task_id": "mo_dau",
+      "noi_dung": [
+        {
+          "ten_noi_dung": "Giới thiệu mục đích học tập môn Vật lí",
+          "yeu_cau_can_dat": [
+            "Nêu được đối tượng nghiên cứu của Vật lí học và mục tiêu của môn Vật lí.",
+            "Phân tích được một số ảnh hưởng của vật lí đối với cuộc sống, khoa học, công nghệ và kĩ thuật.",
+            "Nêu được ví dụ về phương pháp thực nghiệm và phương pháp lí thuyết.",
+            "Mô tả được các bước trong tiến trình tìm hiểu thế giới tự nhiên dưới góc độ vật lí.",
+            "Thảo luận về các loại sai số và quy tắc an toàn."
+          ]
+        }
+      ]
+    },
+    {
+      "ten_chu_de": "Động học",
+      "task_ids": ["mo_ta_chuyen_dong", "chuyen_dong_bien_doi"],
+      "noi_dung": [
+        {
+          "ten_noi_dung": "Mô tả chuyển động",
+          "task_id": "mo_ta_chuyen_dong",
+          "yeu_cau_can_dat": [
+            "Định nghĩa được tốc độ, độ dịch chuyển, vận tốc.",
+            "Vẽ và tính được tốc độ từ đồ thị độ dịch chuyển – thời gian.",
+            "Xác định được độ dịch chuyển tổng hợp, vận tốc tổng hợp."
+          ]
+        },
+        {
+          "ten_noi_dung": "Chuyển động biến đổi",
+          "task_id": "chuyen_dong_bien_doi",
+          "yeu_cau_can_dat": [
+            "Rút ra công thức và đơn vị của gia tốc.",
+            "Vận dụng đồ thị vận tốc – thời gian để tính độ dịch chuyển và gia tốc.",
+            "Vận dụng công thức chuyển động thẳng biến đổi đều."
+          ]
+        }
+      ]
+    },
+    {
+      "ten_chu_de": "Động lực học",
+      "task_id": "dong_luc_hoc",
+      "yeu_cau_can_dat": [
+        "Thực hiện thí nghiệm rút ra định luật 2 Newton (a = F/m).",
+        "Phát biểu và vận dụng định luật 1, 2, 3 Newton.",
+        "Mô tả các loại lực: trọng lực, ma sát, lực cản, lực nâng, lực căng dây.",
+        "Vận dụng quy tắc moment lực và điều kiện cân bằng của vật."
+      ]
+    },
+    {
+      "ten_chu_de": "Công, năng lượng, công suất",
+      "task_id": "cong_nang_luong",
+      "yeu_cau_can_dat": [
+        "Tính được công và công suất trong một số trường hợp đơn giản.",
+        "Định nghĩa động năng, thế năng. Phát biểu định luật bảo toàn cơ năng.",
+        "Tính được hiệu suất trong một số trường hợp thực tế."
+      ]
+    },
+    {
+      "ten_chu_de": "Động lượng",
+      "task_id": "dong_luong",
+      "yeu_cau_can_dat": [
+        "Định nghĩa và nêu ý nghĩa vật lí của động lượng.",
+        "Phát biểu và vận dụng định luật bảo toàn động lượng trong hệ kín."
+      ]
+    },
+    {
+      "ten_chu_de": "Chuyển động tròn và Biến dạng vật rắn",
+      "task_id": "chuyen_dong_tron_bien_dang",
+      "yeu_cau_can_dat": [
+        "Định nghĩa radian, tốc độ góc, gia tốc hướng tâm, lực hướng tâm.",
+        "Phát biểu định luật Hooke và mô tả các đặc tính của lò xo."
+      ]
+    }
+  ]
+}

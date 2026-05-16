@@ -1,0 +1,30 @@
+{
+  "task_id": "dong_luc_hoc",
+  "grade": 10,
+  "chapter": "Động lực học",
+  "noi_dung": "Động lực học",
+  "type": "comprehensive",
+  "target_duration": "28-35 phút",
+  "target_words": "4200-5250",
+  "style": "viral, storytelling Newton, thí nghiệm, phân loại lực trực quan",
+  "priority": "high",
+  "status": "pending",
+  "prerequisites": ["chuyen_dong_bien_doi"],
+  "yeu_cau_can_dat": [
+    "Thực hiện thí nghiệm rút ra định luật 2 Newton (a = F/m).",
+    "Phát biểu và vận dụng định luật 1, 2, 3 Newton.",
+    "Mô tả các loại lực: trọng lực, ma sát, lực cản, lực nâng, lực căng dây.",
+    "Vận dụng quy tắc moment lực và điều kiện cân bằng của vật."
+  ],
+  "segments": [
+    {"title": "Thí nghiệm: khám phá F = ma", "duration": "4-5 min", "yccđ": 1},
+    {"title": "Định luật I — Quán tính: mọi vật đều 'lười'", "duration": "4-5 min", "yccđ": 2},
+    {"title": "Định luật II — F = ma: công thức thay đổi thế giới", "duration": "4-5 min", "yccđ": 2},
+    {"title": "Định luật III — Phản lực: mọi lực đều có đáp trả", "duration": "3-4 min", "yccđ": 2},
+    {"title": "Bộ sưu tập lực: trọng lực, ma sát, cản, nâng, căng dây", "duration": "5-6 min", "yccđ": 3},
+    {"title": "Moment lực — nghệ thuật cân bằng", "duration": "4-5 min", "yccđ": 4},
+    {"title": "Bài tập tổng hợp + Tổng kết", "duration": "3-4 min"}
+  ],
+  "real_world_hooks": ["thắt dây an toàn cứu mạng — ĐL I", "phi hành gia đẩy nhau trên ISS — ĐL III", "giày bóng đá có đinh — ma sát", "bập bênh — moment lực"],
+  "notes": "Nội dung lớn nhất VL10 (4 YCCĐ). Có thể dài hơn 30 phút — OK vì hàm lượng kiến thức cao."
+}

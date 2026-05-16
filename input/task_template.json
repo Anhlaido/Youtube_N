@@ -1,0 +1,24 @@
+{
+  "task_id": "ten_chu_de",
+  "grade": 10,
+  "chapter": "",
+  "noi_dung": "",
+  "type": "comprehensive",
+  "target_duration": "25-30 phút",
+  "target_words": "3750-4500",
+  "style": "viral, dễ hiểu, có ví dụ đời sống",
+  "priority": "high",
+  "status": "pending",
+  "prerequisites": [],
+  "yeu_cau_can_dat": [],
+  "segments": [
+    {"title": "Segment 1", "duration": "3-5 min"},
+    {"title": "Segment 2", "duration": "3-5 min"},
+    {"title": "Segment 3", "duration": "3-5 min"},
+    {"title": "Segment 4", "duration": "3-5 min"},
+    {"title": "Segment 5", "duration": "3-5 min"},
+    {"title": "Tổng kết + Preview", "duration": "2-3 min"}
+  ],
+  "real_world_hooks": [],
+  "notes": ""
+}

@@ -1,0 +1,160 @@
+{
+    "chuong_trinh_vat_li": {
+        "lop_10": {
+            "cac_chu_de": [
+                {
+                    "ten_chu_de": "Mở đầu",
+                    "noi_dung": [
+                        {
+                            "ten_noi_dung": "Giới thiệu mục đích học tập môn Vật lí",
+                            "yeu_cau_can_dat": [
+                                "Nêu được đối tượng nghiên cứu của Vật lí học và mục tiêu của môn Vật lí.",
+                                "Phân tích được một số ảnh hưởng của vật lí đối với cuộc sống, khoa học, công nghệ và kĩ thuật.",
+                                "Nêu được ví dụ về phương pháp thực nghiệm và phương pháp lí thuyết.",
+                                "Mô tả được các bước trong tiến trình tìm hiểu thế giới tự nhiên dưới góc độ vật lí.",
+                                "Thảo luận về các loại sai số và quy tắc an toàn."
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "ten_chu_de": "Động học",
+                    "noi_dung": [
+                        {
+                            "ten_noi_dung": "Mô tả chuyển động",
+                            "yeu_cau_can_dat": [
+                                "Định nghĩa được tốc độ, độ dịch chuyển, vận tốc.",
+                                "Vẽ và tính được tốc độ từ đồ thị độ dịch chuyển – thời gian.",
+                                "Xác định được độ dịch chuyển tổng hợp, vận tốc tổng hợp."
+                            ]
+                        },
+                        {
+                            "ten_noi_dung": "Chuyển động biến đổi",
+                            "yeu_cau_can_dat": [
+                                "Rút ra công thức và đơn vị của gia tốc.",
+                                "Vận dụng đồ thị vận tốc – thời gian để tính độ dịch chuyển và gia tốc.",
+                                "Vận dụng công thức chuyển động thẳng biến đổi đều."
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "ten_chu_de": "Động lực học",
+                    "yeu_cau_can_dat": [
+                        "Thực hiện thí nghiệm rút ra định luật 2 Newton (a = F/m).",
+                        "Phát biểu và vận dụng định luật 1, 2, 3 Newton.",
+                        "Mô tả các loại lực: trọng lực, ma sát, lực cản, lực nâng, lực căng dây.",
+                        "Vận dụng quy tắc moment lực và điều kiện cân bằng của vật."
+                    ]
+                },
+                {
+                    "ten_chu_de": "Công, năng lượng, công suất",
+                    "yeu_cau_can_dat": [
+                        "Tính được công và công suất trong một số trường hợp đơn giản.",
+                        "Định nghĩa động năng, thế năng. Phát biểu định luật bảo toàn cơ năng.",
+                        "Tính được hiệu suất trong một số trường hợp thực tế."
+                    ]
+                },
+                {
+                    "ten_chu_de": "Động lượng",
+                    "yeu_cau_can_dat": [
+                        "Định nghĩa và nêu ý nghĩa vật lí của động lượng.",
+                        "Phát biểu và vận dụng định luật bảo toàn động lượng trong hệ kín."
+                    ]
+                },
+                {
+                    "ten_chu_de": "Chuyển động tròn và Biến dạng vật rắn",
+                    "yeu_cau_can_dat": [
+                        "Định nghĩa radian, tốc độ góc, gia tốc hướng tâm, lực hướng tâm.",
+                        "Phát biểu định luật Hooke và mô tả các đặc tính của lò xo."
+                    ]
+                }
+            ],
+            "chuyen_de_hoc_tap": [
+                "Chuyên đề 10.1: Vật lí trong một số ngành nghề",
+                "Chuyên đề 10.2: Trái Đất và bầu trời",
+                "Chuyên đề 10.3: Vật lí với giáo dục bảo vệ môi trường"
+            ]
+        },
+        "lop_11": {
+            "cac_chu_de": [
+                {
+                    "ten_chu_de": "Dao động",
+                    "yeu_cau_can_dat": [
+                        "Mô tả dao động điều hòa bằng đồ thị và phương trình.",
+                        "Vận dụng các khái niệm biên độ, chu kì, tần số, độ lệch pha.",
+                        "Nêu ví dụ về dao động tắt dần, cưỡng bức và hiện tượng cộng hưởng."
+                    ]
+                },
+                {
+                    "ten_chu_de": "Sóng",
+                    "yeu_cau_can_dat": [
+                        "Mô tả sóng qua các đại lượng bước sóng, tốc độ, cường độ sóng.",
+                        "Giải thích hiện tượng giao thoa sóng, sóng dừng.",
+                        "Liệt kê bậc độ lớn bước sóng trong thang sóng điện từ."
+                    ]
+                },
+                {
+                    "ten_chu_de": "Trường điện (Điện trường)",
+                    "yeu_cau_can_dat": [
+                        "Vận dụng định luật Coulomb và khái niệm cường độ điện trường.",
+                        "Định nghĩa điện thế, thế năng điện và điện dung của tụ điện."
+                    ]
+                },
+                {
+                    "ten_chu_de": "Dòng điện, mạch điện",
+                    "yeu_cau_can_dat": [
+                        "Định nghĩa cường độ dòng điện, điện trở, suất điện động.",
+                        "Vận dụng định luật Ohm cho vật dẫn kim loại.",
+                        "Tính năng lượng và công suất điện tiêu thụ."
+                    ]
+                }
+            ],
+            "chuyen_de_hoc_tap": [
+                "Chuyên đề 11.1: Trường hấp dẫn",
+                "Chuyên đề 11.2: Truyền thông tin bằng sóng vô tuyến",
+                "Chuyên đề 11.3: Mở đầu về điện tử học"
+            ]
+        },
+        "lop_12": {
+            "cac_chu_de": [
+                {
+                    "ten_chu_de": "Vật lí nhiệt",
+                    "yeu_cau_can_dat": [
+                        "Sử dụng mô hình động học phân tử giải thích sự chuyển thể.",
+                        "Vận dụng định luật 1 nhiệt động lực học.",
+                        "Định nghĩa và đo nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hóa hơi riêng."
+                    ]
+                },
+                {
+                    "ten_chu_de": "Khí lí tưởng",
+                    "yeu_cau_can_dat": [
+                        "Vận dụng định luật Boyle, định luật Charles.",
+                        "Vận dụng phương trình trạng thái của khí lí tưởng."
+                    ]
+                },
+                {
+                    "ten_chu_de": "Trường từ (Từ trường)",
+                    "yeu_cau_can_dat": [
+                        "Định nghĩa cảm ứng từ B, đơn vị Tesla.",
+                        "Vận dụng định luật Faraday và định luật Lenz về cảm ứng điện từ.",
+                        "Mô tả các đặc trưng của dòng điện xoay chiều."
+                    ]
+                },
+                {
+                    "ten_chu_de": "Vật lí hạt nhân và phóng xạ",
+                    "yeu_cau_can_dat": [
+                        "Mô tả cấu trúc hạt nhân, độ hụt khối và năng lượng liên kết.",
+                        "Vận dụng định luật phóng xạ và chu kì bán rã.",
+                        "Nêu các nguyên tắc an toàn phóng xạ."
+                    ]
+                }
+            ],
+            "chuyen_de_hoc_tap": [
+                "Chuyên đề 12.1: Dòng điện xoay chiều",
+                "Chuyên đề 12.2: Ứng dụng vật lí trong chẩn đoán y học",
+                "Chuyên đề 12.3: Vật lí lượng tử"
+            ]
+        }
+    }
+}
