@@ -20,6 +20,15 @@
 | $v^2 - v_0^2 = 2a \Delta x$ | Liên hệ vận tốc và quãng đường | Chuyển động thẳng biến đổi đều |
 | $\vec{v}_{13} = \vec{v}_{12} + \vec{v}_{23}$ | Công thức cộng vận tốc (tổng hợp vận tốc) | Hệ quy chiếu chuyển động |
 
+### Rơi tự do (trường hợp riêng: $v_0 = 0$, $a = g$, hướng xuống)
+
+| Công thức | Ý nghĩa | Điều kiện |
+|---|---|---|
+| $v = gt$ | Vận tốc khi rơi | Buả không vận tốc đầu |
+| $h = \frac{1}{2}gt^2$ | Độ cao rơi sau thời gian $t$ | Buả không vận tốc đầu |
+| $v^2 = 2gh$ | Vận tốc khi rơi được độ cao $h$ | Buả không vận tốc đầu |
+| $g \approx 9{,}8 \approx 10 \text{ m/s}^2$ | Gia tốc rơi tự do | Gần mặt Trái Đất, bỏ qua lực cản không khí |
+
 ### Chuyển động tròn đều
 
 | Công thức | Ý nghĩa | Điều kiện áp dụng |
@@ -35,10 +44,13 @@
 | Công thức | Ý nghĩa | Điều kiện áp dụng |
 |---|---|---|
 | $\vec{F} = m\vec{a}$ | Định luật II Newton | Hệ quy chiếu quán tính |
-| $F_{ms} = \mu N$ | Lực ma sát trượt | Vật trượt trên bề mặt |
-| $P = mg$ | Trọng lực (gần mặt đất) | $g \approx 9.8 \approx 10 \text{ m/s}^2$ |
-| $M = F \cdot d$ | Moment lực | $d$ = cánh tay đòn (khoảng cách từ giá lực đến trục quay) |
-| $\sum M = 0$ | Điều kiện cân bằng moment | Vật rắn cân bằng |
+| $F_{ms\ trượt} = \mu_t \cdot N$ | Lực ma sát trượt | Vật đang trượt trên bề mặt |
+| $F_{ms\ nghỉ} \leq \mu_n \cdot N$ | Lực ma sát nghỉ (củc đại) | Vật đứng yên — $\mu_n > \mu_t$ |
+| $P = mg$ | Trọng lực (gần mặt đất) | $g \approx 9{,}8 \approx 10 \text{ m/s}^2$ |
+| $T = mg + ma$ | Lực căng dây (thang máy đi lên) | $a > 0$: nặng hơn; $a < 0$: nhẹ hơn |
+| $M = F \cdot d$ | Moment lực | $d$ = cánh tay đòn (khoảng cách vuông góc từ giá lực đến trục quay) |
+| $\sum M_{thuận} = \sum M_{nghịch}$ | Quy tắc đòn bẩy / cân bằng moment | Vật rắn cân bằng quay |
+| $\sum \vec{F} = \vec{0}$ | Điều kiện cân bằng tịnh tiến | Vật rắn không chuyển động tịnh tiến |
 
 ### Biến dạng vật rắn
 

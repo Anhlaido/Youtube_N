@@ -1,23 +1,48 @@
 {
-  "_comment": "Định nghĩa file nào cần nạp cho từng loại nhiệm vụ. Giúp tiết kiệm token tối đa bằng cách chỉ nạp context cần thiết.",
+  "_comment": "Bản đồ lazy-loading context. Mỗi mode định nghĩa chính xác file nào cần nạp cho từng loại nhiệm vụ — tối ưu token tối đa. Đọc file này khi không chắc nên load gì.",
+  "_last_updated": "2026-05-20",
+  "_version": "3.4",
+
+  "textbook_by_task": {
+    "_comment": "SGK KNTT Vật lí 10 — load đúng bài theo task, không load cả folder",
+    "_location": "knowledge/textbook/lop10/",
+    "_missing": ["bai03_sai_so_do_luong.md — chưa có, cần bổ sung"],
+    "mo_dau":                 ["bai01_lam_quen_vat_li.md", "bai02_an_toan_phong_thi_nghiem.md"],
+    "mo_ta_chuyen_dong":      ["bai04_do_dich_chuyen_quang_duong.md", "bai05_toc_do_van_toc.md", "bai06_thuc_hanh_do_toc_do.md", "bai07_do_thi_do_dich_chuyen_thoi_gian.md"],
+    "chuyen_dong_bien_doi":   ["bai08_chuyen_dong_bien_doi_gia_toc.md", "bai09_chuyen_dong_thang_bien_doi_deu.md", "bai10_roi_tu_do.md"],
+    "dong_luc_hoc":           ["— chưa có, cần OCR Chương III"],
+    "cong_nang_luong":        ["— chưa có, cần OCR Chương IV"],
+    "dong_luong":             ["— chưa có, cần OCR Chương V"],
+    "chuyen_dong_tron_bien_dang": ["— chưa có, cần OCR Chương VI"]
+  },
 
   "task_writing": {
     "_description": "Viết kịch bản video — dùng khi: 'Chạy task <tên>'",
-    "_token_estimate": "~2.500 từ",
+    "_token_estimate": "~3.000 từ (bao gồm curriculum)",
     "required": [
       "config/agent_core.md",
       "input/tasks/<task_id>.json",
       "knowledge/formulas.md",
-      "knowledge/misconceptions.md"
+      "knowledge/misconceptions.md",
+      "knowledge/thuat_ngu.md"
     ],
+    "required_by_grade": {
+      "_note": "Chọn ĐÚNG 1 file theo grade của task — KHÔNG nạp cả 3",
+      "vl10": "knowledge/vl10_curriculum.json",
+      "vl11": "knowledge/vl11_curriculum.json",
+      "vl12": "knowledge/vl12_curriculum.json"
+    },
     "optional_if_exists": [
       "output/<task_id>/creative_brief.md"
     ],
     "load_on_demand": [
-      "knowledge/vl10_curriculum.json → chỉ khi task thuộc Lớp 10",
-      "knowledge/vl11_curriculum.json → chỉ khi task thuộc Lớp 11",
-      "knowledge/vl12_curriculum.json → chỉ khi task thuộc Lớp 12",
-      "config/example_script.md → chỉ khi cần tham khảo voice/hook"
+      "config/example_script.md → chỉ khi cần tham khảo voice/hook mẫu",
+      "knowledge/textbook/lop10/<bai_xx_...>.md → xem textbook_by_task để biết file nào load cho task hiện tại",
+      "knowledge/real_world_examples.md → chỉ khi cần ví dụ thực tế phù hợp bối cảnh VN",
+      "knowledge/thi_nghiem.md → chỉ khi cần đề xuất thí nghiệm minh họa",
+      "knowledge/pop_culture_vn.md → chỉ khi cần hook/ví dụ pop culture cho học sinh",
+      "knowledge/chuyen_de_nang_cao.md → chỉ khi task yêu cầu nội dung nâng cao",
+      "knowledge/nang_luc.json → chỉ khi cần kiểm tra coverage 3 thành phần năng lực CTPT"
     ],
     "do_not_load": [
       "config/channel_roadmap.md",
@@ -25,50 +50,75 @@
       "config/ocr_prompt.md",
       "config/workflow.md",
       "config/script_template.md",
-      "config/interview.md"
+      "config/interview.md",
+      "config/thumbnail_agent.md"
     ]
   },
 
   "task_planning": {
-    "_description": "Lên kế hoạch nội dung, xem roadmap — dùng khi: 'Lên kế hoạch', 'Video tiếp theo nên làm gì?'",
-    "_token_estimate": "~3.000 từ",
+    "_description": "Lên kế hoạch nội dung, tư vấn video tiếp theo — dùng khi: 'Lên kế hoạch', 'Video tiếp theo nên làm gì?'",
+    "_token_estimate": "~2.500 từ",
     "required": [
-      "config/agent_core.md",
       "config/channel_roadmap.md",
       "input/task_index.json"
     ],
     "load_on_demand": [
-      "knowledge/vl10_curriculum.json",
-      "knowledge/vl11_curriculum.json",
-      "knowledge/vl12_curriculum.json"
+      "knowledge/vl10_curriculum.json → xem tổng quan bài VL10 còn lại",
+      "knowledge/vl11_curriculum.json → xem tổng quan bài VL11",
+      "knowledge/vl12_curriculum.json → xem tổng quan bài VL12"
     ],
     "do_not_load": [
+      "config/agent_core.md",
       "config/learning_agent.md",
-      "config/ocr_prompt.md"
+      "config/ocr_prompt.md",
+      "knowledge/formulas.md"
     ]
   },
 
   "review_and_learn": {
-    "_description": "Learner Agent phân tích và tạo Proposal — dùng khi: 'Phân tích kịch bản vừa làm', 'Đề xuất cải tiến'",
-    "_token_estimate": "~2.000 từ",
+    "_description": "Learner Agent phân tích và tạo Proposal — dùng khi: 'Kích hoạt Learner', 'Đề xuất cải tiến', sau khi task hoàn thành",
+    "_token_estimate": "~2.500 từ",
     "required": [
       "config/learning_agent.md",
       "output/<task_id>/review_report.md",
-      "output/<task_id>/<task_id>.md"
+      "output/<task_id>/<task_id>.md",
+      "logs/summary.md"
+    ],
+    "load_on_demand": [
+      "config/example_script.md → khi so sánh chất lượng script với mẫu",
+      "analytics/ → khi có dữ liệu YouTube thực tế"
     ],
     "do_not_load": [
       "config/channel_roadmap.md",
       "config/ocr_prompt.md",
-      "knowledge/khung_chuong_trinh.json"
+      "knowledge/formulas.md",
+      "knowledge/vl10_curriculum.json"
     ]
   },
 
   "interview_session": {
-    "_description": "Phỏng vấn trước khi viết — dùng khi: 'Phỏng vấn cho task <tên>'",
-    "_token_estimate": "~800 từ",
+    "_description": "Phỏng vấn trước khi viết (Bước 0) — dùng khi: 'Phỏng vấn cho task <tên>'",
+    "_token_estimate": "~900 từ",
     "required": [
       "config/interview.md",
       "input/tasks/<task_id>.json"
+    ],
+    "do_not_load": [
+      "config/agent_core.md",
+      "knowledge/formulas.md"
+    ]
+  },
+
+  "thumbnail_session": {
+    "_description": "Tạo prompt thumbnail — dùng khi: 'Tạo thumbnail cho task <tên>'",
+    "_token_estimate": "~1.200 từ",
+    "required": [
+      "config/thumbnail_agent.md",
+      "output/<task_id>/<task_id>.md"
+    ],
+    "do_not_load": [
+      "config/agent_core.md",
+      "knowledge/formulas.md"
     ]
   },
 
@@ -82,11 +132,17 @@
 
   "check_system": {
     "_description": "Kiểm tra, cập nhật hệ thống — dùng khi: 'Kiểm tra hệ thống', 'Đồng bộ config'",
-    "_token_estimate": "~1.500 từ",
+    "_token_estimate": "~500 từ (PROJECT_STATE đã chứa đủ thông tin cơ bản)",
     "required": [
-      "config/agent_core.md",
-      "input/task_index.json",
-      "README.md"
-    ]
+      "input/task_index.json"
+    ],
+    "_note": "PROJECT_STATE.md đã được đọc ở đầu session — không cần nạp lại. Chỉ cần task_index.json để xác nhận status chi tiết."
+  },
+
+  "_token_saving_tips": {
+    "tip1": "PROJECT_STATE.md là file duy nhất cần đọc đầu session — nó chứa đủ context để xử lý 90% yêu cầu thông thường",
+    "tip2": "Chỉ nạp curriculum tương ứng với lớp của task, KHÔNG nạp cả 3 file vl10+vl11+vl12",
+    "tip3": "agent_core.md và task JSON là combo tối thiểu để viết kịch bản — đừng nạp thêm trừ khi cần",
+    "tip4": "Các file deprecated đã chuyển vào archive/deprecated/ — không bao giờ nạp"
   }
 }

@@ -8,13 +8,14 @@
 
 | Thành phần | Status | Ghi chú |
 |---|---|---|
-| `knowledge/` | ✅ Sẵn sàng | formulas.md (VL10 đầy đủ), vl10/11/12_curriculum.json, misconceptions |
-| `config/` | ✅ v3.2 | agent_core.md (file chủ), context_map.json (lazy loading) |
-| `input/tasks/` | ✅ 7 task VL10 | 1 completed, 6 pending |
-| `analytics/` | ⏳ Chờ dữ liệu | Schema đã sẵn sàng |
-| `learning/` | ✅ Sẵn sàng | proposals/, approved/, rejected/, history/ |
-| `output/` | ✅ 1 video | `mo_ta_chuyen_dong/` (score 95) |
-| `logs/` | ✅ Active | `summary.md` đang ghi |
+| `knowledge/` | ✅ Sẵn sàng | formulas.md (VL10 đầy đủ), misconceptions (18 entries), vl10/11/12_curriculum.json |
+| `config/` | ✅ v3.3 | agent_core.md (file chủ), context_map.json v3.3 (lazy loading), deprecated files → archive/ |
+| `input/tasks/` | ✅ 7 task VL10 | 2 completed, 5 pending |
+| `analytics/` | ⏳ Chờ dữ liệu | Sẽ kích hoạt sau video đầu tiên lên kênh |
+| `learning/` | ✅ Đang hoạt động | 1 proposal approved, learner trigger đã cài |
+| `output/` | ✅ 2 video | `mo_ta_chuyen_dong/` (95đ), `chuyen_dong_bien_doi/` (96đ) |
+| `logs/` | ✅ Active | `summary.md` — 2 entries đầy đủ |
+| `archive/deprecated/` | ✅ Dọn dẹp | agent_v1, prompt_v1, memories_v1 đã lưu trữ |
 
 ### 3 Agent trong hệ thống
 
@@ -83,13 +84,13 @@ output/dong_luc_hoc/
 
 | # | Task ID | Nội dung | Thời lượng | Status |
 |---|---|---|---|---|
-| 1 | `mo_dau` | Giới thiệu Vật lí | 25-30 min | ⏳ |
-| 2 | `mo_ta_chuyen_dong` | Mô tả chuyển động | 25-30 min | ✅ |
-| 3 | `chuyen_dong_bien_doi` | Chuyển động biến đổi | 25-30 min | ⏳ |
-| 4 | `dong_luc_hoc` | Động lực học | 28-35 min | ⏳ |
-| 5 | `cong_nang_luong` | Công, năng lượng, công suất | 25-30 min | ⏳ |
-| 6 | `dong_luong` | Động lượng | 25-30 min | ⏳ |
-| 7 | `chuyen_dong_tron_bien_dang` | CĐ tròn + Biến dạng | 25-30 min | ⏳ |
+| 1 | `mo_dau` | Giới thiệu Vật lí | 25-30 min | ◻ chưa làm |
+| 2 | `mo_ta_chuyen_dong` | Mô tả chuyển động | 25-30 min | ✅ (95đ) |
+| 3 | `chuyen_dong_bien_doi` | Chuyển động biến đổi | 25-30 min | ✅ (96đ) |
+| 4 | `dong_luc_hoc` | Động lực học | 28-35 min | ◻ chưa làm |
+| 5 | `cong_nang_luong` | Công, năng lượng, công suất | 25-30 min | ◻ chưa làm |
+| 6 | `dong_luong` | Động lượng | 25-30 min | ◻ chưa làm |
+| 7 | `chuyen_dong_tron_bien_dang` | CĐ tròn + Biến dạng | 25-30 min | ◻ chưa làm |
 
 ---
 
@@ -102,9 +103,13 @@ output/dong_luc_hoc/
 | Câu hỏi phỏng vấn | `config/interview.md` |
 | Lộ trình kênh | `config/channel_roadmap.md` |
 | Ví dụ mẫu voice/hook | `config/example_script.md` |
+| Quy trình Learner/Proposal | `config/learning_agent.md` |
+| Lazy loading context | `config/context_map.json` (v3.3) |
 | Xem proposals | `learning/proposals/` |
 | Bộ công thức | `knowledge/formulas.md` |
+| Hiểu lầm cần tránh | `knowledge/misconceptions.md` (18 entries) |
 | Khung chương trình | `knowledge/vl10_curriculum.json` |
+| File đã lỗi thời | `archive/deprecated/` (agent_v1, prompt_v1, memories_v1) |
 
 ---
 
