@@ -1,162 +1,162 @@
-# 🗺️ Lộ trình Xây dựng Kênh YouTube "Vật lí vui"
+# 🗺️ Roadmap for Building "Vật lí vui" YouTube Channel
 
-> Kênh edutainment Vật lí THPT, bám sát CTPT 2018
-> Mục tiêu: Trở thành kênh Vật lí hàng đầu cho học sinh Việt Nam
+> Physics THPT edutainment channel, aligned with the GDPT 2018 curriculum.
+> Goal: Become the leading Physics channel for Vietnamese students.
 
 ---
 
-## Phase 1: Foundation (Tháng 1-3) — "Đặt nền móng"
+## Phase 1: Foundation (Months 1-3) — "Laying the Groundwork"
 
-### Mục tiêu
-- Xuất bản **12-15 video** đầu tiên
-- Xây dựng brand identity rõ ràng
-- Đạt **500 subscribers**
+### Goal
+- Publish the first **12-15 videos**.
+- Build a clear brand identity.
+- Reach **500 subscribers**.
 
-### Nội dung ưu tiên — Vật lí 10 (dễ tiếp cận nhất)
+### Priority Content — Physics 10 (Most accessible)
 
-| # | Chương | Video đề xuất | Task ID | Priority |
+| # | Chapter | Proposed Video Topic | Task ID | Priority |
 |---|---|---|---|---|
-| 1 | Mở đầu | Giới thiệu Vật lí | mo_dau | 🔴 High |
-| 2 | Động học | Mô tả chuyển động | mo_ta_chuyen_dong | 🔴 High |
-| 3 | Động học | Chuyển động biến đổi | chuyen_dong_bien_doi | 🔴 High |
-| 4 | Động lực học | Động lực học | dong_luc_hoc | 🔴 High |
-| 5 | Công, NL, CS | Công, năng lượng, công suất | cong_nang_luong | 🟡 Medium |
-| 6 | Động lượng | Động lượng | dong_luong | 🟡 Medium |
-| 7 | CĐ tròn + BĐ | CĐ tròn + Biến dạng vật rắn | chuyen_dong_tron_bien_dang | 🟡 Medium |
+| 1 | Introduction | Introduction to Physics | mo_dau | 🔴 High |
+| 2 | Kinematics | Describing Motion | mo_ta_chuyen_dong | 🔴 High |
+| 3 | Kinematics | Uniformly Accelerated Motion | chuyen_dong_bien_doi | 🔴 High |
+| 4 | Dynamics | Dynamics (Newton's Laws) | dong_luc_hoc | 🔴 High |
+| 5 | Work & Energy | Work, energy, power | cong_nang_luong | 🟡 Medium |
+| 6 | Momentum | Momentum | dong_luong | 🟡 Medium |
+| 7 | Circular Motion | Circular motion + deformation of solids | chuyen_dong_tron_bien_dang | 🟡 Medium |
 
-### Chiến lược
-- **2 video/tuần** — thứ 3 và thứ 6
-- Tập trung video **dạng giải thích hiện tượng** (dễ viral)
-- Mỗi video kèm Shorts/Reels (trích 30-60s hay nhất)
-- Thumbnail thống nhất: nền gradient xanh-tím, chữ to, hình minh họa bắt mắt
+### Strategy
+- **2 videos/week** — Tuesdays and Fridays.
+- Focus on **explanation style videos** (easier to go viral).
+- Pair each video with Shorts/Reels (extracting the best 30-60s).
+- Unified Thumbnail design: Blue-to-purple gradient background, large bold text, eye-catching illustration.
 
 ### KPIs
-- [ ] 15 video published
+- [ ] 15 videos published
 - [ ] 500 subscribers
-- [ ] Avg. view duration > 50%
-- [ ] 1 video đạt > 5.000 views
+- [ ] Avg. watch duration > 50%
+- [ ] 1 video reaching > 5,000 views
 
 ---
 
-## Phase 2: Growth (Tháng 4-6) — "Tăng tốc"
+## Phase 2: Growth (Months 4-6) — "Acceleration"
 
-### Mục tiêu
-- Xuất bản thêm **20-25 video**
-- Mở rộng sang **Vật lí 11**
-- Đạt **2.000 subscribers**
+### Goal
+- Publish **20-25 additional videos**.
+- Expand into **Physics 11**.
+- Reach **2,000 subscribers**.
 
-### Nội dung mở rộng
+### Expanded Content
 
-| Lớp | Chương | Chủ đề hot | Lý do ưu tiên |
+| Grade | Chapter | Hot Topic | Priority Rationale |
 |---|---|---|---|
-| 10 | Chương còn lại | Hoàn thiện bộ VL10 | Nền tảng |
-| 11 | Điện học | Định luật Coulomb, Điện trường | Search volume cao |
-| 11 | Quang học | Phản xạ, Khúc xạ | Dễ demo visual |
-| Mix | Viral series | "Vật lí trong phim" (5 tập) | Thu hút sub mới |
+| 10 | Remaining | Complete Physics 10 | Foundational coverage |
+| 11 | Electricity | Coulomb's Law, Electric Fields | High search volume |
+| 11 | Optics | Reflection, Refraction | Highly visual demonstrations |
+| Mix | Viral Series | "Physics in Movies" (5 episodes) | Attracts new subscribers |
 
-### Chiến lược mới
-- **Series "Vật lí trong phim"**: Marvel, Interstellar, Oppenheimer → giải thích vật lí đằng sau
-- **Collaboration**: mời học sinh giỏi review video, react
-- **Community tab**: đăng câu hỏi, poll, quiz hàng tuần
-- **SEO tối ưu**: dùng `skill_keyword_research` cho mọi video
+### New Strategy
+- **"Physics in Movies" Series**: Explaining the physics behind Marvel, Interstellar, Oppenheimer, etc.
+- **Collaborations**: Invite top students to review videos or create reaction videos.
+- **Community Tab**: Post questions, polls, and weekly quizzes.
+- **SEO Optimization**: Use keyword research for all video indexing.
 
 ### KPIs
-- [ ] 35-40 video tổng cộng
-- [ ] 2.000 subscribers
-- [ ] 3 video đạt > 10.000 views
-- [ ] Xuất hiện trong YouTube Search top 10 cho "vật lí 10"
+- [ ] 35-40 total videos published
+- [ ] 2,000 subscribers
+- [ ] 3 videos reaching > 10,000 views
+- [ ] Appear in the top 10 YouTube search results for "vật lí 10"
 
 ---
 
-## Phase 3: Authority (Tháng 7-12) — "Trở thành kênh uy tín"
+## Phase 3: Authority (Months 7-12) — "Establish Authority"
 
-### Mục tiêu
-- Hoàn thiện bộ **Vật lí 10 + 11**
-- Bắt đầu **Vật lí 12** (đón mùa thi)
-- Đạt **10.000 subscribers** + monetization
-- Đạt **4.000 giờ xem**
+### Goal
+- Complete the entire **Physics 10 + 11** curriculum series.
+- Start **Physics 12** (aligning with exam season).
+- Reach **10,000 subscribers** + unlock monetization.
+- Accumulate **4,000 watch hours**.
 
-### Nội dung chiến lược
+### Strategic Content
 
-| Thời điểm | Nội dung | Lý do |
+| Timing | Content Topic | Rationale |
 |---|---|---|
-| T7-T8 (hè) | Series tổng ôn VL10, "thí nghiệm tại nhà" | Học sinh rảnh, dễ viral |
-| T9-T10 | VL12 chương Dao động, Sóng | Học sinh 12 bắt đầu học |
-| T11-T12 | Đề thi, mẹo giải nhanh, tổng ôn | Mùa thi, search volume đỉnh |
+| Jul-Aug (Summer) | Grade 10 review series, "Home Experiments" | Students have free time, easy to go viral |
+| Sep-Oct | Phys 12: Oscillations, Waves | Grade 12 students start learning these |
+| Nov-Dec | Mock exams, quick-solving tips, overall review | Exam season, peak search volume |
 
-### Series đặc biệt
-- 🎬 **"1 phút Vật lí"** — Shorts series, giải thích 1 khái niệm trong 60s
-- 🧪 **"Thí nghiệm tại nhà"** — học sinh tự làm, quay lại, gửi cho kênh
-- 📝 **"Countdown thi"** — 30 ngày trước thi, mỗi ngày 1 video ngắn
+### Special Series
+- 🎬 **"1 Minute of Physics"** — Shorts series explaining one concept in 60s.
+- 🧪 **"Home Experiments"** — Students film themselves doing simple experiments and send them to the channel.
+- 📝 **"Exam Countdown"** — A short video daily for 30 days leading up to final exams.
 
 ### KPIs
-- [ ] 60-80 video tổng cộng
-- [ ] 10.000 subscribers (đủ điều kiện monetize)
-- [ ] 4.000 giờ xem (đủ điều kiện monetize)
-- [ ] Top 3 kênh VL THPT tiếng Việt trên YouTube
+- [ ] 60-80 total videos published
+- [ ] 10,000 subscribers (monetization eligibility)
+- [ ] 4,000 watch hours (monetization eligibility)
+- [ ] Ranked in the top 3 Vietnamese high school Physics YouTube channels
 
 ---
 
-## 📊 Content Matrix — Tổng quan nội dung theo lớp
+## 📊 Content Matrix — Curriculum Coverage
 
-### Vật lí 10 (CTPT 2018)
+### Physics 10 (GDPT 2018)
 
-| Chương | Chủ đề chính | Số video dự kiến | Phase |
+| Chapter | Core Topics | Estimated Videos | Phase |
 |---|---|---|---|
-| 1. Động học | Chuyển động thẳng, Rơi tự do | 3-4 | Phase 1 |
-| 2. Động lực học | 3 định luật Newton, Lực ma sát | 4-5 | Phase 1 |
-| 3. Năng lượng | Động năng, Thế năng, Bảo toàn NL | 3-4 | Phase 1-2 |
-| 4. Moment lực | Moment, Cân bằng vật rắn | 2-3 | Phase 2 |
+| 1. Kinematics | Linear motion, Free fall | 3-4 | Phase 1 |
+| 2. Dynamics | Newton's 3 laws, Friction | 4-5 | Phase 1 |
+| 3. Energy | Kinetic, Potential, Conservation of mechanical energy | 3-4 | Phase 1-2 |
+| 4. Moment of Force | Moment, Equilibrium of rigid bodies | 2-3 | Phase 2 |
 
-### Vật lí 11 (CTPT 2018)
+### Physics 11 (GDPT 2018)
 
-| Chương | Chủ đề chính | Số video dự kiến | Phase |
+| Chapter | Core Topics | Estimated Videos | Phase |
 |---|---|---|---|
-| 1. Dao động | Dao động điều hòa, Con lắc | 4-5 | Phase 2 |
-| 2. Sóng | Sóng cơ, Sóng âm | 3-4 | Phase 2 |
-| 3. Điện trường | Coulomb, Điện trường, Điện thế | 4-5 | Phase 2-3 |
-| 4. Dòng điện | Định luật Ohm, Mạch điện | 3-4 | Phase 3 |
+| 1. Oscillations | Simple harmonic motion, Pendulums | 4-5 | Phase 2 |
+| 2. Waves | Mechanical waves, Sound waves | 3-4 | Phase 2 |
+| 3. Electric Field | Coulomb, Electric field, Potential | 4-5 | Phase 2-3 |
+| 4. Electric Current | Ohm's Law, Circuits | 3-4 | Phase 3 |
 
-### Vật lí 12 (CTPT 2018)
+### Physics 12 (GDPT 2018)
 
-| Chương | Chủ đề chính | Số video dự kiến | Phase |
+| Chapter | Core Topics | Estimated Videos | Phase |
 |---|---|---|---|
-| 1. Điện xoay chiều | Mạch RLC, Cộng hưởng | 4-5 | Phase 3 |
-| 2. Quang học | Giao thoa, Nhiễu xạ | 3-4 | Phase 3 |
-| 3. Vật lí hạt nhân | Phóng xạ, Phản ứng hạt nhân | 3-4 | Phase 3 |
-| 4. Thiên văn học | Hệ Mặt Trời, Vũ trụ | 2-3 | Phase 3 |
+| 1. AC Current | RLC circuits, Resonance | 4-5 | Phase 3 |
+| 2. Optics | Interference, Diffraction | 3-4 | Phase 3 |
+| 3. Nuclear Physics | Radioactivity, Nuclear reactions | 3-4 | Phase 3 |
+| 4. Astronomy | Solar System, Universe | 2-3 | Phase 3 |
 
-**Tổng dự kiến: 60-80 video** cho toàn bộ chương trình 10-11-12.
+**Total Estimated Output: 60-80 videos** covering Grades 10-12.
 
 ---
 
 ## 🎨 Brand Guidelines
 
 ### Visual Identity
-- **Màu chủ đạo**: Gradient xanh dương → tím (#1a73e8 → #7c3aed)
-- **Font thumbnail**: Bold, sans-serif (Montserrat hoặc tương đương)
-- **Layout thumbnail**: Hình minh họa bên trái, text lớn bên phải, nền gradient
-- **Intro video**: 3s, logo + tên kênh + nhạc signature
+- **Primary Colors**: Gradient blue-to-purple (#1a73e8 → #7c3aed).
+- **Thumbnail Font**: Bold, sans-serif (Montserrat or equivalent).
+- **Thumbnail Layout**: Large main subject on the left, big text on the right, gradient background.
+- **Video Intro**: 3-second signature intro with logo, channel name, and sound effect.
 
 ### Tone of Voice
-- Xưng "mình", gọi "các bạn"
-- Hào hứng, gần gũi, như anh chị mentor
-- Không giáo điều, không lên lớp
-- Luôn kết nối vật lí với đời thường
+- Self-address: "mình", audience address: "các bạn".
+- Enthusiastic, friendly, acting as a supportive mentor.
+- Never preach or act like a school lecturer.
+- Always connect physics principles with everyday life.
 
-### Tần suất đăng
-- **Giai đoạn đầu**: 2 video/tuần (Thứ 3, Thứ 6, 18h)
-- **Khi ổn định**: 3 video/tuần + 2 Shorts
-- **Mùa thi (T4-T6)**: tăng lên 4-5 video/tuần
+### Upload Schedule
+- **Initial Stage**: 2 videos/week (Tuesdays and Fridays at 6:00 PM).
+- **Stable Stage**: 3 videos/week + 2 Shorts.
+- **Exam Season (Apr-Jun)**: Increase to 4-5 videos/week.
 
 ---
 
-## ⚡ Quick Wins — Video dễ viral nhất (làm trước)
+## ⚡ Quick Wins — High Viral Potential Topics
 
-Những video có tiềm năng viral cao, nên ưu tiên xuất bản sớm:
+Topics with high viral potential to be prioritized early:
 
-1. 🏆 **"Tại sao bạn ngã khi xe phanh gấp?"** — Quán tính (đời thường, ai cũng trải qua)
-2. 🏆 **"Usain Bolt có thắng được báo không?"** — Tốc độ, gia tốc (so sánh thú vị)
-3. 🏆 **"Vật lí trong Marvel: Búa Thor nặng bao nhiêu?"** — Lực, khối lượng (pop culture)
-4. 🏆 **"Tại sao nhảy dù không chết?"** — Lực cản, vận tốc giới hạn (kịch tính)
-5. 🏆 **"GPS biết bạn đi bao nhanh bằng cách nào?"** — Vận tốc, tương đối tính (tech)
+1. 🏆 **"Why do you fall when the bus brakes?"** — Inertia (common experience, highly relatable).
+2. 🏆 **"Can Usain Bolt outrun a cheetah?"** — Speed, acceleration (fun comparison).
+3. 🏆 **"Physics in Marvel: How heavy is Thor's Hammer?"** — Force, mass (pop culture hook).
+4. 🏆 **"Why doesn't parachuting kill you?"** — Air resistance, terminal velocity (dramatic hook).
+5. 🏆 **"How does GPS know how fast you are moving?"** — Velocity, relativity (tech hook).

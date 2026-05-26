@@ -1,157 +1,163 @@
-# 🚀 SESSION BOOT — Physics YouTube Pipeline v3.2
-> **Dành cho AI:** Đọc file này ĐẦU TIÊN. Nó chứa ĐỦ context để trả lời 90% yêu cầu thông thường mà KHÔNG cần nạp thêm file nào.
-> Chỉ nạp thêm file khi được chỉ dẫn rõ trong mục "Khi nào cần đọc thêm" bên dưới.
-> **Cập nhật:** 2026-05-20 | v3.2
+# 🚀 SESSION BOOT — Physics YouTube Pipeline v3.5
+> **For AI:** Read this file FIRST. It contains ENOUGH context to answer 90% of normal requests WITHOUT loading any other files.
+> Only load additional files when explicitly instructed in the "When to Load More Files" section below.
+> **Updated:** 2026-05-24 | v3.5 (Stable)
 
 ---
 
-## ⚡ QUICK STATUS (Đọc trong 10 giây)
+## ⚡ QUICK STATUS (10-Second Read)
 
-| Hạng mục | Trạng thái |
+| Item | Status |
 |---|---|
-| **Task hoàn thành** | 2/7 VL10 (`mo_ta_chuyen_dong` ✅ 95đ, `chuyen_dong_bien_doi` ✅ 96đ) |
-| **Task tiếp theo** | `dong_luc_hoc` hoặc `mo_dau` — chờ chỉ thị |
-| **Proposals** | 1 đã approved (`proposal_2026_05_20_1`) — `learning/proposals/` trống, sẵn sàng nhận mới |
-| **File cốt lõi** | `config/agent_core.md` (đọc khi viết kịch bản) |
-| **Version** | v3.4 — stable |
+| **Completed Tasks** | 2/7 Physics 10 (`mo_ta_chuyen_dong` ✅ 95 pts, `chuyen_dong_bien_doi` ✅ 96 pts) |
+| **Next Task** | `dong_luc_hoc` or `mo_dau` — awaiting instruction |
+| **Proposals** | 1 approved (`proposal_2026_05_20_1`) — `learning/proposals/` is empty, ready for new entries |
+| **Core File** | `config/agent_core.md` (read when writing scripts) |
+| **System Version** | v3.5 — stable |
 
 ---
 
-## 🗺️ BẢN ĐỒ TASK VL10
+## 🗺️ PHYSICS 10 TASK MAP
 
-| Task ID | Nội dung | Status | Score |
+| Task ID | Topic | Status | Score |
 |---|---|---|---|
-| `mo_dau` | Giới thiệu Vật lí | ⬜ chưa làm | — |
-| `mo_ta_chuyen_dong` | Mô tả chuyển động | ✅ hoàn thành | 95 |
-| `chuyen_dong_bien_doi` | Chuyển động biến đổi đều (Gia tốc, đồ thị v-t) | ✅ hoàn thành | 96 |
-| `dong_luc_hoc` | Động lực học (3 ĐL Newton + phân loại lực, 28-35 min) | ⬜ chưa làm | — |
-| `cong_nang_luong` | Công, năng lượng, công suất | ⬜ chưa làm | — |
-| `dong_luong` | Động lượng (bảo toàn, xung lực, va chạm) | ⬜ chưa làm | — |
-| `chuyen_dong_tron_bien_dang` | CĐ tròn + Biến dạng vật rắn | ⬜ chưa làm | — |
+| `mo_dau` | Introduction to Physics | ⬜ Pending | — |
+| `mo_ta_chuyen_dong` | Describing Motion | ✅ Completed | 95 |
+| `chuyen_dong_bien_doi` | Uniformly Accelerated Motion (Acceleration, v-t graphs) | ✅ Completed | 96 |
+| `dong_luc_hoc` | Dynamics (3 Newton's Laws + Force Classification, 28-35 min) | ⬜ Pending | — |
+| `cong_nang_luong` | Work, Energy, Power | ⬜ Pending | — |
+| `dong_luong` | Momentum (Conservation, Impulse, Collisions) | ⬜ Pending | — |
+| `chuyen_dong_tron_bien_dang` | Circular Motion + Deformation of Solids | ⬜ Pending | — |
 
 ---
 
-## 🤖 LỆnh → HÀNH ĐỘNG (Tra cứu nhanh)
+## 🤖 COMMANDS → ACTIONS (Quick Reference)
 
-| Người dùng nói | AI làm ngay | File cần nạp thêm |
+| User Command | AI Action | Required Additional Files |
 |---|---|---|
-| `"Chạy task <tên>"` | Hỏi 3 câu phỏng vấn (hoặc bỏ qua nếu "tự làm") → pipeline | `agent_core.md` + task JSON + `formulas.md` + `misconceptions.md` + curriculum |
-| `"Viết luôn task <tên>"` | Bỏ qua phỏng vấn + dàn ý, viết thẳng | Như trên |
-| `"Kiểm tra hệ thống"` | Báo cáo từ file này + task_index.json | `task_index.json` |
-| `"Lên kế hoạch"` | Tư vấn từ roadmap | `channel_roadmap.md` + `task_index.json` |
-| `"Duyệt proposal"` | Hiện danh sách proposal chờ duyệt | `learning/proposals/` |
-| `"Kích hoạt Learner"` | Phân tích task vừa xong, tạo proposal | `learning_agent.md` + `review_report.md` |
-| `"OCR sách"` | Chạy pipeline OCR | `ocr_prompt.md` |
+| `"Run task <name>"` / `"Chạy task <tên>"` | Ask 3 interview questions (or skip if "do it yourself" / "tự làm") → run pipeline | `agent_core.md` + task JSON + `formulas.md` + `misconceptions.md` + curriculum |
+| `"Write task <name> now"` / `"Viết luôn task <tên>"` | Skip interview + outline, write script directly | Same as above |
+| `"Check system"` / `"Kiểm tra hệ thống"` | Report status from this file + `task_index.json` | `task_index.json` |
+| `"Plan roadmap"` / `"Lên kế hoạch"` | Consult channel roadmap | `channel_roadmap.md` + `task_index.json` |
+| `"Approve proposal"` / `"Duyệt proposal"` | List proposals waiting for approval | `learning/proposals/` |
+| `"Activate Learner"` / `"Kích hoạt Learner"` | Analyze completed task, generate proposal | `learning_agent.md` + `review_report.md` |
+| `"OCR book"` / `"OCR sách"` | Run OCR pipeline | `ocr_prompt.md` |
 
 ---
 
-## 🧠 QUY TẮC VÀNG (Luôn áp dụng, không cần đọc lại)
+## 🧠 GOLDEN RULES (Always Apply)
 
 ```
-✅ File kịch bản:   output/<task_id>/<task_id>.md  (KHÔNG phải script.md)
-✅ Bước 2.5:        LUÔN trình bày dàn ý 10-15 dòng TRƯỚC khi viết 4000 từ
-                    (trừ khi user nói "viết luôn")
-✅ Learner:         KHÔNG sửa config — chỉ tạo Proposal ở learning/proposals/
-✅ Format video:    25-30 phút | 5-7 Segments | Ascending Value | Re-hook mỗi 3-5 phút
-✅ Log:             Sau mỗi task → ghi vào logs/summary.md
-✅ Deprecated:      agent.md, prompt.md, memories.md → đã archive, KHÔNG đọc
+✅ Script file:      output/<task_id>/<task_id>.md  (NOT script.md)
+✅ Step 2.5:         ALWAYS present a 10-15 line outline BEFORE writing 4000 words
+                     (unless user says "write directly" / "viết luôn")
+✅ Learner:          NEVER modify configs directly — only create Proposals in learning/proposals/
+✅ Video format:     25-30 minutes | 5-7 Segments | Ascending Value | Re-hook every 3-5 minutes
+✅ Script Language:  The output video script narration MUST be written in Vietnamese
+✅ Log:              After each task → log to logs/summary.md
+✅ Deprecated:       agent.md, prompt.md, memories.md → deleted (previously archived)
 ```
 
 ---
 
-## 🏗️ KIẾN TRÚC FILE (Tham chiếu nhanh)
+## 🏗️ FILE ARCHITECTURE (Quick Reference)
 
 ```
 config/
-  agent_core.md       ← Đọc khi viết kịch bản (Role, Pipeline, Format, Constraints)
-  agent_test.md       ← Rubric chấm điểm (Tester đọc)
-  context_map.json    ← Bản đồ lazy-loading — TỐI ƯU TOKEN
-  learning_agent.md   ← Quy trình Learner (chỉ đọc khi cần)
-  channel_roadmap.md  ← Chiến lược kênh (chỉ đọc khi lên kế hoạch)
-  interview.md        ← Câu hỏi phỏng vấn (Bước 0)
-  thumbnail_agent.md  ← Tạo prompt thumbnail
-  example_script.md   ← Kịch bản mẫu tham khảo voice/hook
+  agent_core.md       ← Read when writing scripts (Role, Pipeline, Format, Constraints, Tools)
+  agent_test.md       ← Scoring Rubric (Tester reads)
+  context_map.json    ← Lazy-loading map — TOKEN OPTIMIZATION
+  drafting_protocol.md← Multi-turn 3-stage drafting rules (REQUIRED for script writing)
+  learning_agent.md   ← Learner process (read only when needed)
+  channel_roadmap.md  ← Channel strategy (read only when planning)
+  interview.md        ← Pre-production interview questions (Step 0)
+  example_script.md   ← Sample script for tone/voice/hook reference
 
 knowledge/
-  formulas.md           ← Công thức chuẩn (VL10 đầy đủ: động học, rơi tự do, động lực học, moment) — BỮỘC đọc khi viết kịch bản
-  misconceptions.md     ← Hiểu lầm cần tránh (24 entries: VL10 đầy đủ) — BỮỘC đọc khi viết kịch bản
-  thuat_ngu.md          ← Thuật ngữ chuẩn CTPT 2018 + ký hiệu + cách viết — BỮỘC đọc khi viết kịch bản
-  real_world_examples.md ← Ngân hàng ví dụ thực tế VN (phân loại theo task) — Đọc khi cần ví dụ
-  thi_nghiem.md         ← Ngân hàng thí nghiệm đơn giản (nhà/trường) — Đọc khi cần thí nghiệm
-  pop_culture_vn.md     ← Ngân hàng pop culture (phim/game/meme) phù hợp học sinh 2024-2026
-  vl10_curriculum.json  ← YCCĐ VL10 — đọc khi task thuộc lớp 10
-  vl11_curriculum.json  ← YCCĐ VL11 — đọc khi task thuộc lớp 11
-  vl12_curriculum.json  ← YCCĐ VL12 — đọc khi task thuộc lớp 12
-  wiki.md               ← Thông tin kênh "Vật lí vui" (đọc khi cần định hướng)
-  chuyen_de_nang_cao.md ← Nội dung nâng cao (đọc khi task cần chiều sâu)
-  nang_luc.json         ← 3 thành phần năng lực CTPT 2018 (xem context_map)
-  textbook/lop10/       ← SGK KNTT Vật lí 10 (9 bài, đã OCR) — load theo task qua context_map.textbook_by_task
-    bai01_lam_quen_vat_li.md          → task: mo_dau
-    bai02_an_toan_phong_thi_nghiem.md → task: mo_dau
-    ⚠️ bai03_sai_so_do_luong.md       → THIẾU — cần OCR bổ sung
-    bai04_do_dich_chuyen_quang_duong.md → task: mo_ta_chuyen_dong
-    bai05_toc_do_van_toc.md           → task: mo_ta_chuyen_dong
-    bai06_thuc_hanh_do_toc_do.md      → task: mo_ta_chuyen_dong
-    bai07_do_thi_do_dich_chuyen_thoi_gian.md → task: mo_ta_chuyen_dong
-    bai08_chuyen_dong_bien_doi_gia_toc.md → task: chuyen_dong_bien_doi
-    bai09_chuyen_dong_thang_bien_doi_deu.md → task: chuyen_dong_bien_doi
-    bai10_roi_tu_do.md                → task: chuyen_dong_bien_doi
-    ⚠️ Chương III-VI                  → THIẾU — cần OCR cho dong_luc_hoc, cong_nang_luong, dong_luong, CĐ tròn
+  formulas.md           ← Standard formulas (Complete Phys 10) — REQUIRED
+  misconceptions.md     ← Common student misconceptions (24 entries) — REQUIRED
+  thuat_ngu.md          ← Terminology mapping for GDPT 2018 — REQUIRED
+  real_world_examples.md ← Vietnamese real-world examples database
+  thi_nghiem.md         ← Simple experiment database (home/school)
+  pop_culture_vn.md     ← Pop culture references (2024-2026)
+  vl10_curriculum.json  ← Learning outcomes for Grade 10
+  vl11_curriculum.json  ← Learning outcomes for Grade 11
+  vl12_curriculum.json  ← Learning outcomes for Grade 12
+  wiki.md               ← Channel orientation "Vật lí vui"
+  chuyen_de_nang_cao.md ← Deep-dive topics
+  nang_luc.json         ← 3 core competency components of GDPT 2018
+  textbook/lop10/       ← Grade 10 textbook (9 chapters, OCR'ed)
+    ⚠️ Chapters III-VI  → MISSING — needs OCR
+
+tools/                  ← 🆕 Executable validation & pipeline tools
+  validate.py           ← Real script validation (LaTeX, word count, terminology, structure)
+  pipeline_checklist.md ← Step-by-step execution tracker (copy per task)
 
 input/
-  task_index.json       ← Danh sách 7 task + status
-  tasks/<task_id>.json  ← Chi tiết từng task
+  task_index.json       ← List of 7 tasks + statuses
+  tasks/<task_id>.json  ← Individual task details
 
 output/<task_id>/
   <task_id>.md, visual_script.md, metadata.md,
-  thumbnail_prompt.md, review_report.md, [creative_brief.md]
+  review_report.md, [creative_brief.md]
+output/_golden/         ← 🆕 Golden test case baseline (placeholder until first ≥90 script)
 
 learning/
-  proposals/  ← Proposal chờ duyệt (Learner tạo, user duyệt)
-  approved/   ← Đã duyệt + applied
-  rejected/   ← Đã từ chối
-  history/    ← Lưu trữ lâu dài
+  proposals/  ← Proposals pending review
+  approved/   ← Approved + applied proposals
+  rejected/   ← Rejected proposals
+  history/    ← Long-term archive
 
-archive/deprecated/   ← agent_v1, prompt_v1, memories_v1 (ĐÃ LỖI THỜI)
-logs/summary.md       ← Lịch sử chạy pipeline
+logs/summary.md       ← Pipeline execution history
 ```
 
 ---
 
-## 💬 CHAT MEMORY — Log Phiên Làm Việc
+## 💬 CHAT MEMORY — Work Session Logs
 
-> **Mục đích:** AI mới đọc phần này là nắm ngay context mà không cần hỏi lại.
-> **Quy tắc:** Cập nhật cuối mỗi phiên làm việc TRƯỚC khi kết thúc session.
+> **Purpose:** Allows new AI sessions to grasp the current context instantly without asking again.
+> **Rule:** Update this section at the end of each session BEFORE finishing.
 
-### [2026-05-20] — Bổ sung knowledge base (phiên này)
-- **Việc đã làm:**
-  - Phân tích gap: ngôn ngữ, kiến thức VL, dữ liệu còn thiếu
-  - Tạo `knowledge/thuat_ngu.md` — thuật ngữ chuẩn CTPT 2018 (5 phần, ký hiệu, cách viết)
-  - Tạo `knowledge/real_world_examples.md` — ngân hàng ví dụ VN (50+ ví dụ, phân loại theo task)
-  - Tạo `knowledge/thi_nghiem.md` — ngân hàng thí nghiệm (nhà/trường, phân loại WOW factor)
-  - Tạo `knowledge/pop_culture_vn.md` — ngân hàng pop culture học sinh 2024-2026
-  - Bổ sung `formulas.md`: rơi tự do, ma sát nghỉ, lực căng dây, quy tắc moment đầy đủ
-  - Bổ sung `misconceptions.md`: đồ thị v-t/x-t + moment lực (6 entries mới) → tổng 24 entries
-  - Cập nhật `context_map.json`: `thuat_ngu.md` vào required, 3 file mới vào load_on_demand
-- **Thay đổi quan trọng:** hệ thống có 3 loại ngân hàng mới (ví dụ thực tế / thí nghiệm / pop culture) — AI không cần tự nghĩ ví dụ nữa
-- **Next action:** sẵn sàng chạy task `dong_luc_hoc` hoặc `mo_dau`
+### [2026-05-24] — v3.5 System Consistency Sync (Current)
+- **Work done:**
+  - Full system audit: unified version across all files to v3.5.
+  - Fixed incorrect rename notes (files `thuat_ngu.md`, `thi_nghiem.md`, `chuyen_de_nang_cao.md` retain their Vietnamese names).
+  - Added `drafting_protocol.md` to `context_map.json`.
+  - Updated `project_config.json` knowledge section (added 5 missing files).
+  - Unified Production Notes column format (5 cols) in `script_template.md`.
+  - Expanded `wiki.md` to reflect full v3.5 system capabilities.
+
+### [2026-05-24] — System Translation to English
+- **Work done:**
+  - Translated all core system files, configurations, indices, and knowledge base files into English to optimize token usage and AI understanding.
+  - Retained Vietnamese for user-agent chat communication and the generated YouTube video script narration contents.
+  - Note: Knowledge files (`thuat_ngu.md`, `thi_nghiem.md`, `chuyen_de_nang_cao.md`) kept their original Vietnamese filenames for consistency with all cross-references.
+
+### [2026-05-20] — Knowledge Base Expansion
+- **Work done:**
+  - Gap analysis on language, physics content, and missing data.
+  - Created `knowledge/thuat_ngu.md` — standard GDPT 2018 terminology.
+  - Created `knowledge/real_world_examples.md` — Vietnamese real-world examples (50+ entries).
+  - Created `knowledge/thi_nghiem.md` — Simple experiments with WOW factors.
+  - Created `knowledge/pop_culture_vn.md` — Pop culture references for students.
+  - Expanded `formulas.md` (free fall, friction, tension, moment rules) and `misconceptions.md` (v-t/x-t graphs + moment of force, now 24 entries).
+  - Updated `context_map.json`: added `thuat_ngu.md` to required, and 3 new files to load-on-demand.
 
 ### [2026-05-05] — Task chuyen_dong_bien_doi
-- Thumbnail: Bỏ HTML/JSON, chuyển sang prompt tiếng Anh cho AI Nano Banana
-- Wiki: Tạo `knowledge/wiki.md` — thông tin kênh "Vật lí vui"
-- Task `chuyen_dong_bien_doi`: PASS, Score 96/100
+- Thumbnail: Removed HTML/JSON output, switched to English prompt for Nano Banana.
+- Wiki: Created `knowledge/wiki.md` — channel guidelines.
+- Task `chuyen_dong_bien_doi` completed: PASS, Score 96/100.
 
 ---
 
-## 📌 KHI NÀO CẦN ĐỌC THÊM FILE?
+## 📌 WHEN TO LOAD MORE FILES?
 
-| Tình huống | File cần nạp thêm | Không nạp |
+| Situation | Files to Load | Files NOT to Load |
 |---|---|---|
-| Viết kịch bản bất kỳ | `agent_core.md` + task JSON + `formulas.md` + `misconceptions.md` + curriculum lớp tương ứng | `channel_roadmap.md`, `learning_agent.md`, `ocr_prompt.md`, `workflow.md` |
-| Cần tham khảo giọng văn/hook | `example_script.md` | — |
-| Tạo thumbnail | `thumbnail_agent.md` + `output/<task_id>/<task_id>.md` | — |
-| Lên kế hoạch kênh | `channel_roadmap.md` + `task_index.json` | `learning_agent.md` |
-| Learner phân tích | `learning_agent.md` + `review_report.md` + kịch bản | `channel_roadmap.md` |
-| Phỏng vấn trước khi viết | `interview.md` + task JSON | — |
+| Writing any script | `agent_core.md` + task JSON + `formulas.md` + `misconceptions.md` + `thuat_ngu.md` + relevant grade curriculum | `channel_roadmap.md`, `learning_agent.md`, `ocr_prompt.md`, `workflow.md` |
+| Referencing style/hook | `example_script.md` | — |
+| Planning channel roadmap | `channel_roadmap.md` + `task_index.json` | `learning_agent.md` |
+| Learner analysis | `learning_agent.md` + `review_report.md` + script | `channel_roadmap.md` |
+| Interviewing before writing | `interview.md` + task JSON | — |
 
-> 💡 **Nguyên tắc tối ưu token:** Chỉ nạp file khi thực sự cần cho task hiện tại. File này + `agent_core.md` = đủ cho 95% công việc viết kịch bản.
+> 💡 **Token Saving Principle:** Only load files when absolutely necessary. This file + `agent_core.md` is sufficient for 95% of script-writing work.

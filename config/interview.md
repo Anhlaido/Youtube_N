@@ -1,111 +1,102 @@
-# 🎤 Pre-production Interview — Phỏng vấn trước khi tạo kịch bản
+# 🎤 Pre-production Interview — Pre-scripting Interview
 
-> Hệ thống sẽ hỏi người dùng các câu hỏi bên dưới **trước khi bắt đầu viết kịch bản**.
-> Không bắt buộc trả lời tất cả — nhưng càng nhiều thông tin, kịch bản càng đúng ý.
-
----
-
-## Câu hỏi bắt buộc (Phải trả lời)
-
-### 1. 🎯 Mục tiêu video
-> Sau khi xem xong, học sinh cần hiểu/làm được gì?
-
-*(Ví dụ: "Hiểu được khái niệm vận tốc, phân biệt được vận tốc và tốc độ, vẽ được đồ thị x-t")*
-
-### 2. 👤 Đối tượng cụ thể
-> Video này nhắm vào ai chính xác?
-
-- [ ] Học sinh lớp 10 mới vào (chưa biết gì)
-- [ ] Học sinh ôn tập (đã học rồi, cần hệ thống lại)
-- [ ] Học sinh chuẩn bị thi (cần trọng tâm, nhanh, gọn)
-- [ ] Khác: ___
-
-### 3. ⏱️ Thời lượng mong muốn
-> Anh muốn video dài bao nhiêu phút?
-
-*(Gợi ý: 25-30 phút — video dài, chuyên sâu, YouTube ưu tiên đề xuất)*
+> The system asks the user these questions **before starting to write any video script**.
+> Answering all questions is not mandatory — but more information ensures the script fits the user's intent.
 
 ---
 
-## Câu hỏi tùy chọn (Khuyến khích trả lời)
+## Mandatory Questions (Must Answer)
 
-### 4. 💡 Ý tưởng Hook
-> Anh đã có ý tưởng mở đầu chưa? Hoặc muốn bắt đầu bằng gì?
+### 1. 🎯 Video Goal
+> After watching, what should the student understand or be able to do?
+> *(Example: "Understand velocity, distinguish between speed and velocity, plot an x-t graph")*
 
-*(Ví dụ: "Mở bằng cảnh tai nạn giao thông", "Bắt đầu bằng câu hỏi về GPS", hoặc "Để AI tự chọn")*
+### 2. 👤 Specific Target Audience
+> Exactly who is this video targeting?
+> - [ ] Grade 10 students starting out (no prior knowledge)
+> - [ ] Students reviewing (already learned, need structural review)
+> - [ ] Students preparing for exams (needs to be highly focused, fast-paced, and concise)
+> - [ ] Other: ___
 
-### 5. 🔑 Khái niệm cần nhấn mạnh
-> Trong bài này, khái niệm nào quan trọng nhất cần giải thích kỹ?
-
-*(Ví dụ: "Tập trung vào phân biệt vận tốc vs tốc độ, nhiều học sinh nhầm chỗ này")*
-
-### 6. 🚫 Nội dung cần tránh
-> Có gì anh KHÔNG muốn xuất hiện trong video?
-
-*(Ví dụ: "Không giải bài tập trong video này", "Không nhắc đến chuyển động tròn", "Tránh ví dụ bạo lực")*
-
-### 7. 🎬 Ý tưởng hình ảnh
-> Anh có hình dung về hình ảnh/animation nào cụ thể không?
-
-*(Ví dụ: "Muốn có animation ô tô chạy trên đường", "Dùng clip thật quay xe chạy")*
-
-### 8. 🔗 Liên kết video trước/sau
-> Video này nối tiếp video nào? Và video sau sẽ là gì?
-
-*(Giúp tạo cliffhanger/teaser phù hợp ở CTA)*
-
-### 9. 📝 Ghi chú riêng
-> Bất kỳ yêu cầu đặc biệt nào khác?
-
-*(Ví dụ: "Nhắc đến đề thi năm ngoái có hỏi bài này", "Thêm phần so sánh với chương trình cũ")*
+### 3. ⏱️ Target Duration
+> How long should the video be?
+> *(Suggestion: 25-30 minutes — deep-dive, favored by YouTube's recommendation algorithm)*
 
 ---
 
-## Cách sử dụng
+## Optional Questions (Recommended)
 
-### Khi người dùng trả lời đầy đủ:
-Hệ thống lưu câu trả lời vào **phần `notes` và `user_brief`** trong task JSON, rồi bắt đầu pipeline.
+### 4. 💡 Hook Concept
+> Do you have a hook idea or opening scene in mind?
+> *(Example: "Start with a traffic accident clip", "Begin with a question about GPS", or "Let the AI choose")*
 
-### Khi người dùng trả lời tối thiểu (chỉ 3 câu bắt buộc):
-Hệ thống dùng thông tin có sẵn trong task JSON + knowledge để tự bổ sung phần còn lại.
+### 5. 🔑 Core Concepts to Highlight
+> Which concepts are the most important and need deep explanations?
+> *(Example: "Focus on distinguishing speed vs. velocity, many students mix these up")*
 
-### Khi người dùng nói "tự làm":
-Bỏ qua phỏng vấn, chạy pipeline trực tiếp từ task JSON.
+### 6. 🚫 Content to Avoid
+> Is there anything you DO NOT want to appear in the video?
+> *(Example: "No math problem-solving in this video", "Do not mention circular motion", "Avoid violent examples")*
+
+### 7. 🎬 Visual Concepts
+> Do you have any specific ideas for images or animations?
+> *(Example: "Want an animation of cars driving on a road", "Use real clips of cars passing by")*
+
+### 8. 🔗 Video Linking (Prev/Next)
+> What video does this follow, and what will the next video be?
+> *(Helps create appropriate cliffhangers/teasers at the CTA step)*
+
+### 9. 📝 Special Notes
+> Any other special requests?
+> *(Example: "Mention last year's exam question on this topic", "Compare with the old curriculum format")*
 
 ---
 
-## Output sau phỏng vấn
+## How to Use
 
-Kết quả phỏng vấn được tổng hợp thành `creative_brief.md` trong folder task:
+### When the user answers fully:
+The system saves the answers into the **`notes` and `user_brief`** fields of the task's JSON configuration, then launches the pipeline.
 
-```
-# Creative Brief — [Tên bài học]
+### When the user provides minimal answers (only the 3 mandatory questions):
+The system uses the default task JSON + ground truth knowledge to automatically fill in the missing details.
 
-## Mục tiêu
-- [Từ câu 1]
+### When the user says "tự làm" or "do it yourself":
+Skip the interview step and run the pipeline directly using the default task JSON.
 
-## Đối tượng
-- [Từ câu 2]
+---
 
-## Thời lượng
-- [Từ câu 3]
+## Post-Interview Output
 
-## Ý tưởng Hook
-- [Từ câu 4 hoặc "AI tự chọn"]
+The interview results are compiled into a `creative_brief.md` file in the task's output directory:
 
-## Trọng tâm
-- [Từ câu 5]
+```markdown
+# Creative Brief — [Lesson Title]
 
-## Nội dung cần tránh
-- [Từ câu 6]
+## Goal
+- [From Q1]
 
-## Ghi chú hình ảnh
-- [Từ câu 7]
+## Target Audience
+- [From Q2]
 
-## Liên kết video
-- Trước: [Từ câu 8]
-- Sau: [Từ câu 8]
+## Target Duration
+- [From Q3]
 
-## Ghi chú đặc biệt
-- [Từ câu 9]
+## Hook Concept
+- [From Q4 or "AI Choice"]
+
+## Core Focus
+- [From Q5]
+
+## Content to Avoid
+- [From Q6]
+
+## Visual Concept
+- [From Q7]
+
+## Video Connections
+- Previous: [From Q8]
+- Next: [From Q8]
+
+## Special Notes
+- [From Q9]
 ```

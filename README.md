@@ -1,123 +1,122 @@
-# 📖 Hướng dẫn Sử dụng — Physics YouTube Content Factory v3.2
+# 📖 User Guide — Physics YouTube Content Factory v3.5
 
-> Dành cho người dùng (Th.S Chu Minh)
+> Prepared for the channel producer (Th.S Chu Minh)
 
 ---
 
-## ✅ Trạng thái hệ thống hiện tại
+## ✅ Current System Status
 
-| Thành phần | Status | Ghi chú |
+| Component | Status | Notes |
 |---|---|---|
-| `knowledge/` | ✅ Sẵn sàng | formulas.md (VL10 đầy đủ), misconceptions (18 entries), vl10/11/12_curriculum.json |
-| `config/` | ✅ v3.3 | agent_core.md (file chủ), context_map.json v3.3 (lazy loading), deprecated files → archive/ |
-| `input/tasks/` | ✅ 7 task VL10 | 2 completed, 5 pending |
-| `analytics/` | ⏳ Chờ dữ liệu | Sẽ kích hoạt sau video đầu tiên lên kênh |
-| `learning/` | ✅ Đang hoạt động | 1 proposal approved, learner trigger đã cài |
-| `output/` | ✅ 2 video | `mo_ta_chuyen_dong/` (95đ), `chuyen_dong_bien_doi/` (96đ) |
-| `logs/` | ✅ Active | `summary.md` — 2 entries đầy đủ |
-| `archive/deprecated/` | ✅ Dọn dẹp | agent_v1, prompt_v1, memories_v1 đã lưu trữ |
+| `knowledge/` | ✅ Ready | `formulas.md` (complete Phys 10), `misconceptions.md` (24 entries), `vl10/11/12_curriculum.json` |
+| `config/` | ✅ v3.5 | `agent_core.md` (main config), `context_map.json` v3.5 (lazy loading), deprecated files removed |
+| `input/tasks/` | ✅ 7 Phys 10 tasks | 2 completed, 5 pending |
+| `analytics/` | ⏳ Awaiting data | Will activate after the first video launch on the channel |
+| `learning/` | ✅ Active | 1 proposal approved, learner triggers configured |
+| `output/` | ✅ 2 videos | `mo_ta_chuyen_dong/` (95 pts), `chuyen_dong_bien_doi/` (96 pts) |
+| `logs/` | ✅ Active | `summary.md` — 2 completion logs |
 
-### 3 Agent trong hệ thống
+### The 3 System Agents
 
-| Agent | Vai trò | File | Quyền v3.2 |
+| Agent | Role | Config File | v3.5 Permissions |
 |---|---|---|---|
-| 🎬 Creator | Viết kịch bản | `config/agent_core.md` | Đọc config, xuất output |
-| 🔍 Tester | Kiểm duyệt chất lượng | `config/agent_test.md` | Đọc config, chấm điểm |
-| 🧠 Learner | Đề xuất cải tiến | `config/learning_agent.md` | ❌ KHÔNG sửa config, chỉ tạo proposal |
+| 🎬 Creator | Writes the video script | `config/agent_core.md` | Read config, write outputs |
+| 🔍 Tester | Quality assurance & validation | `config/agent_test.md` | Read config, score scripts |
+| 🧠 Learner | Proposes improvements | `config/learning_agent.md` | ❌ CANNOT modify configs, only creates proposals |
 
 ---
 
-## 🚀 Cách tạo kịch bản
+## 🚀 How to Create a Script
 
-### Bước 1: Gửi lệnh
-
+### Step 1: Send the command
+Send the following command in the chat:
 ```
-Chạy task chuyen_dong_bien_doi
+Run task chuyen_dong_bien_doi
 ```
+*(Or use Vietnamese: "Chạy task chuyen_dong_bien_doi")*
 
-### Bước 2: Trả lời phỏng vấn (Bước 0)
+### Step 2: Answer the interview questions (Step 0)
+The system will ask **3 mandatory questions**:
+1. 🎯 Video goal (What should the student learn?)
+2. 👤 Target audience (Beginner / Review / Exam prep?)
+3. ⏱️ Target duration (Suggested: 25-30 minutes)
 
-Hệ thống sẽ hỏi **3 câu bắt buộc**:
-1. 🎯 Mục tiêu video
-2. 👤 Đối tượng (mới học / ôn tập / chuẩn bị thi?)
-3. ⏱️ Thời lượng (gợi ý: 25-30 phút)
+> 💡 Type **"tự làm"** or **"do it yourself"** to skip the interview and run directly from the task's default JSON.
 
-> 💡 Nói **"tự làm"** để bỏ qua, chạy thẳng từ task JSON.
+### Step 3: Approve the Outline ⭐ (Step 2.5 — NEW in v3.2, enhanced in v3.5)
+Before writing the full ~4000-word script, the AI will present a **10-15 line outline** for your review. This saves ~60% of tokens when direction adjustments are needed.
 
-### Bước 3: Duyệt dàn ý ⭐ (Bước 2.5 — MỚI v3.2)
+> 💡 Type **"viết luôn"** or **"write directly"** to skip the outline review step.
 
-Trước khi viết ~4000 từ, AI sẽ trình bày **dàn ý 10-15 dòng** để anh duyệt. Tiết kiệm ~60% token khi cần chỉnh hướng.
+### Step 4: Automated 9-Step Pipeline
+The system runs through these steps:
 
-> 💡 Nói **"viết luôn"** để bỏ qua bước duyệt dàn ý.
-
-### Bước 4: Hệ thống tự động chạy 9 bước
-
-| Bước | Tên | Mô tả |
+| Step | Name | Description |
 |---|---|---|
-| 0 | Interview | Phỏng vấn → `creative_brief.md` |
-| 1 | Grounding | Đọc task + vl10_curriculum + formulas + misconceptions |
-| 2 | Research | Tìm trend, keyword, ví dụ viral |
-| 2.5 | Outline Review ⭐ | Duyệt dàn ý trước khi viết |
-| 3 | Drafting | Viết kịch bản (25-30 min, 5-7 segments) |
-| 4 | Testing | Chấm điểm (≥80% = PASS) |
-| 5 | Output | Đóng gói 6 file .md |
-| 6 | Analytics | Cập nhật metrics YouTube (nếu có) |
-| 7 | Proposal | Learner đề xuất cải tiến (chờ duyệt) |
+| 0 | Interview | Pre-production interview → `creative_brief.md` |
+| 1 | Grounding | Loads task details + curriculum + formulas + misconceptions + terminology |
+| 2 | Research | Identifies trends, keywords, and viral examples |
+| 2.5 | Outline Review ⭐ | Gets user approval on the script outline |
+| 3 | Drafting | Writes the ~4000-word script (25-30 mins, 5-7 segments) |
+| 4 | Testing | Evaluates quality (requires score $\ge 80\%$ to PASS) |
+| 5 | Output | Packages output files into `output/<task_id>/` |
+| 6 | Analytics | Updates YouTube performance metrics (if available) |
+| 7 | Proposal | Learner agent creates system improvement proposals |
 
 ---
 
-## 📂 Kết quả bạn sẽ nhận được
-
+## 📂 Output Deliverables
+You will receive the following files in `output/<task_id>/`:
 ```
 output/dong_luc_hoc/
-├── dong_luc_hoc.md        ← Kịch bản 25-30 phút (tên = task_id)
-├── visual_script.md       ← Mô tả visual chi tiết từng scene
-├── metadata.md            ← Tiêu đề + 5 title variants A/B + keywords
-├── thumbnail_prompt.md    ← Prompt AI sinh thumbnail
-├── review_report.md       ← Báo cáo kiểm định chất lượng
-└── creative_brief.md      ← Brief từ phỏng vấn (nếu có)
+├── dong_luc_hoc.md        ← 25-30 min script in Vietnamese (name = task_id)
+├── visual_script.md       ← Detailed scene-by-scene visual instructions (English)
+├── metadata.md            ← Proposed title, 5 Title Variants, Keywords, Tags (English)
+├── review_report.md       ← QA score and testing report (English)
+└── creative_brief.md      ← Compiled brief from the interview step (English)
 ```
 
 ---
 
-## 📋 7 Video VL10
 
-| # | Task ID | Nội dung | Thời lượng | Status |
+## 📋 The 7 Physics 10 Videos
+
+| # | Task ID | Topic | Duration | Status |
 |---|---|---|---|---|
-| 1 | `mo_dau` | Giới thiệu Vật lí | 25-30 min | ◻ chưa làm |
-| 2 | `mo_ta_chuyen_dong` | Mô tả chuyển động | 25-30 min | ✅ (95đ) |
-| 3 | `chuyen_dong_bien_doi` | Chuyển động biến đổi | 25-30 min | ✅ (96đ) |
-| 4 | `dong_luc_hoc` | Động lực học | 28-35 min | ◻ chưa làm |
-| 5 | `cong_nang_luong` | Công, năng lượng, công suất | 25-30 min | ◻ chưa làm |
-| 6 | `dong_luong` | Động lượng | 25-30 min | ◻ chưa làm |
-| 7 | `chuyen_dong_tron_bien_dang` | CĐ tròn + Biến dạng | 25-30 min | ◻ chưa làm |
+| 1 | `mo_dau` | Introduction to Physics | 25-30 min | ◻ Pending |
+| 2 | `mo_ta_chuyen_dong` | Describing Motion | 25-30 min | ✅ Completed (95 pts) |
+| 3 | `chuyen_dong_bien_doi` | Uniformly Accelerated Motion | 25-30 min | ✅ Completed (96 pts) |
+| 4 | `dong_luc_hoc` | Dynamics (Forces & Newton's Laws) | 28-35 min | ◻ Pending |
+| 5 | `cong_nang_luong` | Work, Energy, Power | 25-30 min | ◻ Pending |
+| 6 | `dong_luong` | Momentum | 25-30 min | ◻ Pending |
+| 7 | `chuyen_dong_tron_bien_dang` | Circular Motion & Solid Deformation | 25-30 min | ◻ Pending |
 
 ---
 
-## ⚙️ Tùy chỉnh nâng cao
+## ⚙️ Advanced Customization
 
-| Muốn thay đổi | Sửa file |
+| What to Customize | Config File to Edit |
 |---|---|
-| Giọng điệu, phong cách, cấu trúc kịch bản | `config/agent_core.md` → Voice & Personality / Output Format |
-| Quy tắc kiểm duyệt | `config/agent_test.md` → Scoring Rubric |
-| Câu hỏi phỏng vấn | `config/interview.md` |
-| Lộ trình kênh | `config/channel_roadmap.md` |
-| Ví dụ mẫu voice/hook | `config/example_script.md` |
-| Quy trình Learner/Proposal | `config/learning_agent.md` |
-| Lazy loading context | `config/context_map.json` (v3.3) |
-| Xem proposals | `learning/proposals/` |
-| Bộ công thức | `knowledge/formulas.md` |
-| Hiểu lầm cần tránh | `knowledge/misconceptions.md` (18 entries) |
-| Khung chương trình | `knowledge/vl10_curriculum.json` |
-| File đã lỗi thời | `archive/deprecated/` (agent_v1, prompt_v1, memories_v1) |
+| Tone, style, and script format guidelines | `config/agent_core.md` → Voice & Personality / Output Format |
+| Script quality scoring rules | `config/agent_test.md` → Scoring Rubric |
+| Pre-production interview questions | `config/interview.md` |
+| Long-term channel goals & plan | `config/channel_roadmap.md` |
+| Sample tone, voice, and hook reference | `config/example_script.md` |
+| Learner agent proposal rules | `config/learning_agent.md` |
+| Lazy-loading context parameters | `config/context_map.json` |
+| Review Learner improvements | `learning/proposals/` |
+| Reference physics formulas | `knowledge/formulas.md` |
+| Reference student misconceptions | `knowledge/misconceptions.md` |
+| Target learning outcomes | `knowledge/vl10_curriculum.json` |
+| Deprecated templates / prompts | Deleted (were: `agent.md`, `prompt.md`, `memories.md`) |
 
 ---
 
-## 💡 Mẹo
+## 💡 Pro Tips
 
-- **Đọc nhanh trạng thái dự án:** `PROJECT_STATE.md` (file tóm tắt cập nhật nhất)
-- **Xem trước kết quả mẫu:** đọc `config/example_script.md` (tham khảo Voice & Hook)
-- **Nếu kịch bản bị FAIL:** hệ thống tự sửa tối đa 3 lần, bạn không cần làm gì
-- **Learner tạo proposal:** kiểm tra `learning/proposals/` → duyệt hoặc từ chối
-- **Muốn sửa kịch bản đã xuất:** mở `output/<task_id>/<task_id>.md` rồi yêu cầu sửa cụ thể
-- **OCR sách giáo khoa:** dùng prompt trong `config/ocr_prompt.md`
+- **Quick Status Check:** Read `PROJECT_STATE.md` (the single source of truth for current state).
+- **Style Reference:** Refer to `config/example_script.md` for tone of voice and hooks.
+- **Fail Resolution:** If a script fails QA testing, the system automatically corrects it up to 3 times.
+- **Learner Proposals:** Check `learning/proposals/` regularly to approve or reject improvements.
+- **Post-Publish Edits:** To modify an existing script, open `output/<task_id>/<task_id>.md` and request changes.
+- **OCR Textbooks:** Use guidelines in `config/ocr_prompt.md` to scan new textbook chapters.

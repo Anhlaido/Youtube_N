@@ -1,76 +1,76 @@
 # Execution Workflow
 
-**Bước 0: Phỏng vấn Pre-production (Interview)**
-- Hệ thống hỏi người dùng theo bộ câu hỏi trong `config/interview.md`.
-- 3 câu bắt buộc: mục tiêu video, đối tượng, thời lượng.
-- 6 câu tùy chọn: hook, trọng tâm, nội dung tránh, hình ảnh, liên kết, ghi chú.
-- Tổng hợp câu trả lời → lưu `creative_brief.md` vào folder output của task.
-- Nếu người dùng nói "tự làm" → bỏ qua, chạy từ Bước 1.
+**Step 0: Pre-production Interview**
+- The system interviews the user using the question set in `config/interview.md`.
+- 3 mandatory questions: video goal, target audience, target duration.
+- 6 optional questions: hook, core concepts, content to avoid, visuals, linking, special notes.
+- Compile answers → save `creative_brief.md` to the task's output folder.
+- If the user says "tự làm" or "do it yourself" → skip and jump to Step 1.
 
-**Bước 1: Nạp Dữ liệu & Grounding (Ingestion)**
-- Agent đọc task input (`read_task_input`) + `creative_brief.md` (nếu có).
-- 🔒 **Grounding bắt buộc**: đọc `knowledge/formulas.md` và `knowledge/misconceptions.md`.
-- 🔒 **Curriculum**: đọc đúng file theo `grade` của task:
-  - Lớp 10 → `knowledge/vl10_curriculum.json`
-  - Lớp 11 → `knowledge/vl11_curriculum.json`
-  - Lớp 12 → `knowledge/vl12_curriculum.json`
-  - Trích đúng mục khớp với `task_id` để lấy `yeu_cau_can_dat`.
-- Xác định "Yêu cầu cần đạt" + công thức + hiểu lầm cần tránh.
-- Cập nhật `task_index.json`: status → `in_progress`.
+**Step 1: Data Ingestion & Grounding**
+- Creator agent reads task specifications (`read_task_input`) + `creative_brief.md` (if available).
+- 🔒 **Mandatory Grounding**: Read `knowledge/formulas.md` and `knowledge/misconceptions.md`.
+- 🔒 **Curriculum**: Read the specific file corresponding to the task's `grade`:
+  - Grade 10 → `knowledge/vl10_curriculum.json`
+  - Grade 11 → `knowledge/vl11_curriculum.json`
+  - Grade 12 → `knowledge/vl12_curriculum.json`
+  - Extract the exact segment matching `task_id` to retrieve target `yeu_cau_can_dat` (learning outcomes).
+- Identify learning outcomes + formulas + misconceptions to avoid.
+- Update `task_index.json`: status → `in_progress`.
 
-**Bước 2: Lên Kế hoạch & Nghiên cứu (Planning & Research)**
-- Agent sử dụng `web_search_trends` tìm ví dụ thực tế, trend, meme liên quan.
-- Agent lập dàn ý video theo cấu trúc: Hook (Open Loop) → Setup (road map) → Body (Ascending Value + Re-hooks) → Recap → CTA (Link-Curiosity-Promise).
-- Đối chiếu `target_duration` và `style` từ task input.
+**Step 2: Planning & Research**
+- Agent utilizes `web_search_trends` to look up relevant real-world examples, trends, or memes.
+- Agent structures the video outline: Hook (Open Loops) → Setup (roadmap) → Body (Ascending Value + Re-hooks) → Recap → CTA (Link-Curiosity-Promise).
+- Cross-reference with `target_duration` and `style` from the task input.
 
-**Bước 2.5: Duyệt dàn ý (Outline Review) ⭐ MỚI**
-- Agent trình bày **dàn ý tóm tắt 10-15 dòng** trước khi viết chi tiết:
-  - Hook: [Ý tưởng mở đầu]
-  - Open Loop 1 & 2: [Câu hỏi sẽ đặt ra]
-  - Segment 1-5: [Tên segment + ý chính 1 dòng]
-  - Segment kết (Payoff): [Ý bất ngờ nhất / đóng Open Loop]
-  - CTA: [Teaser video tiếp theo]
-- **Chờ người dùng phản hồi:**
-  - Nếu người dùng **đồng ý** → tiến hành Bước 3 (viết ~4000 từ)
-  - Nếu người dùng **chỉnh sửa** → cập nhật dàn ý → xác nhận lại → Bước 3
-  - Nếu người dùng nói **"tự làm"** hoặc **"viết luôn"** → bỏ qua Bước 2.5
-- 💡 **Lợi ích:** Tiết kiệm ~60% token khi cần thay đổi hướng — tốt hơn nhiều so với sửa 4000 từ đã viết.
+**Step 2.5: Outline Review ⭐**
+- Agent presents a **10-15 line summary outline** before drafting the full script:
+  - Hook: [Opening hook concept]
+  - Open Loop 1 & 2: [Curiosity questions to raise]
+  - Segment 1-5: [Segment name + 1-line core idea]
+  - Payoff (Final Segment): [Surprise element / closing open loops]
+  - CTA: [Teaser for the next video]
+- **Awaiting User Feedback:**
+  - If user **approves** → proceed to Step 3 (drafting ~4000 words).
+  - If user **edits** → update the outline → get re-confirmation → proceed to Step 3.
+  - If user says **"write directly"** / **"viết luôn"** / **"tự làm"** → skip Step 2.5 and proceed to Step 3.
+- 💡 **Benefit:** Saves ~60% of tokens when adjustments are needed, far better than rewriting a 4000-word completed script.
 
-**Bước 3: Viết Nháp (Drafting)**
-- Agent viết kịch bản chi tiết theo Output Format trong `agent_core.md` và lưu nháp.
-- Tự kiểm tra bằng `estimate_video_duration` → đảm bảo khớp target.
-- Tự kiểm tra bằng `validate_formula_format` → đảm bảo `$...$` / `$$...$$` đúng chuẩn.
+**Step 3: Drafting**
+- Agent drafts the detailed script segment-by-segment in **3 distinct stages** following the multi-turn process in [drafting_protocol.md](file:///d:/Youtube_N/config/drafting_protocol.md) to guarantee the 25+ minutes target duration.
+- Self-check: Run `estimate_video_duration` to ensure it matches the target duration of 25-30 minutes (3,750 - 4,500 words).
+- Self-check: Run `validate_formula_format` to ensure correct LaTeX syntax (`$...$` / `$$...$$`).
+- ⚠️ **CRITICAL:** Ensure the video dialogue and narration are written in **Vietnamese**, while production metadata, visual directions, and headings remain in **English**.
 
-**Bước 4: Kiểm định (Testing & Feedback)**
-- Chuyển bản nháp cho Agent Test.
-- Agent Test chấm theo Scoring Rubric (xem `agent_test.md`).
-- Agent Test xuất Review Report theo format chuẩn.
-- Nếu **FAIL** (< 80%):
-  - Ghi log lỗi vào `logs/`.
-  - Lưu bản fail (đặt tên `script_draft_v{n}.md`).
-  - Trả lại Agent Creator kèm danh sách Issues → sửa lại.
-  - Tối đa 3 iterations.
-- Nếu **PASS** (≥ 80%): Chuyển Bước 5.
+**Step 4: Quality Testing & Feedback**
+- Pass the draft script to the Tester Agent.
+- Tester Agent scores the draft based on the Scoring Rubric (see `config/agent_test.md`).
+- Tester Agent outputs a `review_report.md` file.
+- If **FAIL** ($< 80\%$):
+  - Log the failure to `logs/`.
+  - Save the failed draft as `script_draft_v{n}.md`.
+  - Send the draft back to the Creator Agent with the list of issues for correction.
+  - Allowed up to 3 iterations.
+- If **PASS** ($\ge 80\%$): Proceed to Step 5.
 
-**Bước 5: Đóng gói & Post-processing (Output Generation)**
-- Agent tạo folder `output/<task_id>/` (ví dụ: `output/dong_luc_hoc/`).
-- Sinh và lưu các file (tất cả `.md`):
-  - `<task_id>.md` — kịch bản hoàn chỉnh + Production Notes
-  - `visual_script.md` — mô tả visual cho từng scene
-  - `metadata.md` — tiêu đề + 5 title variants A/B + keywords + đối tượng
-  - `thumbnail_prompt.md` — prompt mô tả thumbnail cho AI sinh ảnh
-  - `review_report.md` — báo cáo kiểm định của Agent Test
-  - `creative_brief.md` — brief từ phỏng vấn (nếu có)
-- Cập nhật `task_index.json`: status → `completed`, ghi score.
-- Ghi log kết quả vào `logs/`.
+**Step 5: Output Packaging**
+- Create folder `output/<task_id>/` (e.g., `output/dong_luc_hoc/`).
+- Generate and save the following files (all in `.md` format):
+  - `<task_id>.md` — final script narration + Production Notes
+  - `visual_script.md` — detailed visual descriptions scene-by-scene
+  - `metadata.md` — proposed titles, 5 A/B Title Variants, keywords, tags, target audience
+  - `review_report.md` — final report from the Tester Agent
+  - `creative_brief.md` — compile brief from the interview step (if applicable)
+- Update `input/task_index.json`: status → `completed`, log the passing score.
+- Log execution summary to `logs/summary.md`.
 
-**Bước 6: Analytics Update (nếu có dữ liệu)**
-- Nếu video đã đăng và có dữ liệu YouTube: cập nhật `analytics/video_metrics.json`.
-- Learner đọc analytics để phân tích retention, CTR, watch time.
+**Step 6: Analytics Update (if data is available)**
+- If the video is published and analytics are available, update `analytics/video_metrics.json`.
+- Learner Agent reads metrics to analyze audience retention, CTR, and watch time.
 
-**Bước 7: Learning → Proposal (Đề xuất cải tiến)**
-- Learning Agent đọc `review_report.md` + `analytics/` → rút bài học.
-- So sánh script cuối cùng với `example_script.md` → phát hiện pattern mới.
-- Tạo proposal tại `learning/proposals/` (KHÔNG sửa config trực tiếp).
-- Người dùng duyệt proposal → hệ thống apply vào config.
-- Mỗi 10 task: xuất báo cáo tổng hợp.
+**Step 7: Learning & Proposal Generation**
+- Learner Agent reads `review_report.md` + `analytics/` to extract lessons.
+- Compare the final script with `config/example_script.md` to identify new scripting patterns.
+- Create a Proposal under `learning/proposals/` (DO NOT modify system config files directly).
+- Wait for user approval → apply approved changes to system configs.
+- Every 10 tasks, generate a synthesized improvement report.

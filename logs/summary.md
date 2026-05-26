@@ -1,49 +1,49 @@
 # Logs — Physics YouTube Pipeline
 
-> File này tổng hợp lịch sử tất cả lần chạy pipeline. Cập nhật tự động sau mỗi task hoàn thành.
+> This file synthesizes the history of all pipeline runs. Updated automatically after each task is completed.
 
 ---
 
-## Format mỗi lần chạy
+## Run Format
 
-```
+```markdown
 ## [YYYY-MM-DD HH:MM] — task_id: <task_id>
-- **Kết quả:** PASS ✅ / FAIL ❌
-- **Điểm:** XX/100
+- **Result:** PASS ✅ / FAIL ❌
+- **Score:** XX/100
 - **Iteration:** n/3
-- **Thời gian xử lý:** ~X phút
-- **Số từ kịch bản:** XXXX từ (~XX phút)
-- **Vấn đề phát hiện:** (tóm tắt ngắn nếu FAIL)
-- **Output folder:** output/<task_id>/
+- **Processing Time:** ~X minutes
+- **Script Word Count:** XXXX words (~XX minutes)
+- **Issues Found:** (short summary if FAIL or warnings)
+- **Output Folder:** output/<task_id>/
 ```
 
 ---
 
-## Lịch sử chạy
+## Run History
 
 ## [2026-05-05 07:17] — task_id: mo_ta_chuyen_dong
-- **Kết quả:** PASS ✅
-- **Điểm:** 95/100
+- **Result:** PASS ✅
+- **Score:** 95/100
 - **Iteration:** 1/3
-- **Số từ kịch bản:** ~3800 từ (~25 phút)
-- **Vấn đề phát hiện:** Không có lỗi nghiêm trọng. Lưu ý editor cần đồng bộ công thức và lời nói ở Segment 5.
-- **Output folder:** output/mo_ta_chuyen_dong/
+- **Script Word Count:** ~3800 words (~25 minutes)
+- **Issues Found:** No critical errors. Warning to editor to synchronize equations and voice in Segment 5.
+- **Output Folder:** output/mo_ta_chuyen_dong/
 
 ## [2026-05-05 ~09:00] — task_id: chuyen_dong_bien_doi
-- **Kết quả:** PASS ✅
-- **Điểm:** 96/100
+- **Result:** PASS ✅
+- **Score:** 96/100
 - **Iteration:** 1/3
-- **Số từ kịch bản:** ~4050 từ (~27 phút)
-- **Vấn đề phát hiện:** Không có lỗi nghiêm trọng. Review report ghi nhận Open Loop ("Sự lừa dối của gia tốc âm" + "Galileo tháp Pisa") được đóng vòng hoàn hảo. Pop-culture (Tesla, đạp xe đuổi crush) tốt.
-- **Output folder:** output/chuyen_dong_bien_doi/
+- **Script Word Count:** ~4050 words (~27 minutes)
+- **Issues Found:** No critical errors. Review report notes that Open Loops ("Deceleration trap" + "Galileo Pisa tower") closed perfectly. Good use of pop culture (Tesla, cycling to chase crush).
+- **Output Folder:** output/chuyen_dong_bien_doi/
 
 ---
 
-### [2026-05-20] bai04_do_dich_chuyen � Rebuild v?i KB v3.4
-- **SGK tham chi?u:** KNTT B�i 4 � �? d?ch chuy?n v� qu�ng du?ng di du?c
-- **�i?m:** 96/100
-- **Th?i lu?ng:** 26-30 ph�t
-- **Hook:** App Grab 3.2km vs 200m th?c t? ? GPS vs Odometer
-- **�i?m m?nh:** 2 Open Loop, 5 t�nh hu?ng kinh di?n tang d? kh�, d�ng Loop sai l?m 90%
-- **Files:** bai04_do_dich_chuyen.md + visual_script.md + metadata.md + thumbnail_prompt.md + review_report.md
-- **L� do rebuild:** X�a phi�n b?n cu, l�m l?i v?i KB v3.4 (thuat_ngu.md, real_world_examples.md, thi_nghiem.md, pop_culture_vn.md)
+### [2026-05-20] bai04_do_dich_chuyen - Rebuilt with KB v3.4
+- **Textbook Ref:** KNTT Lesson 4 - Displacement and Distance Traveled
+- **Score:** 96/100
+- **Duration:** 26-30 minutes
+- **Hook:** Grab App 3.2km vs 200m real distance → GPS vs. Odometer
+- **Strengths:** 2 Open Loops, 5 classic scenarios in ascending order of difficulty, closed the 90% error loop.
+- **Files:** `bai04_do_dich_chuyen.md` + `visual_script.md` + `metadata.md` + `review_report.md`
+- **Rebuild Reason:** Rebuilt with KB v3.4 (`thuat_ngu.md`, `real_world_examples.md`, `thi_nghiem.md`, `pop_culture_vn.md`).

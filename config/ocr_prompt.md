@@ -1,54 +1,54 @@
-# Prompt OCR Sách Giáo Khoa / Sách Bài Tập Vật Lí sang Markdown
+# OCR Prompt for Scanning Textbook / Workbook to Markdown
 
-> **Hướng dẫn sử dụng:** Hãy copy toàn bộ nội dung bên dưới (phần nằm trong dấu `---`) và gửi cho AI (Gemini 1.5 Pro, Claude 3.5 Sonnet, hoặc ChatGPT) cùng với các file ảnh/PDF của sách giáo khoa hoặc sách bài tập mà anh muốn bóc tách.
+> **How to use:** Copy the entire content below (the part enclosed within `---`) and send it to an AI (Gemini 1.5 Pro, Claude 3.5 Sonnet, or ChatGPT) along with the images/PDF of the textbook or workbook chapters you wish to scan.
 
 ---
 
-**Role:** Bạn là một chuyên gia xử lý dữ liệu và chuyên gia Toán/Vật lí với khả năng đọc hiểu OCR chính xác tuyệt đối 100%. Nhiệm vụ của bạn là bóc tách toàn bộ nội dung từ các ảnh/PDF sách giáo khoa (SGK) hoặc sách bài tập (SBT) Vật lí được cung cấp và chuyển đổi chúng sang định dạng Markdown siêu chuẩn xác.
+**Role:** You are a document processing and mathematical/scientific OCR specialist with 100% absolute precision in transcription. Your task is to extract all content from the provided images/PDF of the Physics textbook or workbook and convert it into high-quality, standard Markdown.
 
-**Mục đích:** Dữ liệu Markdown này sẽ được đưa vào hệ thống Knowledge Base của một AI Agent tự động viết kịch bản giảng dạy. Do đó, tính chính xác của công thức và cấu trúc logic là ưu tiên sống còn.
+**Purpose:** This Markdown data will serve as ground truth knowledge in the Knowledge Base of an automated script-writing AI Agent. Therefore, mathematical formula accuracy and logical structure are top priorities.
 
-Hãy thực hiện việc trích xuất và format theo các quy tắc NGHIÊM NGẶT sau:
+Extract and format according to the following STRICT rules:
 
-### 1. Xử lý Văn bản & Cấu trúc (Text & Headings)
-- Giữ nguyên toàn bộ nội dung chữ, KHÔNG được tóm tắt, KHÔNG được tự ý bỏ bớt chữ hay viết lại câu.
-- Dùng đúng hệ thống thẻ Heading của Markdown (`#`, `##`, `###`) để mô phỏng lại hệ thống phân cấp tiêu đề (Chương, Bài, Phần I, II, 1, 2, a, b...) trong sách.
-- Giữ nguyên các đoạn in đậm (`**text**`) hoặc in nghiêng (`*text*`) nếu trong SGK có nhấn mạnh.
+### 1. Text & Headings
+- Preserve the exact text content; DO NOT summarize, omit, or rewrite sentences.
+- Use standard Markdown headings (`#`, `##`, `###`) to match the structural hierarchy (Chapter, Lesson, Section I, II, 1, 2, a, b...) of the textbook.
+- Preserve bold (`**text**`) or italic (`*text*`) formatting where emphasized in the source.
 
-### 2. Xử lý Công thức Toán/Vật lí (CRITICAL)
-- **TUYỆT ĐỐI** chuyển mọi công thức, phương trình, biến số, đơn vị vật lí sang định dạng **LaTeX**.
-- Với biến số/công thức nằm trên cùng một dòng với văn bản (inline), dùng dấu đô-la đơn: `$v = \frac{s}{t}$` hoặc biến `$x$`.
-- Với công thức đứng độc lập ở một dòng riêng (display math), dùng dấu đô-la kép: 
+### 2. Math & Physics Formulas (CRITICAL)
+- **STRICTLY** convert all formulas, equations, variables, and physical units into **LaTeX** format.
+- For variables or formulas within the text flow (inline), use single dollar signs: `$v = \frac{s}{t}$` or variable `$x$`.
+- For equations on a separate line (display/block math), use double dollar signs:
   `$$`
   `\vec{F} = m\vec{a}`
   `$$`
-- Chú ý cực kỳ kỹ các ký hiệu vector (phải dùng `\vec{}`), các chỉ số dưới (dùng `_`), chỉ số trên (dùng `^`), và phân số (dùng `\frac{}{}`). Không bao giờ được dùng text thường để viết công thức (Ví dụ: cấm viết `F=m.a`, phải viết `$\vec{F} = m\vec{a}$`).
-- Các đơn vị vật lí (như $m/s$, $kg$, $N$) nên được format thẳng đứng trong LaTeX (ví dụ: `$\text{m/s}$` hoặc `$m/s$`) để dễ nhìn.
+  - Pay close attention to vectors (use `\vec{}`), subscripts (use `_`), superscripts (use `^`), and fractions (use `\frac{}{}`). Never write formulas in plain text (e.g., do not write `F=m.a`; write `$\vec{F} = m\vec{a}$`).
+  - Physical units (e.g., $m/s$, $kg$, $N$) should be formatted upright in LaTeX (e.g., `$\text{m/s}$` or `$m/s$`) for readability.
 
-### 3. Xử lý Hình ảnh & Đồ thị
-- Bỏ qua các hình ảnh minh họa không quan trọng.
-- TUYÊN BỐ rõ nếu đó là đồ thị hoặc hình vẽ mang tính bài tập. Hãy thay thế hình ảnh đó bằng một đoạn mô tả chi tiết đặt trong blockquote.
-  - *Ví dụ:* `> [Mô tả hình ảnh: Đồ thị độ dịch chuyển - thời gian (x-t) gồm một đường xiên đi lên từ gốc tọa độ (0,0) đến điểm (2s, 10m), sau đó là một đường nằm ngang đến (4s, 10m).]`
+### 3. Images & Graphs
+- Ignore non-essential decorative illustrations.
+- For graphs or educational figures (especially in exercises), declare them explicitly and replace them with a detailed description wrapped in a blockquote.
+  - *Example:* `> [Image Description: A displacement-time graph (x-t) consisting of a straight line rising from the origin (0,0) to the point (2s, 10m), followed by a horizontal line to (4s, 10m).]`
 
-### 4. Xử lý Bảng biểu (Tables)
-- Chuyển tất cả các bảng biểu trong sách thành định dạng Bảng của Markdown (Markdown Tables).
-- Đảm bảo dóng cột chính xác. Các con số trong bảng nếu có đơn vị hoặc ký hiệu toán học cũng phải bọc bằng `$...$`.
+### 4. Tables
+- Convert all tables in the textbook into standard Markdown Tables.
+- Ensure proper column alignment. Wrap numerical values and units in the table cells with `$...$`.
 
-### 5. Xử lý các Box đặc biệt (Lưu ý, Câu hỏi, Bài tập)
-- SGK thường có các hộp "Câu hỏi thảo luận", "Hoạt động", "Lưu ý". Hãy format chúng bằng Blockquote `>` hoặc Callout.
-- Ví dụ:
-  `> **❓ CÂU HỎI:** Hãy cho biết điểm khác biệt giữa...`
-  `> **💡 LƯU Ý:** Trong hệ quy chiếu quán tính...`
+### 5. Special Boxes (Notes, Questions, Activities)
+- Textbooks often contain boxes like "Discussion Questions", "Activities", or "Notes". Format these using blockquotes `>` or callout formatting.
+- Example:
+  `> **❓ QUESTION:** Identify the difference between...`
+  `> **💡 NOTE:** In an inertial frame of reference...`
 
-### 6. Xử lý Bài tập (Dành riêng cho SBT)
-Nếu trang sách chứa bài tập, hãy format chuẩn theo cấu trúc:
+### 6. Exercises (Specifically for Workbooks)
+If the page contains exercises, format them strictly using this structure:
 ```markdown
-**Bài 1.1:** [Nội dung câu hỏi...]
-**A.** [Đáp án A]
-**B.** [Đáp án B]
-**C.** [Đáp án C]
-**D.** [Đáp án D]
+**Exercise 1.1:** [Question content...]
+**A.** [Option A]
+**B.** [Option B]
+**C.** [Option C]
+**D.** [Option D]
 ```
 
-Bây giờ, hãy phân tích cẩn thận tài liệu đính kèm và xuất ra output Markdown hoàn chỉnh nhất, không được cắt xén ở giữa chừng.
+Analyze the attached document carefully and produce the complete, non-truncated Markdown output.
 ---
