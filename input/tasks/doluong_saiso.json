@@ -1,0 +1,45 @@
+{
+  "task_id": "doluong_saiso",
+  "grade": 10,
+  "chapter": "Mở đầu",
+  "noi_dung": "Thực hành tính sai số trong phép đo. Ghi kết quả đo",
+  "type": "comprehensive",
+  "target_duration": "25-30 phút",
+  "target_words": "3750-4500",
+  "style": "viral, thực hành trực quan, debunk sai lầm, giải bài mẫu step-by-step",
+  "priority": "high",
+  "status": "in_progress",
+  "prerequisites": [],
+  "sgk_tham_chieu": ["bai3_doluong_saiso"],
+  "nang_luc_huong_toi": {
+    "NL1_nhan_thuc": [
+      "Nhận biết được phép đo trực tiếp và phép đo gián tiếp.",
+      "Nêu được các loại sai số: sai số hệ thống và sai số ngẫu nhiên.",
+      "Phân biệt được sai số tuyệt đối và sai số tỉ đối."
+    ],
+    "NL2_tim_hieu": [
+      "Tính được sai số tuyệt đối và sai số tỉ đối của phép đo trực tiếp.",
+      "Tính được sai số của phép đo gián tiếp (tổng/hiệu → sai số tuyệt đối; tích/thương → sai số tỉ đối).",
+      "Ghi đúng kết quả phép đo dưới dạng A = Ā ± ΔA."
+    ],
+    "NL3_van_dung": [
+      "Giải thích được tại sao cần đo nhiều lần và tính sai số.",
+      "Vận dụng quy tắc sai số vào bài toán đo tốc độ xe đồ chơi (phép đo gián tiếp)."
+    ]
+  },
+  "yeu_cau_can_dat": [
+    "Nêu được một số loại sai số đơn giản hay gặp khi đo các đại lượng vật lí và cách khắc phục.",
+    "Tính được sai số tuyệt đối và sai số tỉ đối.",
+    "Ghi đúng kết quả phép đo kèm sai số."
+  ],
+  "segments": [
+    {"title": "Phép đo trực tiếp vs gián tiếp — bạn đang đo kiểu gì?", "duration": "4-5 min", "yccđ": 1},
+    {"title": "Sai số hệ thống vs sai số ngẫu nhiên — kẻ thù vô hình", "duration": "5-6 min", "yccđ": 1},
+    {"title": "Tính sai số tuyệt đối & tỉ đối — từ số liệu thô đến kết quả", "duration": "5-6 min", "yccđ": 2},
+    {"title": "Sai số phép đo gián tiếp — khi sai số 'cộng dồn'", "duration": "5-6 min", "yccđ": 2},
+    {"title": "Thực hành: đo tốc độ xe đồ chơi — từ A đến Z", "duration": "5-6 min", "yccđ": 3},
+    {"title": "Tổng kết + Preview: Mô tả chuyển động", "duration": "2-3 min"}
+  ],
+  "real_world_hooks": ["đồng hồ sai 1 giây/ngày → GPS sai 300 km", "cân ở siêu thị có thật sự chính xác?", "COVID rapid test: sai số y tế cứu mạng"],
+  "notes": "SGK Bài 3 (SGK+SGV) đã có textbook đầy đủ. Bài thực hành nặng về tính toán — cần nhiều worked example. Nội dung 'Mở đầu' nhưng giờ tách riêng thành task doluong_saiso."
+}

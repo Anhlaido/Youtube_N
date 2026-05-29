@@ -1,20 +1,21 @@
 {
-  "last_updated": "2026-05-05T07:07:00+07:00",
-  "total_tasks": 7,
+  "last_updated": "2026-05-29T08:45:00+07:00",
+  "total_tasks": 8,
   "format": "1 nội dung CTPT = 1 video 25+ phút",
   "naming": "task_id = tên chủ đề (không dấu, snake_case) → file input + folder output trùng tên",
   "summary": {
-    "pending": 5,
-    "in_progress": 0,
+    "pending": 4,
+    "in_progress": 2,
     "completed": 2,
     "failed": 0
   },
-  "estimated_total_duration": "175-210 phút",
+  "estimated_total_duration": "200-240 phút",
   "tasks": [
+    { "task_id": "doluong_saiso", "file": "doluong_saiso.json", "chapter": "Mở đầu", "noi_dung": "Thực hành tính sai số trong phép đo. Ghi kết quả đo", "duration": "25-30 min", "status": "in_progress" },
     { "task_id": "mo_dau", "file": "mo_dau.json", "chapter": "Mở đầu", "noi_dung": "Giới thiệu mục đích học tập môn Vật lí", "duration": "25-30 min", "status": "pending" },
     { "task_id": "mo_ta_chuyen_dong", "file": "mo_ta_chuyen_dong.json", "chapter": "Động học", "noi_dung": "Mô tả chuyển động", "duration": "25-30 min", "status": "completed", "last_score": 95 },
     { "task_id": "chuyen_dong_bien_doi", "file": "chuyen_dong_bien_doi.json", "chapter": "Động học", "noi_dung": "Chuyển động biến đổi", "duration": "25-30 min", "status": "completed", "last_score": 96 },
-    { "task_id": "dong_luc_hoc", "file": "dong_luc_hoc.json", "chapter": "Động lực học", "noi_dung": "Động lực học", "duration": "28-35 min", "status": "pending" },
+    { "task_id": "dong_luc_hoc", "file": "dong_luc_hoc.json", "chapter": "Động lực học", "noi_dung": "Động lực học", "duration": "28-35 min", "status": "in_progress" },
     { "task_id": "cong_nang_luong", "file": "cong_nang_luong.json", "chapter": "Công, NL, CS", "noi_dung": "Công, năng lượng, công suất", "duration": "25-30 min", "status": "pending" },
     { "task_id": "dong_luong", "file": "dong_luong.json", "chapter": "Động lượng", "noi_dung": "Động lượng", "duration": "25-30 min", "status": "pending" },
     { "task_id": "chuyen_dong_tron_bien_dang", "file": "chuyen_dong_tron_bien_dang.json", "chapter": "CĐ tròn + Biến dạng", "noi_dung": "Chuyển động tròn và Biến dạng vật rắn", "duration": "25-30 min", "status": "pending" }

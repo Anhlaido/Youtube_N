@@ -47,3 +47,24 @@
 - **Strengths:** 2 Open Loops, 5 classic scenarios in ascending order of difficulty, closed the 90% error loop.
 - **Files:** `bai04_do_dich_chuyen.md` + `visual_script.md` + `metadata.md` + `review_report.md`
 - **Rebuild Reason:** Rebuilt with KB v3.4 (`thuat_ngu.md`, `real_world_examples.md`, `thi_nghiem.md`, `pop_culture_vn.md`).
+
+---
+
+## [2026-05-29 08:30] — task_id: dong_luc_hoc
+- **Result:** DRAFT 📝 (chờ review)
+- **Score:** ~92/100 (ước tính)
+- **Iteration:** 1/3
+- **Script Word Count:** 5376 words (~32 minutes)
+- **Issues Found:** Hơi vượt target 130 từ — chấp nhận do task lớn nhất (4 YCCĐ). 7 segments, 5 re-hooks, 8 engagement points, 32 visual cues.
+- **Grounding:** SGK Bài 13-19, 21 (Ch.III đầy đủ)
+- **Output Folder:** output/dong_luc_hoc/
+
+## [2026-05-29 08:40] — task_id: doluong_saiso
+- **Result:** DRAFT 📝 (chờ review)
+- **Score:** ~93/100 (ước tính)
+- **Iteration:** 1/3
+- **Script Word Count:** 4257 words (~28 minutes)
+- **Issues Found:** Không có lỗi. Nhiều worked example step-by-step. 6 segments, 4 re-hooks, 27 visual cues, 147 LaTeX.
+- **Grounding:** SGK Bài 3 (SGK+SGV)
+- **Output Folder:** output/doluong_saiso/
+- **Note:** Task mới — tách từ mo_dau, tạo doluong_saiso.json
