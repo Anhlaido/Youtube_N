@@ -15,7 +15,7 @@
 
 ### Sample [SETUP]
 
-> Câu trả lời nằm trong một khái niệm mà Newton đã phát hiện hơn 300 năm trước — **Quán tính**. Mình là Chu Minh, hôm nay mình sẽ đi qua **5 phần**: quán tính là gì, tại sao nó ở khắp đời sống, công thức, ứng dụng, và sai lầm kinh điển mà đề thi hay bẫy.
+> Câu trả lời nằm trong một khái niệm mà Newton đã phát hiện hơn 300 năm trước — **Quán tính**. Chào mừng các bạn đến với kênh **Vật Lí và Cuộc sống**, hôm nay mình sẽ cùng các bạn đi qua **5 phần**: quán tính là gì, tại sao nó ở khắp đời sống, công thức, ứng dụng, và sai lầm kinh điển mà đề thi hay bẫy.
 
 ---
 

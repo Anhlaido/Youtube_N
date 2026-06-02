@@ -95,7 +95,7 @@
  ❓ Engagement: [Câu hỏi trước khi xem kết quả]"
 
 VÍ DỤ:
-"🎬 Visual: Clip Th.S Chu Minh giật khăn trải bàn — các ly nước không đổ
+"🎬 Visual: Clip người dẫn chương trình giật khăn trải bàn — các ly nước không đổ
  🏠 Thử tại nhà: Dùng khăn nhẵn, kéo nhanh theo chiều ngang
  ❓ Engagement: Theo các bạn, ly nước có đổ không? Comment xuống dưới!"
 ```

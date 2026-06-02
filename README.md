@@ -1,6 +1,6 @@
 # 📖 User Guide — Physics YouTube Content Factory v3.5
 
-> Prepared for the channel producer (Th.S Chu Minh)
+> Prepared for the channel producer (Kênh Vật Lí và Cuộc sống)
 
 ---
 

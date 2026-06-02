@@ -1,10 +1,10 @@
-# Wiki Dự án: Kênh YouTube "Vật lí vui"
+# Wiki Dự án: Kênh YouTube "Vật Lí và Cuộc sống"
 
 ## 1. Thông tin chung
-- **Tên kênh YouTube:** Vật lí vui
+- **Tên kênh YouTube:** Vật Lí và Cuộc sống
 - **Đối tượng khán giả:** Học sinh phổ thông từ lớp 10 đến lớp 12.
 - **Mục tiêu cốt lõi:** Giúp học sinh hiểu sâu sắc, cặn kẽ bản chất vật lí và học tập một cách vui vẻ, thoải mái, hoàn toàn không bị áp lực.
-- **Host:** Th.S Chu Minh — xưng "mình", gọi khán giả "các bạn".
+- **Xưng hô:** Xưng "mình", gọi khán giả "các bạn".
 
 ## 2. Định hướng nội dung (Content Strategy)
 - Kênh định hướng truyền đạt kiến thức bám sát chương trình Giáo dục Phổ thông 2018 (lớp 10, 11, 12).

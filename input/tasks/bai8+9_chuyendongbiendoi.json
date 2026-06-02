@@ -1,0 +1,41 @@
+{
+  "task_id": "bai8+9_chuyendongbiendoi",
+  "grade": 10,
+  "chapter": "Động học",
+  "noi_dung": "Gia tốc và chuyển động thẳng biến đổi đều",
+  "type": "comprehensive",
+  "target_duration": "25-30 phút",
+  "target_words": "3750-4500",
+  "style": "viral, trực quan, nhiều ví dụ thực tế",
+  "priority": "high",
+  "status": "pending",
+  "prerequisites": [],
+  "yeu_cau_can_dat": [
+    "Rút ra công thức và đơn vị của gia tốc.",
+    "Vận dụng công thức chuyển động thẳng biến đổi đều."
+  ],
+  "segments": [
+    {
+      "title": "Mở đầu & Hook kích thích tò mò",
+      "duration": "3-4 min"
+    },
+    {
+      "title": "Khái niệm cốt lõi theo SGK",
+      "duration": "6-8 min"
+    },
+    {
+      "title": "Debunk hiểu lầm & Phân tích chuyên sâu",
+      "duration": "5-6 min"
+    },
+    {
+      "title": "Bài tập mẫu & Thực hành",
+      "duration": "6-7 min"
+    },
+    {
+      "title": "Tổng kết & CTA bài tiếp theo",
+      "duration": "3-4 min"
+    }
+  ],
+  "real_world_hooks": [],
+  "notes": ""
+}

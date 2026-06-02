@@ -1,4 +1,4 @@
-# 🗺️ Roadmap for Building "Vật lí vui" YouTube Channel
+# 🗺️ Roadmap for Building "Vật Lí và Cuộc sống" YouTube Channel
 
 > Physics THPT edutainment channel, aligned with the GDPT 2018 curriculum.
 > Goal: Become the leading Physics channel for Vietnamese students.

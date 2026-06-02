@@ -1,0 +1,308 @@
+\documentclass[aspectratio=169, 11pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[vietnamese]{babel}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{siunitx}
+\usepackage{tikz}
+\usetikzlibrary{arrows,arrows.meta,calc,decorations.markings}
+
+% Classic LaTeX scientific fonts
+\usefonttheme{serif}
+
+% Disable navigation bar symbols
+\setbeamertemplate{navigation symbols}{}
+
+% Design & color custom theme
+\definecolor{BgColor}{HTML}{F3F6FA}
+\definecolor{TitleColor}{HTML}{1A202C}
+\definecolor{TextColor}{HTML}{2D3748}
+\definecolor{AccentColor}{HTML}{3182CE}
+
+\setbeamercolor{background canvas}{bg=BgColor}
+\setbeamercolor{normal text}{fg=TextColor}
+\setbeamercolor{title}{fg=TitleColor}
+\setbeamercolor{frametitle}{fg=TitleColor}
+\setbeamercolor{structure}{fg=AccentColor}
+
+\setbeamerfont{frametitle}{size=\large, series=\bfseries}
+\setbeamerfont{normal text}{size=\normalsize}
+
+% Bullet points styling
+\setbeamertemplate{itemize items}[circle]
+\setbeamertemplate{itemize subitem}{\tiny$\bullet$}
+
+% Adjust layout padding
+\usepackage{setspace}
+\setstretch{1.25}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \centering
+  \vspace{1.8cm}
+  {\huge \bfseries \color{TitleColor} BÀI 5: TỐC ĐỘ VÀ VẬN TỐC} \\[0.5cm]
+  {\large \color{TextColor!80} Kênh Vật Lí và Cuộc sống}
+\end{frame}
+
+\begin{frame}{Tốc độ trung bình}
+\begin{itemize}
+  \item<2-> Đại lượng xác định độ nhanh chậm của chuyển động.
+  \item<3-> Tính bằng thương số giữa quãng đường đi được và thời gian:
+  \begin{itemize}
+    \item<4-> $v = \frac{s}{t}$ hoặc $v = \frac{\Delta s}{\Delta t}$
+  \end{itemize}
+  \item<5-> Đơn vị đo trong hệ SI là mét trên giây ($m/s$).
+  \begin{itemize}
+    \item<6-> Đổi đơn vị: $1\text{ m/s} = 3{,}6\text{ km/h}$
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Ví dụ: Kỉ lục điền kinh}
+  \small
+\begin{itemize}
+  \item<2-> Tính tốc độ trung bình chạy cự li $100\text{ m}$:
+  \begin{itemize}
+    \item<3-> Kỉ lục thế giới (Nam Phi): $100\text{ m}$ trong $9{,}98\text{ s}$
+    \item<4->[] $v_{100} = \frac{100}{9{,}98} \approx 10{,}02\text{ m/s}$
+  \end{itemize}
+  \item<5-> Thành tích nữ vận động viên Việt Nam:
+  \begin{itemize}
+    \item<6-> $100\text{ m}$ chạy hết $11{,}54\text{ s}$
+    \item<7->[] $v = \frac{100}{11{,}54} \approx 8{,}67\text{ m/s} \approx 31{,}21\text{ km/h}$
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Tốc độ tức thời}
+\begin{itemize}
+  \item<2-> Tốc độ tại một thời điểm xác định.
+  \item<3-> Đo trực tiếp bằng đồng hồ tốc kế (tốc kế) trên xe máy, ô tô.
+  \item<4-> Có thể coi là tốc độ trung bình trong khoảng thời gian rất ngắn:
+  \begin{itemize}
+    \item<5-> $v = \frac{\Delta s}{\Delta t}$ với $\Delta t$ vô cùng nhỏ.
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Vận tốc trung bình}
+  \small
+\begin{itemize}
+  \item<2-> Xác định độ nhanh chậm theo một hướng xác định.
+  \item<3-> Thương số giữa độ dịch chuyển và thời gian dịch chuyển:
+  \begin{itemize}
+    \item<4-> $\vec{v} = \frac{\vec{d}}{t}$ hoặc $\vec{v} = \frac{\Delta\vec{d}}{\Delta t}$
+  \end{itemize}
+  \item<5-> Là một đại lượng vectơ có:
+  \begin{itemize}
+    \item<6-> Gốc nằm trên vật chuyển động.
+    \item<7-> Hướng trùng với hướng của độ dịch chuyển.
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{So sánh Tốc độ và Vận tốc}
+  \scriptsize
+  \setstretch{1.0}
+  \begin{columns}[c]
+    \begin{column}{0.55\textwidth}
+\begin{itemize}
+  \item<2-> Vật chuyển động thẳng không đổi chiều:
+  \begin{itemize}
+    \item<3-> Quãng đường = Độ dịch chuyển
+    \item<4-> Độ lớn vận tốc trung bình = Tốc độ trung bình
+  \end{itemize}
+  \item<5-> Vật đi đường vòng hoặc đổi chiều:
+  \begin{itemize}
+    \item<6-> Quãng đường > Độ dịch chuyển
+    \item<7-> Độ lớn vận tốc trung bình < Tốc độ trung bình
+    \item<8-> Ví dụ: Đi bộ vuông góc $AB = 400\text{ m}$, $BC = 300\text{ m}$ cự li $s = 700\text{ m}$:
+    \begin{itemize}
+      \item<9-> Tốc độ trung bình: $1{,}17\text{ m/s}$
+      \item<10-> Vận tốc trung bình: $0{,}83\text{ m/s}$ (lệch $\alpha \approx 37^\circ$)
+    \end{itemize}
+  \end{itemize}
+\end{itemize}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \centering
+      \resizebox{0.9\linewidth}{!}{%
+        \begin{tikzpicture}[scale=0.8, >=stealth]
+        \draw[->, thick, gray] (0,0) -- (4,0) node[midway, below] {$400\text{ m}$};
+        \draw[->, thick, gray] (4,0) -- (4,3) node[midway, right] {$300\text{ m}$};
+        \draw[->, ultra thick, blue] (0,0) -- (4,3) node[midway, above left] {$\vec{d} = 500\text{ m}$};
+        \filldraw[black] (0,0) circle (2pt) node[left] {A (Nhà)};
+        \filldraw[black] (4,0) circle (2pt) node[right] {B};
+        \filldraw[black] (4,3) circle (2pt) node[above] {C (Trường)};
+        \draw[dashed, blue] (0.8,0) arc (0:36.87:0.8) node[midway, right, xshift=2pt] {$\alpha \approx 37^\circ$};
+        \end{tikzpicture}
+      }
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Véctơ vận tốc}
+  \scriptsize
+  \setstretch{1.0}
+  \begin{columns}[c]
+    \begin{column}{0.55\textwidth}
+\begin{itemize}
+  \item<2-> Đại lượng cho biết độ nhanh chậm và hướng tại từng thời điểm.
+  \item<3-> Định nghĩa biểu thức:
+  \begin{itemize}
+    \item<4-> $\vec{v}_t = \frac{\Delta\vec{d}}{\Delta t}$ với $\Delta t$ tiến dần về 0.
+  \end{itemize}
+  \item<5-> Vectơ vận tốc có hướng tiếp tuyến với quỹ đạo chuyển động.
+  \item<6-> Ví dụ: Đi xe máy qua khúc cua tròn với tốc độ 30 km/h không đổi:
+  \begin{itemize}
+    \item<7-> Tốc độ tức thời không đổi.
+    \item<8-> Vận tốc vẫn thay đổi liên tục vì hướng của vectơ chuyển động thay đổi.
+  \end{itemize}
+\end{itemize}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \centering
+      \resizebox{0.9\linewidth}{!}{%
+        \begin{tikzpicture}[scale=1.0, >=stealth, decoration={markings, mark=at position 0.25 with {\fill circle (2.5pt); \draw[->, ultra thick, red] (0,0) -- (1.5,0) node[above left] {$\vec{v}_{t1}$};}, mark=at position 0.70 with {\fill circle (2.5pt); \draw[->, ultra thick, red] (0,0) -- (1.5,0) node[right] {$\vec{v}_{t2}$};}}]
+        \draw[thick, gray, dashed, postaction={decorate}] (0,0) to[out=45, in=180] (2,1) to[out=0, in=270] (4,2.5);
+        \end{tikzpicture}
+      }
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Tổng hợp vận tốc cùng phương}
+  \scriptsize
+  \setstretch{1.0}
+\begin{itemize}
+  \item<2-> Công thức cộng vận tốc tổng quát:
+  \begin{itemize}
+    \item<3->[] $\vec{v}_{1,3} = \vec{v}_{1,2} + \vec{v}_{2,3}$
+    \begin{itemize}
+      \item<4-> Vật (1): Vật chuyển động.
+      \item<5-> Vật (2): Hệ quy chiếu chuyển động.
+      \item<6-> Vật (3): Hệ quy chiếu đứng yên.
+    \end{itemize}
+  \end{itemize}
+  \item<7-> Chuyển động cùng chiều (Xuôi dòng):
+  \begin{itemize}
+    \item<8->[] $v_{1,3} = v_{1,2} + v_{2,3}$
+    \item<9-> Ví dụ: Người đi $1\text{ m/s}$ đầu tàu, tàu chạy $10\text{ m/s} \to v_{1,3} = 11\text{ m/s}$.
+  \end{itemize}
+  \item<10-> Chuyển động ngược chiều (Ngược dòng):
+  \begin{itemize}
+    \item<11->[] $v_{1,3} = |v_{1,2} - v_{2,3}|$
+    \item<12-> Ví dụ: Người đi $1\text{ m/s}$ cuối tàu, tàu chạy $10\text{ m/s} \to v_{1,3} = 9\text{ m/s}$.
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Ví dụ: Ca nô chạy trên sông}
+  \small
+\begin{itemize}
+  \item<2-> Tốc độ ca nô so với nước: $v_{1,2} = 21{,}5\text{ km/h}$.
+  \item<3-> Tốc độ nước chảy so với bờ: $v_{2,3} = 2{,}5\text{ km/h}$.
+  \item<4-> Khi ca nô chạy xuôi dòng sông:
+  \begin{itemize}
+    \item<5->[] $v_{\text{xuôi}} = v_{1,2} + v_{2,3} = 21{,}5 + 2{,}5 = 24\text{ km/h}$
+  \end{itemize}
+  \item<6-> Khi ca nô chạy ngược dòng sông:
+  \begin{itemize}
+    \item<7->[] $v_{\text{ngược}} = v_{1,2} - v_{2,3} = 21{,}5 - 2{,}5 = 19\text{ km/h}$
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Tổng hợp vận tốc vuông góc}
+  \scriptsize
+  \setstretch{1.0}
+  \begin{columns}[c]
+    \begin{column}{0.55\textwidth}
+\begin{itemize}
+  \item<2-> Khi hai chuyển động thành phần vuông góc với nhau.
+  \item<3-> Áp dụng định lí Pythagoras tính độ lớn vận tốc tổng hợp:
+  \begin{itemize}
+    \item<4->[] $v_{1,3} = \sqrt{v_{1,2}^2 + v_{2,3}^2}$
+  \end{itemize}
+  \item<5-> Góc lệch hướng di chuyển:
+  \begin{itemize}
+    \item<6->[] $\tan\theta = \frac{v_{2,3}}{v_{1,2}}$
+  \end{itemize}
+  \item<7-> Ví dụ: Ca nô chạy vuông góc với dòng chảy sông.
+  \begin{itemize}
+    \item<8-> Vận tốc so với nước: $v_{1,2} = 5\text{ m/s}$ (Đông)
+    \item<9-> Vận tốc nước chảy: $v_{2,3} = 5\text{ m/s}$ (Nam)
+    \item<10-> Vận tốc so với bờ: $v_{1,3} = \sqrt{5^2 + 5^2} \approx 7{,}07\text{ m/s}$
+    \item<11-> Lệch góc $45^\circ$ hướng Đông - Nam.
+  \end{itemize}
+\end{itemize}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \centering
+      \resizebox{0.9\linewidth}{!}{%
+        \begin{tikzpicture}[scale=1.2, >=stealth]
+        \draw[->, thick, blue] (0,0) -- (2.5,0) node[midway, above] {$\vec{v}_{1,2}$ (Đông)};
+        \draw[->, thick, cyan] (2.5,0) -- (2.5,-2.5) node[midway, right] {$\vec{v}_{2,3}$ (Nam)};
+        \draw[->, ultra thick, red] (0,0) -- (2.5,-2.5) node[midway, below left] {$\vec{v}_{1,3}$};
+        \draw (2.3,0) -- (2.3,-0.2) -- (2.5,-0.2);
+        \draw[dashed, red] (0.8,0) arc (0:-45:0.8) node[midway, right, yshift=-2pt] {$45^\circ$};
+        \end{tikzpicture}
+      }
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Ví dụ: Máy bay gặp gió bão}
+  \scriptsize
+  \setstretch{1.0}
+  \begin{columns}[c]
+    \begin{column}{0.55\textwidth}
+\begin{itemize}
+  \item<2-> Máy bay bay hướng Bắc: $v_{1,2} = 200\text{ m/s}$.
+  \item<3-> Gió thổi từ Tây sang Đông: $v_{2,3} = 20\text{ m/s}$.
+  \item<4-> Vận tốc tổng hợp so với mặt đất:
+  \begin{itemize}
+    \item<5->[] $v_{1,3} = \sqrt{200^2 + 20^2} \approx 201\text{ m/s}$
+  \end{itemize}
+  \item<6-> Góc lệch hướng bay so với hướng Bắc:
+  \begin{itemize}
+    \item<7-> $\tan\theta = \frac{20}{200} = 0{,}1 \to \theta \approx 5{,}7^\circ$ về phía Đông.
+    \item<8-> Để bay thẳng hướng Bắc, phi công phải hướng máy bay chếch sang hướng Tây.
+  \end{itemize}
+\end{itemize}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \centering
+      \resizebox{0.9\linewidth}{!}{%
+        \begin{tikzpicture}[scale=1.2, >=stealth]
+        \draw[->, thick, blue] (0,0) -- (0,3) node[midway, left] {$\vec{v}_{1,2}$ (Bắc)};
+        \draw[->, thick, cyan] (0,3) -- (1.5,3) node[midway, above] {$\vec{v}_{2,3}$ (Đông)};
+        \draw[->, ultra thick, red] (0,0) -- (1.5,3) node[midway, right, yshift=-3pt] {$\vec{v}_{1,3}$};
+        \draw (0,2.8) -- (0.2,2.8) -- (0.2,3);
+        \draw[dashed, red] (0,0.8) arc (90:63.43:0.8) node[midway, above] {$\theta$};
+        \end{tikzpicture}
+      }
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Tóm tắt bài học}
+  \scriptsize
+  \setstretch{1.0}
+\begin{itemize}
+  \item<2-> \textbf{Tốc độ trung bình:} $v = \frac{s}{t}$ (đại lượng vô hướng, luôn dương).
+  \item<3-> \textbf{Tốc độ tức thời:} Chỉ trị số tốc kế tại mỗi thời điểm.
+  \item<4-> \textbf{Vận tốc trung bình:} $\vec{v} = \frac{\vec{d}}{t}$ (đại lượng vectơ, có hướng).
+  \item<5-> \textbf{Vectơ vận tốc:} Tiếp tuyến quỹ đạo chuyển động tại điểm đó.
+  \item<6-> \textbf{Công thức cộng vận tốc:} $\vec{v}_{1,3} = \vec{v}_{1,2} + \vec{v}_{2,3}$
+  \begin{itemize}
+    \item<7-> Cùng chiều: $v_{1,3} = v_{1,2} + v_{2,3}$
+    \item<8-> Ngược chiều: $v_{1,3} = |v_{1,2} - v_{2,3}|$
+    \item<9-> Vuông góc: $v_{1,3} = \sqrt{v_{1,2}^2 + v_{2,3}^2}$
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\end{document}

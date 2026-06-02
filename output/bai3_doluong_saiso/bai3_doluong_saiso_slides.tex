@@ -1,0 +1,277 @@
+\documentclass[aspectratio=169, 11pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[vietnamese]{babel}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{siunitx}
+\usepackage{tikz}
+\usetikzlibrary{arrows,arrows.meta,calc,decorations.markings}
+
+% Classic LaTeX scientific fonts
+\usefonttheme{serif}
+
+% Disable navigation bar symbols
+\setbeamertemplate{navigation symbols}{}
+
+% Design & color custom theme
+\definecolor{BgColor}{HTML}{F3F6FA}
+\definecolor{TitleColor}{HTML}{1A202C}
+\definecolor{TextColor}{HTML}{2D3748}
+\definecolor{AccentColor}{HTML}{3182CE}
+
+\setbeamercolor{background canvas}{bg=BgColor}
+\setbeamercolor{normal text}{fg=TextColor}
+\setbeamercolor{title}{fg=TitleColor}
+\setbeamercolor{frametitle}{fg=TitleColor}
+\setbeamercolor{structure}{fg=AccentColor}
+
+\setbeamerfont{frametitle}{size=\large, series=\bfseries}
+\setbeamerfont{normal text}{size=\normalsize}
+
+% Bullet points styling
+\setbeamertemplate{itemize items}[circle]
+\setbeamertemplate{itemize subitem}{\tiny$\bullet$}
+
+% Adjust layout padding
+\usepackage{setspace}
+\setstretch{1.25}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \centering
+  \vspace{1.8cm}
+  {\huge \bfseries \color{TitleColor} BÀI 3: SAI SỐ TRONG PHÉP ĐO} \\[0.5cm]
+  {\large \color{TextColor!80} Kênh Vật Lí và Cuộc sống}
+\end{frame}
+
+\begin{frame}{Phép đo trực tiếp và Phép đo gián tiếp}
+  \small
+\begin{itemize}
+  \item<2-> \textbf{Phép đo trực tiếp:}
+  \begin{itemize}
+    \item<3-> Kết quả được đọc trực tiếp từ dụng cụ đo.
+    \item<4-> Ví dụ: Đo chiều dài bằng thước, đo thời gian bằng đồng hồ, đo khối lượng bằng cân.
+  \end{itemize}
+  \item<5-> \textbf{Phép đo gián tiếp:}
+  \begin{itemize}
+    \item<6-> Kết quả được tính toán từ các phép đo trực tiếp thông qua công thức toán học.
+    \item<7-> Ví dụ: Đo tốc độ $v = s/t$ (thông qua đo trực tiếp quãng đường $s$ và thời gian $t$).
+    \item<8-> Ví dụ: Đo khối lượng riêng $\rho = m/V$.
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Kẻ thù của phép đo: Phân loại Sai số}
+  \scriptsize
+  \setstretch{1.0}
+  \begin{columns}[c]
+    \begin{column}{0.55\textwidth}
+\begin{itemize}
+  \item<2-> \textbf{Sai số hệ thống (Systematic Error):}
+  \begin{itemize}
+    \item<3-> Sai lệch luôn xảy ra theo một chiều hướng cố định.
+    \item<4-> Nguyên nhân: Do dụng cụ đo (sai số dụng cụ) hoặc do lỗi đặt thước lệch, nhìn nghiêng của người đo.
+    \item<5-> Khắc phục: Hiệu chỉnh dụng cụ về vạch số 0, đo đúng quy trình. \textbf{Đo nhiều lần không làm giảm sai số hệ thống}.
+  \end{itemize}
+  \item<6-> \textbf{Sai số ngẫu nhiên (Random Error):}
+  \begin{itemize}
+    \item<7-> Sai lệch không có nguyên nhân cố định, kết quả dao động ngẫu nhiên.
+    \item<8-> Nguyên nhân: Do giới hạn giác quan, điều kiện môi trường thay đổi.
+    \item<9-> Khắc phục: Thực hiện phép đo nhiều lần và tính giá trị trung bình.
+  \end{itemize}
+\end{itemize}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \centering
+      \resizebox{0.9\linewidth}{!}{%
+        \begin{tikzpicture}[scale=0.9, >=stealth]
+        \begin{scope}[xshift=-2.2cm]
+          \draw[thick, gray] (0,0) circle (1.2cm);
+          \draw[thick, gray] (0,0) circle (0.8cm);
+          \draw[thick, gray] (0,0) circle (0.4cm);
+          \filldraw[red] (0,0) circle (2pt);
+          \node[above, scale=0.8] at (0,1.3) {Sai số hệ thống};
+          \filldraw[blue] (0.6,0.6) circle (1.5pt);
+          \filldraw[blue] (0.7,0.5) circle (1.5pt);
+          \filldraw[blue] (0.5,0.7) circle (1.5pt);
+          \filldraw[blue] (0.6,0.7) circle (1.5pt);
+          \filldraw[blue] (0.7,0.6) circle (1.5pt);
+        \end{scope}
+        \begin{scope}[xshift=2.2cm]
+          \draw[thick, gray] (0,0) circle (1.2cm);
+          \draw[thick, gray] (0,0) circle (0.8cm);
+          \draw[thick, gray] (0,0) circle (0.4cm);
+          \filldraw[red] (0,0) circle (2pt);
+          \node[above, scale=0.8] at (0,1.3) {Sai số ngẫu nhiên};
+          \filldraw[blue] (0.1,0.2) circle (1.5pt);
+          \filldraw[blue] (-0.3,-0.1) circle (1.5pt);
+          \filldraw[blue] (0.4,-0.4) circle (1.5pt);
+          \filldraw[blue] (-0.2,0.5) circle (1.5pt);
+          \filldraw[blue] (0.6,0.1) circle (1.5pt);
+        \end{scope}
+        \end{tikzpicture}
+      }
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Độ chia nhỏ nhất và Sai số dụng cụ}
+  \scriptsize
+  \setstretch{1.0}
+  \begin{columns}[c]
+    \begin{column}{0.55\textwidth}
+\begin{itemize}
+  \item<2-> Mọi dụng cụ đo đều có giới hạn đo nhất định.
+  \item<3-> \textbf{Sai số dụng cụ ($\Delta A_{\text{dc}}$):} Thường được quy ước lấy bằng \textbf{một nửa độ chia nhỏ nhất (ĐCNN)} của dụng cụ.
+  \begin{itemize}
+    \item<4->[] $\Delta A_{\text{dc}} = \frac{\text{ĐCNN}}{2}$
+  \end{itemize}
+  \item<5-> Ví dụ quy ước chuẩn:
+  \begin{itemize}
+    \item<6-> Thước kẻ học sinh (ĐCNN = 1 mm): $\Delta L_{\text{dc}} = 0{,}5$ mm.
+    \item<7-> Đồng hồ bấm giây (ĐCNN = 0,01 s): $\Delta t_{\text{dc}} = 0{,}005$ s.
+  \end{itemize}
+\end{itemize}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \centering
+      \resizebox{0.9\linewidth}{!}{%
+        \begin{tikzpicture}[scale=2.2, >=stealth]
+        \draw[thick, fill=yellow!10] (1.8,0.5) rectangle (4.2,1.0);
+        \foreach \x in {2.0, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 3.0, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9, 4.0} {
+          \draw[thick] (\x, 1.0) -- (\x, 0.9);
+        }
+        \draw[ultra thick] (2.0, 1.0) -- (2.0, 0.8) node[below, scale=0.8] {21};
+        \draw[ultra thick] (3.0, 1.0) -- (3.0, 0.8) node[below, scale=0.8] {22};
+        \draw[ultra thick] (4.0, 1.0) -- (4.0, 0.8) node[below, scale=0.8] {23};
+        \draw[ultra thick] (2.5, 1.0) -- (2.5, 0.85);
+        \draw[ultra thick] (3.5, 1.0) -- (3.5, 0.85);
+        \filldraw[blue!60, opacity=0.3] (0, 0.4) rectangle (2.38, 0.7);
+        \draw[blue, thick] (2.38, 0.4) -- (2.38, 1.1) node[above, scale=0.8] {Vật};
+        \draw[red, ->, thick] (2.38, 0.1) -- (2.38, 0.35);
+        \node[below, red, scale=0.7] at (2.38, 0.1) {Lửng lơ ở giữa 21,3 và 21,4};
+        \end{tikzpicture}
+      }
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Tính toán Sai số phép đo trực tiếp}
+  \scriptsize
+  \setstretch{1.0}
+\begin{itemize}
+  \item<2-> \textbf{Bước 1:} Tính giá trị trung bình $\bar{A}$ của $N$ lần đo:
+  \begin{itemize}
+    \item<3->[] $\bar{A} = \frac{A_1 + A_2 + ... + A_N}{N}$
+  \end{itemize}
+  \item<4-> \textbf{Bước 2:} Tính sai số ngẫu nhiên từng lần: $\Delta A_i = |\bar{A} - A_i|$
+  \item<5-> \textbf{Bước 3:} Tính sai số ngẫu nhiên trung bình:
+  \begin{itemize}
+    \item<6->[] $\overline{\Delta A} = \frac{\Delta A_1 + \Delta A_2 + ... + \Delta A_N}{N}$
+  \end{itemize}
+  \item<7-> \textbf{Bước 4:} Tính sai số tuyệt đối toàn phần:
+  \begin{itemize}
+    \item<8->[] $\Delta A = \overline{\Delta A} + \Delta A_{\text{dc}}$
+  \end{itemize}
+  \item<9-> \textbf{Bước 5:} Ghi kết quả đo: $A = \bar{A} \pm \Delta A$ (làm tròn số phù hợp).
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Sai số tuyệt đối và Sai số tỉ đối}
+  \small
+\begin{itemize}
+  \item<2-> \textbf{Sai số tuyệt đối ($\Delta A$):} Cho biết phạm vi sai lệch lớn nhất của phép đo.
+  \item<3-> \textbf{Sai số tỉ đối ($\delta A$):} Cho biết \textbf{mức độ chính xác} của phép đo, biểu diễn dưới dạng phần trăm:
+  \begin{itemize}
+    \item<4->[] $\delta A = \frac{\Delta A}{\bar{A}} \times 100\%$
+  \end{itemize}
+  \item<5-> Sai số tỉ đối càng nhỏ, phép đo càng chính xác.
+  \begin{itemize}
+    \item<6-> Ví dụ: Đo chiều dài sách $L = 21{,}4 \pm 0{,}1\text{ cm} \to \delta L \approx 0{,}47\%$.
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Sai số trong Phép đo gián tiếp}
+  \small
+\begin{itemize}
+  \item<2-> Sai số của đại lượng gián tiếp được tính từ sai số trực tiếp:
+  \item<3-> \textbf{Quy tắc 1: Tổng hoặc Hiệu → cộng sai số tuyệt đối}
+  \begin{itemize}
+    \item<4-> Nếu $F = X + Y$ hoặc $F = X - Y$ thì $\Delta F = \Delta X + \Delta Y$
+  \end{itemize}
+  \item<5-> \textbf{Quy tắc 2: Tích hoặc Thương → cộng sai số tỉ đối}
+  \begin{itemize}
+    \item<6-> Nếu $F = X \cdot Y$ hoặc $F = X / Y$ thì $\delta F = \delta X + \delta Y$
+  \end{itemize}
+  \item<7-> Lũy thừa: Nếu $F = X^n \to \delta F = n \cdot \delta X$
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Ví dụ gián tiếp: Tính Sai số Tốc độ}
+  \scriptsize
+  \setstretch{1.0}
+\begin{itemize}
+  \item<2-> Đo tốc độ chuyển động: $v = s/t$ (phép đo gián tiếp thương số).
+  \item<3-> Công thức sai số tỉ đối tốc độ:
+  \begin{itemize}
+    \item<4->[] $\delta v = \delta s + \delta t$
+  \end{itemize}
+  \item<5-> Cho biết: $\delta s = 2\%$, $\delta t = 3\%$. Tính sai số tỉ đối tốc độ:
+  \begin{itemize}
+    \item<6->[] $\delta v = 2\% + 3\% = 5\%$
+  \end{itemize}
+  \item<7-> Nếu tốc độ trung bình $\bar{v} = 0{,}50\text{ m/s}$:
+  \begin{itemize}
+    \item<8-> Sai số tuyệt đối: $\Delta v = \delta v \times \bar{v} = 0{,}05 \times 0{,}50 = 0{,}025\text{ m/s} \approx 0{,}03\text{ m/s}$.
+    \item<9-> Kết quả: $v = 0{,}50 \pm 0{,}03\text{ m/s}$.
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Đồ thị biểu diễn Sai số thực nghiệm}
+  \scriptsize
+  \setstretch{1.0}
+  \begin{columns}[c]
+    \begin{column}{0.55\textwidth}
+\begin{itemize}
+  \item<2-> Trên đồ thị tọa độ, mỗi điểm thực nghiệm được vẽ kèm một \textbf{ô chữ nhật sai số} có kích thước $2\Delta x \times 2\Delta y$.
+  \item<3-> Giá trị trung bình $(\bar{x}; \bar{y})$ nằm ở tâm hình chữ nhật.
+  \item<4-> Đường khớp tốt nhất (best-fit line) lý thuyết phải đi qua tất cả các ô chữ nhật sai số.
+  \item<5-> Nếu đường lý thuyết cắt qua các ô này, mô hình đã được thực nghiệm xác nhận chính xác.
+\end{itemize}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \centering
+      \resizebox{0.9\linewidth}{!}{%
+        \begin{tikzpicture}[scale=1.2, >=stealth]
+        \draw[->, gray, thin] (-0.5,0) -- (4.0,0) node[right, black] {$x$};
+        \draw[->, gray, thin] (0,-0.5) -- (0,3.0) node[above, black] {$y$};
+        \filldraw[blue] (1.8,1.6) circle (2pt) node[above right, scale=0.8] {$(\bar{x}, \bar{y})$};
+        \draw[dashed, red, thick] (1.3, 1.0) rectangle (2.3, 2.2);
+        \draw[red, |-|, thick] (1.3, 1.6) -- (2.3, 1.6) node[midway, below, scale=0.7] {$2\Delta x$};
+        \draw[red, |-|, thick] (1.8, 1.0) -- (1.8, 2.2) node[midway, left, scale=0.7] {$2\Delta y$};
+        \node[below, red, scale=0.8] at (1.8,0.7) {Ô chữ nhật sai số};
+        \draw[thick, green!70!black] (0.5, 0.4) -- (3.5, 2.8) node[right, scale=0.8] {Best-fit line};
+        \end{tikzpicture}
+      }
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Tóm tắt bài học}
+  \scriptsize
+  \setstretch{1.0}
+\begin{itemize}
+  \item<2-> \textbf{Phép đo:} Trực tiếp (đọc trên dụng cụ), Gián tiếp (qua công thức).
+  \item<3-> \textbf{Sai số:} Hệ thống (dụng cụ, thị sai → hiệu chỉnh), Ngẫu nhiên (giác quan → đo nhiều lần lấy trung bình).
+  \item<4-> \textbf{Công thức tuyệt đối:} $\Delta A = \overline{\Delta A} + \Delta A_{\text{dc}}$
+  \item<5-> \textbf{Công thức tỉ đối:} $\delta A = \frac{\Delta A}{\bar{A}} \times 100\%$
+  \item<6-> \textbf{Phép đo gián tiếp:} Tổng/Hiệu cộng tuyệt đối; Tích/Thương cộng tỉ đối.
+  \item<7-> \textbf{Ghi kết quả:} $A = \bar{A} \pm \Delta A$
+\end{itemize}
+\end{frame}
+
+\end{document}

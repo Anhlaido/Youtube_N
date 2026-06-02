@@ -1,6 +1,6 @@
 # GIÁO ÁN VIDEO HYBRID — THỰC HÀNH TÍNH SAI SỐ TRONG PHÉP ĐO
 
-> **Copyright:** Th.S Chu Minh — Kênh Vật lí vui
+> **Copyright:** Kênh Vật Lí và Cuộc sống
 > **System Version:** v4.0
 
 ---
@@ -47,6 +47,9 @@ Nghe vô hại đúng không? Nhưng nếu vệ tinh GPS trên quỹ đạo cũn
 
 🎬 **Visual [Animation]:** Bản đồ Google Maps, chấm xanh nhảy từ Hà Nội sang... Thanh Hóa. Text: "1 giây = 300 km lệch."
 
+**🔓 Open Loop 1:** Tại sao một sai số chỉ 1 giây lại có thể gây ra độ lệch khổng lồ đến 300 km trên vệ tinh GPS?
+**🔓 Open Loop 2:** Ở phần cuối video, mình sẽ bật mí cho các bạn: làm thế nào phân tích sai số nhỏ bé lại dẫn đến việc phát hiện ra một hành tinh mới tinh ngoài vũ trụ rộng lớn!
+
 Mọi phép đo đều có sai số. Câu hỏi không phải "có sai không?" — mà là "sai bao nhiêu?" và "làm sao biết?"
 
 Hôm nay mình sẽ dạy bạn tìm câu trả lời.
@@ -55,7 +58,7 @@ Hôm nay mình sẽ dạy bạn tìm câu trả lời.
 
 ### [SETUP] (30s-1:30 | ~150 words)
 
-Xin chào các bạn, mình là Th.S Chu Minh, đến từ kênh Vật lí vui.
+Xin chào các bạn và chào mừng các bạn đến với kênh Vật Lí và Cuộc sống.
 
 Đây là bài 3, Chương Mở đầu — nhưng đừng coi thường! Sai số là nền tảng của MỌI phép đo trong Vật lí. Không hiểu sai số → mọi thí nghiệm từ giờ đến lớp 12 đều vô nghĩa.
 
@@ -87,7 +90,11 @@ Bắt đầu thôi!
 
 **Kịch bản:**
 
-Hãy tưởng tượng bạn có một chiếc xe ô tô đồ chơi chạy pin. Nhiệm vụ: đo tốc độ của nó.
+Hãy quay ngược thời gian một chút. Ngày xưa, tổ tiên chúng ta đo chiều dài bằng gang tay, sải tay hay bước chân. Nhưng người cao một mét tám bước chắc chắn dài hơn người cao một mét rưỡi! Sự thiếu nhất quán này gây ra nhiều tranh chấp đất đai hay buôn bán. Vì thế, nhân loại đã thống nhất Hệ đo lường quốc tế SI.
+
+Tuy nhiên, dù chúng ta có định nghĩa các đơn vị này chuẩn xác đến đâu, có một sự thật phũ phàng trong thế giới vật lí: **Không một phép đo nào có thể cho ta giá trị hoàn toàn đúng của đại lượng cần đo.** Tại sao? Vì mọi dụng cụ đo do con người chế tạo ra, từ chiếc thước gỗ học sinh đến kính hiển vi điện tử tối tân hay đồng hồ nguyên tử, đều có những giới hạn vật lí nhất định. Khi bạn thực hiện bất kỳ phép đo nào, bạn đang tương tác với thế giới tự nhiên thông qua một thiết bị trung gian, và thiết bị đó luôn mang một sai lệch nhất định so với giá trị thực. Mọi phép đo đều chỉ là một sự gần đúng.
+
+Hãy tưởng tượng bạn có một chiếc xe ô tô đồ chơi chạy pin. Nhiệm vụ của bạn: đo tốc độ của nó để xem nó chạy nhanh đến mức nào.
 
 ❓ **Engagement:** Tạm dừng 5 giây. Bạn cần đo những đại lượng nào để tìm tốc độ? Trả lời trước khi xem tiếp.
 
@@ -127,7 +134,7 @@ Nhưng nếu bạn muốn biết khối lượng riêng $\rho = m/V$ — bạn p
 
 ---
 
-#### 🔄 [RE-HOOK 1] (~5 phút)
+#### 🔄 [RE-HOOK] 1 (~5 phút)
 
 Ba bạn cùng đo chiều dài một quyển sách — kết quả: 21,3 cm, 21,5 cm, 21,4 cm. Ai đúng? Hay... không ai đúng? Sự thật đáng sợ hơn bạn nghĩ.
 
@@ -146,31 +153,37 @@ Quay lại 3 bạn đo quyển sách. Tại sao kết quả khác nhau?
 
 🎬 **Visual [On-camera demo]:** 3 bàn tay cầm cùng 1 quyển sách + thước, đọc ra 21,3 — 21,5 — 21,4 cm.
 
-Có 2 "kẻ thù" gây sai số:
+Có 2 "kẻ thù" vô hình nhưng cực kỳ nguy hiểm luôn rình rập và phá hỏng các phép đo của chúng ta:
 
-**① Sai số hệ thống (sai số dụng cụ)**
+**① Sai số hệ thống (Systematic Error) — Kẻ lệch hướng cố định**
 
-Mọi dụng cụ đo đều có giới hạn. Thước có **độ chia nhỏ nhất** (ĐCNN) — ví dụ thước kẻ thông thường ĐCNN = $1$ mm.
+Hãy tưởng tượng bạn bắn bia, và tất cả các mũi tên của bạn đều lệch về phía trên bên phải hồng tâm một khoảng như nhau. Đó chính là biểu hiện của sai số hệ thống: sự sai lệch luôn xảy ra theo một chiều hướng cố định, lặp đi lặp lại trong mọi lần đo.
 
-🎬 **Visual [Animation]:** Zoom cực lớn vào vạch chia trên thước. Đầu quyển sách nằm GIỮA 2 vạch 21,4 và 21,5. Text: "Mắt bạn không thể đọc chính xác hơn 0,5 mm."
+Nguyên nhân chính thường là do đặc điểm và cấu tạo của dụng cụ đo (còn gọi là sai số dụng cụ). Mọi dụng cụ đo đều có giới hạn. Thước kẻ học sinh của bạn có **độ chia nhỏ nhất** (ĐCNN) — ví dụ ĐCNN = $1$ mm. Khi bạn đo, mắt bạn không thể chia nhỏ vạch hơn được nữa.
 
-Sai số dụng cụ thường lấy bằng **một nửa ĐCNN**:
+🎬 **Visual [Animation]:** Zoom cực lớn vào vạch chia trên thước kẻ. Đầu quyển sách nằm lơ lửng ở GIỮA vạch 21,4 cm và 21,5 cm. Xuất hiện thước đo phóng đại và dòng chữ: "Mắt người không thể đọc chính xác hơn 0,5 mm."
+
+Vì thế, sai số dụng cụ thường được quy ước lấy bằng **một nửa độ chia nhỏ nhất (ĐCNN)** của dụng cụ đó:
 
 $$\Delta A_{\text{dc}} = \frac{\text{ĐCNN}}{2}$$
 
-Với thước ĐCNN = $1$ mm → $\Delta A_{\text{dc}} = 0{,}5$ mm.
+Ví dụ:
+- Với thước kẻ có ĐCNN = $1$ mm → $\Delta L_{\text{dc}} = 0{,}5$ mm.
+- Với đồng hồ bấm giây cơ học có ĐCNN = $0{,}01$ s → $\Delta t_{\text{dc}} = 0{,}005$ s.
 
-Với đồng hồ bấm giây ĐCNN = $0{,}01$ s → $\Delta A_{\text{dc}} = 0{,}005$ s.
+🎬 **Visual [Infographic]:** Bảng ví dụ sai số dụng cụ chuẩn:
 
-🎬 **Visual [Infographic]:** Bảng ví dụ sai số dụng cụ:
-
-| Dụng cụ | ĐCNN | Sai số dụng cụ |
+| Dụng cụ đo | Độ chia nhỏ nhất (ĐCNN) | Sai số dụng cụ quy ước ($\Delta A_{\text{dc}}$) |
 |---|---|---|
-| Thước kẻ | 1 mm | 0,5 mm |
-| Đồng hồ bấm giây | 0,01 s | 0,005 s |
-| Cân điện tử | 0,1 g | 0,05 g |
+| Thước kẻ thông dụng | 1 mm | 0,5 mm |
+| Đồng hồ bấm giây cơ | 0,01 s | 0,005 s |
+| Cân bàn kỹ thuật | 0,1 g | 0,05 g |
 
-Đây là sai số **khách quan** — do dụng cụ, không phải do bạn. Nhưng cũng có sai số **chủ quan**: đặt mắt lệch (thị sai), đặt thước không thẳng... Những cái này CẦN LOẠI BỎ bằng cách đo cẩn thận.
+Ngoài ra, sai số hệ thống cũng có thể đến từ nguyên nhân chủ quan của người đo: ví dụ bạn luôn đặt thước lệch một góc nhỏ, hoặc luôn nhìn nghiêng từ một phía (lỗi thị sai - parallax error), hoặc quên không hiệu chỉnh kim cân về số 0 trước khi đo. Những lỗi chủ quan này chúng ta hoàn toàn có thể và **bắt buộc phải loại bỏ** bằng cách thực hiện phép đo cẩn thận, đúng quy trình.
+
+Một câu chuyện lịch sử nổi tiếng về sai số hệ thống chính là **kính thiên văn vũ trụ Hubble**. Khi phóng lên quỹ đạo năm 1990, hình ảnh Hubble gửi về bị mờ tịt. Nguyên nhân? Gương sơ cấp khổng lồ trị giá cả tỷ đô bị mài lệch rìa gương chỉ... $2$ micromét (bằng 1/50 sợi tóc người) do thiết bị đo kiểm tra gương bị lắp sai lệch. Đó là một sai số hệ thống kinh điển! Loài người đã phải phóng tàu vũ trụ lên để lắp thêm "kính cận" sửa lỗi cho Hubble.
+
+Và hãy nhớ kỹ điều này: **Sai số hệ thống KHÔNG THỂ giảm bớt bằng cách lặp lại phép đo nhiều lần.** Nếu dụng cụ của bạn đã bị lệch, đo 1000 lần thì kết quả trung bình vẫn lệch y hệt. Cách duy nhất là hiệu chỉnh lại dụng cụ hoặc thay đổi phương pháp đo.
 
 **② Sai số ngẫu nhiên**
 
@@ -199,7 +212,7 @@ Hệ thống! Vì nó sai CÙNG MỘT HƯỚNG mọi lần. Đo bao nhiêu lần
 
 ---
 
-#### 🔄 [RE-HOOK 2] (~10 phút)
+#### 🔄 [RE-HOOK] 2 (~10 phút)
 
 Sai số 1 cm khi đo sân bóng đá — không ai quan tâm. Sai số 1 cm khi đo đường kính viên thuốc — có thể GIẾT NGƯỜI. Cùng "1 cm" nhưng ý nghĩa hoàn toàn khác. Vậy làm sao so sánh mức độ chính xác giữa các phép đo?
 
@@ -232,7 +245,7 @@ $$\bar{L} = \frac{21{,}30 + 21{,}50 + 21{,}40 + 21{,}40 + 21{,}30}{5} = \frac{10
 
 🎬 **Visual [Animation]:** Phép cộng và chia hiện từng bước.
 
-**Bước 2:** Tính sai số ngẫu nhiên tuyệt đối từng lần:
+**Bước 2:** Tính sai số ngẫu nhiên tuyệt đối của từng lần đo. Đây chính là khoảng lệch giữa giá trị trung bình và giá trị thực tế của lần đo đó.
 
 $$\Delta L_1 = |\bar{L} - L_1| = |21{,}38 - 21{,}30| = 0{,}08 \text{ cm}$$
 $$\Delta L_2 = |21{,}38 - 21{,}50| = 0{,}12 \text{ cm}$$
@@ -240,25 +253,35 @@ $$\Delta L_3 = |21{,}38 - 21{,}40| = 0{,}02 \text{ cm}$$
 $$\Delta L_4 = |21{,}38 - 21{,}40| = 0{,}02 \text{ cm}$$
 $$\Delta L_5 = |21{,}38 - 21{,}30| = 0{,}08 \text{ cm}$$
 
-🎬 **Visual [Animation]:** Mỗi dòng $\Delta L_i$ hiện ra kèm hiệu ứng highlight.
+🎬 **Visual [Animation]:** Mỗi dòng tính toán $\Delta L_i$ hiện ra kèm hiệu ứng highlight. Các thanh hiệu số nhấp nháy trên màn hình.
 
-**Bước 3:** Tính sai số ngẫu nhiên tuyệt đối trung bình:
+> **💡 Lưu ý cực kỳ quan trọng:** Tại sao công thức bắt buộc phải có trị tuyệt đối? Vì nếu không lấy trị tuyệt đối, các độ lệch âm và dương sẽ tự động triệt tiêu nhau và tổng luôn luôn bằng 0! Nhưng trong thực nghiệm, sai số dù là thừa hay thiếu đều tính là sai lệch, nên ta phải lấy độ lớn tuyệt đối để đo mức độ phân tán.
+
+**Bước 3:** Tính sai số ngẫu nhiên tuyệt đối trung bình của cả 5 lần đo:
 
 $$\overline{\Delta L} = \frac{0{,}08 + 0{,}12 + 0{,}02 + 0{,}02 + 0{,}08}{5} = \frac{0{,}32}{5} = 0{,}064 \text{ cm}$$
 
-**Bước 4:** Tính sai số tuyệt đối của phép đo (ngẫu nhiên + dụng cụ):
+**Bước 4:** Tính sai số tuyệt đối toàn phần của phép đo (bằng tổng sai số ngẫu nhiên trung bình và sai số dụng cụ):
 
-$$\Delta L = \overline{\Delta L} + \Delta L_{\text{dc}} = 0{,}064 + 0{,}05 = 0{,}114 \text{ cm}$$
+$$\Delta L = \overline{\Delta L} + \Delta L_{\text{dc}}$$
 
-Làm tròn theo ĐCNN (0,1 cm): $\Delta L \approx 0{,}1$ cm.
+Ở đây, sai số dụng cụ lấy bằng một nửa ĐCNN của thước kẻ ($\Delta L_{\text{dc}} = 0{,}5 \text{ mm} = 0{,}05 \text{ cm}$):
 
-**Bước 5:** Ghi kết quả:
+$$\Delta L = 0{,}064 + 0{,}05 = 0{,}114 \text{ cm}$$
 
-$$L = \bar{L} \pm \Delta L = 21{,}4 \pm 0{,}1 \text{ cm}$$
+> **💡 Quy tắc làm tròn khoa học:** Tại sao số $0{,}114$ cm được làm tròn thành $\Delta L \approx 0{,}1$ cm? Vì thước kẻ chỉ đo chính xác nhất đến $0{,}1$ cm. Thước không thể đọc được phần vạn hay phần nghìn của cm. Việc viết sai số $0{,}114$ cm là "ảo tưởng" về độ chính xác. Do đó, ta phải làm tròn sai số tuyệt đối về hàng thập phân tương ứng với ĐCNN dụng cụ.
 
-🎬 **Visual [Animation]:** Kết quả cuối cùng xuất hiện trong khung vàng, kèm thanh sai số (error bar) minh họa.
+**Bước 5:** Ghi kết quả đo dưới dạng khoảng giá trị chuẩn:
 
-Nghĩa là chiều dài thực nằm trong khoảng từ $21{,}3$ cm đến $21{,}5$ cm.
+$$L = \bar{L} \pm \Delta L$$
+
+Vì sai số tuyệt đối làm tròn đến hàng phần mười ($0{,}1$ cm), nên giá trị trung bình $\bar{L} = 21{,}38$ cm cũng bắt buộc phải làm tròn đến hàng tương ứng (hàng phần mười). Áp dụng quy tắc làm tròn (chữ số tiếp theo là 8 $\ge 5$, tăng hàng trước lên 1 đơn vị), ta có $\bar{L} \approx 21{,}4$ cm. Kết quả cuối cùng là:
+
+$$L = 21{,}4 \pm 0{,}1 \text{ cm}$$
+
+🎬 **Visual [Animation]:** Kết quả cuối cùng xuất hiện trong khung neon vàng nổi bật, kèm thanh sai số (error bar) trực quan kéo dài từ $21{,}3$ cm đến $21{,}5$ cm.
+
+Nghĩa là chiều dài thực tế của cuốn sách chắc chắn nằm trong khoảng từ $21{,}3$ cm đến $21{,}5$ cm. Chúng ta không biết chính xác điểm rơi, nhưng chúng ta biết chắc nó nằm trong vùng an toàn đó.
 
 ❓ **Engagement:** Tạm dừng 10 giây. Tính sai số tỉ đối $\delta L$.
 
@@ -274,7 +297,7 @@ Sai số tỉ đối cho biết **MỨC ĐỘ CHÍNH XÁC** của phép đo. Đ�
 
 ---
 
-#### 🔄 [RE-HOOK 3] (~16 phút)
+#### 🔄 [RE-HOOK] 3 (~16 phút)
 
 Bạn đo quãng đường sai 2%, đo thời gian sai 3%. Vậy tốc độ $v = s/t$ sai bao nhiêu phần trăm? 2%? 3%? 5%? Hay một con số khác? Đáp án sẽ khiến bạn ngạc nhiên — hoặc không, nếu bạn nhớ toán lớp 7!
 
@@ -330,18 +353,53 @@ Làm tròn: $\Delta v \approx 0{,}03$ m/s.
 
 Kết quả: $v = 0{,}50 \pm 0{,}03$ m/s.
 
-🎬 **Visual [Lưu ý SGK — "Em có biết?"]:** Khi đại lượng có lũy thừa: $A = B \cdot \sqrt{C}$ thì $\delta A = \delta B + \frac{1}{2}\delta C$.
+🎬 **Visual [Infographic]:** Minh họa công thức lũy thừa nâng cao xuất hiện trên màn hình nền tối, chữ neon xanh:
+- Nếu $A = B \cdot \sqrt{C} \rightarrow \delta A = \delta B + \frac{1}{2}\delta C$
+- Nếu $A = \frac{B^2}{C} \rightarrow \delta A = 2\delta B + \delta C$
 
-Quy tắc ghi kết quả:
-- $\Delta A$ viết đến đơn vị ĐCNN
-- $\bar{A}$ viết đến BẬC THẬP PHÂN tương ứng với $\Delta A$
-- Quy tắc làm tròn: chữ số bỏ đi $< 5$ → giữ nguyên; $\geq 5$ → tăng 1
+Để hiểu rõ hơn, các bạn hãy cùng mình giải một bài toán thực nghiệm nâng cao hơn: Đo khối lượng riêng $\rho$ của một khối kim loại hình trụ đồng chất. Khối lượng riêng được tính theo công thức gián tiếp:
+$$\rho = \frac{m}{V}$$
+
+Trong đó, khối lượng $m$ được đo trực tiếp bằng cân điện tử, thể tích $V$ được tính gián tiếp từ đường kính đáy $d$ và chiều cao $h$ đo trực tiếp bằng thước kẹp:
+$$V = \pi \cdot \left(\frac{d}{2}\right)^2 \cdot h = \frac{\pi d^2 h}{4}$$
+
+Như vậy, công thức đầy đủ để tính khối lượng riêng của khối hình trụ là:
+$$\rho = \frac{4m}{\pi d^2 h}$$
+
+Áp dụng quy tắc tính sai số gián tiếp cho biểu thức tích, thương và lũy thừa, sai số tỉ đối của khối lượng riêng $\rho$ sẽ là:
+$$\delta \rho = \delta m + 2\delta d + \delta h$$
+(Lưu ý: Hằng số $4$ và số $\pi$ là số chính xác tuyệt đối, không có sai số, nên không đóng góp vào sai số tỉ đối).
+
+Giả sử kết quả đo trực tiếp của các bạn là:
+- Khối lượng: $m = 150{,}2 \pm 0{,}1 \text{ g} \rightarrow \delta m = \frac{0{,}1}{150{,}2} \times 100\% \approx 0{,}07\%$
+- Đường kính: $d = 2{,}00 \pm 0{,}02 \text{ cm} \rightarrow \delta d = \frac{0{,}02}{2{,}00} \times 100\% = 1{,}00\%$
+- Chiều cao: $h = 5{,}00 \pm 0{,}02 \text{ cm} \rightarrow \delta h = \frac{0{,}02}{5{,}00} \times 100\% = 0{,}40\%$
+
+Hãy tính sai số tỉ đối $\delta \rho$:
+$$\delta \rho = 0{,}07\% + 2 \times 1{,}00\% + 0{,}40\% = 2{,}47\%$$
+
+Sai số đường kính $d$ chỉ là $1\%$, nhưng vì nằm ở mẫu dạng bình phương ($d^2$), nên nó đóng góp tới $2 \times 1\% = 2\%$ vào sai số cuối cùng! Sai số của biến này bị nhân đôi khi lan truyền. 
+
+Ta tính giá trị trung bình $\bar{\rho}$:
+$$\bar{\rho} = \frac{4 \bar{m}}{\pi \bar{d}^2 \bar{h}} = \frac{4 \times 150{,}2}{3{,}1416 \times 2{,}00^2 \times 5{,}00} \approx 9{,}56 \text{ g/cm}^3$$
+
+Sai số tuyệt đối:
+$$\Delta \rho = \delta \rho \times \bar{\rho} = 2{,}47\% \times 9{,}56 \approx 0{,}24 \text{ g/cm}^3$$
+
+Làm tròn theo quy tắc: $\Delta \rho \approx 0{,}2 \text{ g/cm}^3$ và $\bar{\rho} \approx 9{,}6 \text{ g/cm}^3$.
+Kết quả cuối cùng:
+$$\rho = 9{,}6 \pm 0{,}2 \text{ g/cm}^3$$
+
+Quy tắc ghi kết quả đo tổng quát:
+- $\Delta A$ viết đến đơn vị ĐCNN của dụng cụ đo.
+- $\bar{A}$ viết đến bậc thập phân tương ứng với $\Delta A$.
+- Quy tắc làm tròn: chữ số bỏ đi $< 5$ thì giữ nguyên; $\ge 5$ thì tăng thêm 1 đơn vị cho chữ số bên trái.
 
 🔗 **Bridge:** "Lý thuyết đủ rồi! Bây giờ hãy cùng mình làm một thí nghiệm thực tế — đo tốc độ xe đồ chơi từ A đến Z, áp dụng MỌI THỨ vừa học."
 
 ---
 
-#### 🔄 [RE-HOOK 4] (~22 phút)
+#### 🔄 [RE-HOOK] 4 (~22 phút)
 
 Đã đến lúc dùng mọi thứ vừa học vào THỰC TẾ. Mình sẽ đo tốc độ một chiếc xe đồ chơi — và bạn sẽ thấy ngay tại sao các nhà vật lí mất hàng giờ chỉ để tính... sai số.
 
@@ -419,7 +477,11 @@ $$\boxed{v = 0{,}213 \pm 0{,}004 \text{ m/s}}$$
 
 Nghĩa là tốc độ thực nằm trong khoảng $0{,}209$ đến $0{,}217$ m/s. Sai số chưa đến $2\%$ — phép đo khá tốt!
 
-Và bạn thấy không? Sai số thời gian ($1{,}7\%$) lớn hơn rất nhiều sai số quãng đường ($0{,}2\%$). Nếu muốn cải thiện phép đo, hãy tập trung vào việc đo thời gian chính xác hơn — ví dụ dùng cổng quang điện thay vì đồng hồ bấm tay.
+Và bạn thấy không? Sai số thời gian ($1{,}7\%$) lớn hơn rất nhiều sai số quãng đường ($0{,}2\%$). Tại sao sai số của thời gian lại lớn đến thế trong khi đồng hồ bấm giây của chúng ta có ĐCNN rất mịn? 
+
+Câu trả lời nằm ở giới hạn phản xạ sinh học. Từ lúc mắt bạn thấy xe chạm vạch đích B, tín hiệu truyền lên não bộ xử lý, rồi phát lệnh cơ học xuống ngón tay nhấn nút — quá trình này mất khoảng $0{,}15$ đến $0{,}25$ giây. Trễ sinh học này là không thể tránh khỏi, khiến việc đo thời gian bằng tay luôn có sai số ngẫu nhiên lớn. 
+
+Để khắc phục, các phòng thí nghiệm dùng **cổng quang điện** (photogate). Khi xe đi qua, nó chắn tia hồng ngoại và kích hoạt dừng đồng hồ tự động, đưa sai số ngẫu nhiên về gần bằng không! Đó chính là chìa khóa cải thiện phép đo.
 
 ---
 
@@ -432,13 +494,19 @@ Và bạn thấy không? Sai số thời gian ($1{,}7\%$) lớn hơn rất nhi�
 
 **Kịch bản:**
 
-Hãy cùng nhìn lại đồ thị sai số — cách biểu diễn sai số bằng hình ảnh.
+Hãy cùng nhìn lại đồ thị sai số — cách biểu diễn sai số bằng hình ảnh. Đây là phương pháp cực kỳ mạnh mẽ mà các nhà khoa học sử dụng để tìm ra quy luật tự nhiên từ các số liệu thô.
 
-🎬 **Visual [Animation]:** Hình 3.2 SGK — đồ thị với các điểm nằm trong ô chữ nhật sai số $2\Delta x \times 2\Delta y$. Đường tốt nhất (best fit) đi qua các ô.
+🎬 **Visual [Animation]:** Tái hiện Hình 3.2 SGK — Đồ thị tọa độ với các điểm thực nghiệm được vẽ kèm theo các ô chữ nhật sai số $2\Delta x \times 2\Delta y$ bao quanh giá trị trung bình. Xuất hiện một đường thẳng màu đỏ (best-fit line) đi qua các ô này.
 
-Mỗi giá trị thực nghiệm không phải 1 điểm — mà là 1 ÔTÔ CHỮ NHẬT có cạnh $2\Delta x$ và $2\Delta y$. Đường biểu diễn tốt nhất phải đi qua tất cả các ô này.
+Khi các bạn vẽ một điểm thực nghiệm lên đồ thị, nó không đơn giản là một chấm tròn vô hướng. Vì mỗi phép đo trực tiếp đều có sai số tuyệt đối $\Delta x$ và $\Delta y$, nên thực chất mỗi điểm thực nghiệm phải được biểu diễn dưới dạng một **ô chữ nhật sai số** có cạnh là $2\Delta x$ và $2\Delta y$, với tâm chính là tọa độ trung bình $(\bar{x}, \bar{y})$. 
 
-Và đây là điều tuyệt vời: chính nhờ phân tích sai số, các nhà thiên văn đã phát hiện ra hành tinh Neptune năm 1846 — chỉ vì quỹ đạo Uranus sai lệch một chút so với tính toán. Sai số nhỏ xíu đó → dấu hiệu có hành tinh khác đang kéo Uranus!
+Một đồ thị khoa học chuẩn mực không đòi hỏi đường biểu diễn phải đi qua chính xác tâm của tất cả các điểm, vì điều đó là bất khả thi do sự ngẫu nhiên. Thay vào đó, mục tiêu của chúng ta là tìm một **đường khớp tốt nhất** (best-fit line) đi cắt qua tất cả các ô chữ nhật sai số này. Chỉ cần đường biểu diễn cắt qua các ô chữ nhật đó, mô hình lí thuyết của bạn đã được thực nghiệm xác nhận là đúng đắn!
+
+Và đây chính là lúc mình thực hiện lời hứa ở đầu video: Câu chuyện phát hiện ra Neptune (Hải Vương Tinh) năm 1846 nhờ sai số. 
+
+Khi đo quỹ đạo Uranus (Thiên Vương Tinh), các nhà khoa học thấy sai lệch rất nhỏ so với lí thuyết. Thay vì bỏ qua như sai số ngẫu nhiên, nhà toán học Urbain Le Verrier tin tưởng vào số liệu đo. Ông lập luận: Độ lệch hệ thống này là do lực hấp dẫn của một hành tinh chưa biết ở xa hơn. Dựa vào chính sai số đó, ông tính ra vị trí của hành tinh ẩn và gửi cho Johann Galle ở Berlin. Ngay đêm đó, Galle hướng kính viễn vọng và tìm ra Neptune, lệch chưa đầy 1 độ so với tính toán! 
+
+Sai số không phải là thứ bỏ đi, nó chính là chìa khóa mở ra những khám phá vĩ đại nếu ta biết lắng nghe!
 
 ---
 

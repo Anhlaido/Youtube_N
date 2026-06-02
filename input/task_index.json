@@ -1,23 +1,194 @@
 {
-  "last_updated": "2026-05-29T08:45:00+07:00",
-  "total_tasks": 8,
-  "format": "1 nội dung CTPT = 1 video 25+ phút",
-  "naming": "task_id = tên chủ đề (không dấu, snake_case) → file input + folder output trùng tên",
+  "last_updated": "2026-06-02T08:54:00+07:00",
+  "total_tasks": 22,
+  "format": "1 bài học trong SGK = 1 video 25+ phút",
+  "naming": "task_id = tên bài học (không dấu, trùng tên folder textbook)",
   "summary": {
-    "pending": 4,
-    "in_progress": 2,
-    "completed": 2,
+    "pending": 19,
+    "in_progress": 0,
+    "completed": 3,
     "failed": 0
   },
-  "estimated_total_duration": "200-240 phút",
+  "estimated_total_duration": "550-660 phút",
   "tasks": [
-    { "task_id": "doluong_saiso", "file": "doluong_saiso.json", "chapter": "Mở đầu", "noi_dung": "Thực hành tính sai số trong phép đo. Ghi kết quả đo", "duration": "25-30 min", "status": "in_progress" },
-    { "task_id": "mo_dau", "file": "mo_dau.json", "chapter": "Mở đầu", "noi_dung": "Giới thiệu mục đích học tập môn Vật lí", "duration": "25-30 min", "status": "pending" },
-    { "task_id": "mo_ta_chuyen_dong", "file": "mo_ta_chuyen_dong.json", "chapter": "Động học", "noi_dung": "Mô tả chuyển động", "duration": "25-30 min", "status": "completed", "last_score": 95 },
-    { "task_id": "chuyen_dong_bien_doi", "file": "chuyen_dong_bien_doi.json", "chapter": "Động học", "noi_dung": "Chuyển động biến đổi", "duration": "25-30 min", "status": "completed", "last_score": 96 },
-    { "task_id": "dong_luc_hoc", "file": "dong_luc_hoc.json", "chapter": "Động lực học", "noi_dung": "Động lực học", "duration": "28-35 min", "status": "in_progress" },
-    { "task_id": "cong_nang_luong", "file": "cong_nang_luong.json", "chapter": "Công, NL, CS", "noi_dung": "Công, năng lượng, công suất", "duration": "25-30 min", "status": "pending" },
-    { "task_id": "dong_luong", "file": "dong_luong.json", "chapter": "Động lượng", "noi_dung": "Động lượng", "duration": "25-30 min", "status": "pending" },
-    { "task_id": "chuyen_dong_tron_bien_dang", "file": "chuyen_dong_tron_bien_dang.json", "chapter": "CĐ tròn + Biến dạng", "noi_dung": "Chuyển động tròn và Biến dạng vật rắn", "duration": "25-30 min", "status": "pending" }
+    {
+      "task_id": "bai3_doluong_saiso",
+      "file": "bai3_doluong_saiso.json",
+      "chapter": "Mở đầu",
+      "noi_dung": "Thực hành tính sai số trong phép đo. Ghi kết quả đo",
+      "duration": "25-30 min",
+      "status": "completed",
+      "last_score": 98
+    },
+    {
+      "task_id": "bai4_dodichchuyen_quangduong",
+      "file": "bai4_dodichchuyen_quangduong.json",
+      "chapter": "Động học",
+      "noi_dung": "Độ dịch chuyển và quãng đường đi được",
+      "duration": "25-30 min",
+      "status": "completed",
+      "last_score": 99
+    },
+    {
+      "task_id": "bai5_tocdo_vantoc",
+      "file": "bai5_tocdo_vantoc.json",
+      "chapter": "Động học",
+      "noi_dung": "Tốc độ và vận tốc",
+      "duration": "25-30 min",
+      "status": "completed",
+      "last_score": 99
+    },
+    {
+      "task_id": "bai7_dothi_dodichchuyen",
+      "file": "bai7_dothi_dodichchuyen.json",
+      "chapter": "Động học",
+      "noi_dung": "Đồ thị độ dịch chuyển - thời gian",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai8+9_chuyendongbiendoi",
+      "file": "bai8+9_chuyendongbiendoi.json",
+      "chapter": "Động học",
+      "noi_dung": "Gia tốc và chuyển động thẳng biến đổi đều",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai10_roitudo",
+      "file": "bai10_roitudo.json",
+      "chapter": "Động học",
+      "noi_dung": "Sự rơi tự do",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai12_chuyendongnem",
+      "file": "bai12_chuyendongnem.json",
+      "chapter": "Động học",
+      "noi_dung": "Chuyển động ném",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai13_tonghop_phantich_luc",
+      "file": "bai13_tonghop_phantich_luc.json",
+      "chapter": "Động lực học",
+      "noi_dung": "Tổng hợp và phân tích lực",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai14_dinhluat_1newton",
+      "file": "bai14_dinhluat_1newton.json",
+      "chapter": "Động lực học",
+      "noi_dung": "Định luật I Newton",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai15_dinhluat_2newton",
+      "file": "bai15_dinhluat_2newton.json",
+      "chapter": "Động lực học",
+      "noi_dung": "Định luật II Newton",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai16_dinhluat_3newton",
+      "file": "bai16_dinhluat_3newton.json",
+      "chapter": "Động lực học",
+      "noi_dung": "Định luật III Newton",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai17_trongluc_luccang",
+      "file": "bai17_trongluc_luccang.json",
+      "chapter": "Động lực học",
+      "noi_dung": "Trọng lực và lực căng dây",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai18_lucmasat",
+      "file": "bai18_lucmasat.json",
+      "chapter": "Động lực học",
+      "noi_dung": "Lực ma sát",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai19_luccan_lucnang",
+      "file": "bai19_luccan_lucnang.json",
+      "chapter": "Động lực học",
+      "noi_dung": "Lực cản và lực nâng",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai21_moment_luc",
+      "file": "bai21_moment_luc.json",
+      "chapter": "Động lực học",
+      "noi_dung": "Moment lực và điều kiện cân bằng",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai23+24_nangluong_cong_congsuat",
+      "file": "bai23+24_nangluong_cong_congsuat.json",
+      "chapter": "Công, năng lượng, công suất",
+      "noi_dung": "Công và công suất",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai25_dongnang_thenang",
+      "file": "bai25_dongnang_thenang.json",
+      "chapter": "Công, năng lượng, công suất",
+      "noi_dung": "Động năng và thế năng",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai26_conang_baotoan_conang",
+      "file": "bai26_conang_baotoan_conang.json",
+      "chapter": "Công, năng lượng, công suất",
+      "noi_dung": "Cơ năng và bảo toàn cơ năng",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai28+29_dongluong_DL_baotoan_dongluong",
+      "file": "bai28+29_dongluong_DL_baotoan_dongluong.json",
+      "chapter": "Động lượng",
+      "noi_dung": "Động lượng và bảo toàn động lượng",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai31_chuyendongtron",
+      "file": "bai31_chuyendongtron.json",
+      "chapter": "Chuyển động tròn và Biến dạng vật rắn",
+      "noi_dung": "Động học của chuyển động tròn",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai32_luchuongtam",
+      "file": "bai32_luchuongtam.json",
+      "chapter": "Chuyển động tròn và Biến dạng vật rắn",
+      "noi_dung": "Gia tốc hướng tâm và lực hướng tâm",
+      "duration": "25-30 min",
+      "status": "pending"
+    },
+    {
+      "task_id": "bai34_apsuatchatlong",
+      "file": "bai34_apsuatchatlong.json",
+      "chapter": "Áp suất chất lỏng",
+      "noi_dung": "Áp suất chất lỏng",
+      "duration": "25-30 min",
+      "status": "pending"
+    }
   ]
 }

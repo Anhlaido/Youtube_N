@@ -1,0 +1,41 @@
+{
+  "task_id": "bai16_dinhluat_3newton",
+  "grade": 10,
+  "chapter": "Động lực học",
+  "noi_dung": "Định luật III Newton",
+  "type": "comprehensive",
+  "target_duration": "25-30 phút",
+  "target_words": "3750-4500",
+  "style": "viral, trực quan, nhiều ví dụ thực tế",
+  "priority": "high",
+  "status": "pending",
+  "prerequisites": [],
+  "yeu_cau_can_dat": [
+    "Phát biểu và vận dụng định luật III Newton.",
+    "Nhận biết lực và phản lực."
+  ],
+  "segments": [
+    {
+      "title": "Mở đầu & Hook kích thích tò mò",
+      "duration": "3-4 min"
+    },
+    {
+      "title": "Khái niệm cốt lõi theo SGK",
+      "duration": "6-8 min"
+    },
+    {
+      "title": "Debunk hiểu lầm & Phân tích chuyên sâu",
+      "duration": "5-6 min"
+    },
+    {
+      "title": "Bài tập mẫu & Thực hành",
+      "duration": "6-7 min"
+    },
+    {
+      "title": "Tổng kết & CTA bài tiếp theo",
+      "duration": "3-4 min"
+    }
+  ],
+  "real_world_hooks": [],
+  "notes": ""
+}

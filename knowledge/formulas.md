@@ -2,7 +2,7 @@
 
 > File này là **nguồn sự thật duy nhất** cho mọi công thức trong kịch bản.
 > Agent Creator PHẢI trích dẫn từ đây. Agent Tester PHẢI đối chiếu với đây.
-> Cập nhật bởi: Th.S Chu Minh
+> Cập nhật bởi: Kênh Vật Lí và Cuộc sống
 
 ---
 

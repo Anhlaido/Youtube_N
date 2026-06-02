@@ -221,7 +221,7 @@ def check_terminology(content: str) -> dict:
         'Vật lý': 'Vật lí',          # Must use short 'i'
         'vật lý': 'vật lí',
         'VẬT LÝ': 'VẬT LÍ',
-        'quãng đường': 'quảng đường',  # Common misspelling — actually "quãng đường" is debated
+        'quảng đường': 'quãng đường',  # Common misspelling — actually "quãng đường" is debated
         'gia tốc tức thời': 'gia tốc',  # Simplified in GDPT 2018
         'vận tốc tức thời': 'tốc độ tức thời',  # Context-dependent
     }

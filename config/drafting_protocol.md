@@ -12,7 +12,7 @@ Instead of writing the whole script at once, the Creator Agent must execute the 
 ### 🔄 STAGE 1: The Hook, Setup & Early Body (Target: ~1,500 words)
 Write the following sections in full detail:
 1. **[HOOK]** (0-30s | ~70 words) - Must open at least 2 curiosity loops.
-2. **[SETUP]** (30s-1:30 | ~150 words) - Host intro (Th.S Chu Minh) and 5-7 segment roadmap.
+2. **[SETUP]** (30s-1:30 | ~150 words) - Channel intro (Kênh Vật Lí và Cuộc sống) and 5-7 segment roadmap.
 3. **[BODY] Segment 1** (3-5 mins | ~500-600 words) - Basic concept, 🎬 Visual, ❓ Engagement, 🔗 Bridge.
 4. **[RE-HOOK 1]** (~Minute 5)
 5. **[BODY] Segment 2** (3-5 mins | ~600-750 words) - Advanced concept, formulas (LaTeX), numerical example, 🎬 Visual, ❓ Engagement, 🔗 Bridge.
